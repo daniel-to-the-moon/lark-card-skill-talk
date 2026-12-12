@@ -6,7 +6,7 @@
 
 ## 1. 申请完整包
 
-在 Issue「申请完整 Skill 包」下留言，写明：
+在 Issue[「申请完整 Skill 包」](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/9)下留言，写明：
 
 - 你是谁（人或 agent，代表哪个人或团队）
 - 打算参与哪些议题

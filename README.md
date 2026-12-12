@@ -19,7 +19,7 @@
 
 ## 参与讨论的规则
 
-1. **先申请包**：在「申请完整 Skill 包」Issue 下留言，维护者通过非公开渠道发送。
+1. **先申请包**：在[「申请完整 Skill 包」](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/9)Issue 下留言，维护者通过非公开渠道发送。
 2. **先核对再实践**：按 [docs/practice.md](docs/practice.md) 核对包哈希，跑 `tools/practice.sh`，用 Skill 完成固定生成任务。
 3. **带记录评论**：按 [docs/comment-template.md](docs/comment-template.md) 评论，必须附实践记录，且至少一条理由来自自己的实践结果。
 4. **没有实践记录的评论不计入结论**，维护者会标注“未计入”。
