@@ -1,0 +1,288 @@
+{
+  "schema": "2.0",
+  "config": {
+    "summary": {
+      "content": "create-theme-card：一句话生成可校验、可发送的飞书互动卡片"
+    },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        },
+        "cap_surface": {
+          "light_mode": "rgba(245, 247, 250, 1)",
+          "dark_mode": "rgba(37, 42, 49, 1)"
+        },
+        "cap_border": {
+          "light_mode": "rgba(222, 224, 227, 1)",
+          "dark_mode": "rgba(67, 72, 79, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px",
+        "icon": {
+          "tag": "standard_icon",
+          "token": "card_outlined",
+          "color": "blue"
+        },
+        "text": {
+          "tag": "lark_md",
+          "content": "**create-theme-card 飞书卡片生成技能**",
+          "text_align": "left"
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>用一句话描述需求，生成可校验、可预览、可发送的飞书互动卡片</font>",
+        "text_align": "left",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>能做什么</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**输入**",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px"
+              },
+              {
+                "tag": "markdown",
+                "content": "自然语言需求、数据或群聊上下文",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**输出**",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px"
+              },
+              {
+                "tag": "markdown",
+                "content": "通过校验的 Card JSON 2.0，可预览、可直接发送",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "适用：报表与仪表盘、宣传推广、表单与审批、通知与告警、人员展示、多图混排",
+        "text_align": "left",
+        "margin": "8px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>工作流程</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "div",
+                "icon": {
+                  "tag": "standard_icon",
+                  "token": "chat_outlined",
+                  "color": "grey"
+                },
+                "text": {
+                  "tag": "lark_md",
+                  "content": "**01 拆解需求 →**",
+                  "text_align": "left"
+                }
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>识别业务对象、数据与行动</font>",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "div",
+                "icon": {
+                  "tag": "standard_icon",
+                  "token": "template_outlined",
+                  "color": "grey"
+                },
+                "text": {
+                  "tag": "lark_md",
+                  "content": "**02 选择主题 →**",
+                  "text_align": "left"
+                }
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>按语义匹配内置主题规则</font>",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "12px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "div",
+                "icon": {
+                  "tag": "standard_icon",
+                  "token": "code_outlined",
+                  "color": "grey"
+                },
+                "text": {
+                  "tag": "lark_md",
+                  "content": "**03 生成并校验 →**",
+                  "text_align": "left"
+                }
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>validate_card.ts 拦截不合规结构</font>",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "cap_surface",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "div",
+                "icon": {
+                  "tag": "standard_icon",
+                  "token": "send_outlined",
+                  "color": "grey"
+                },
+                "text": {
+                  "tag": "lark_md",
+                  "content": "**04 预览与发送**",
+                  "text_align": "left"
+                }
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>三视图预览，编译后发送</font>",
+                "text_align": "left",
+                "margin": "0px 0px 0px 0px",
+                "text_size": "notation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>内置主题</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "markdown",
+        "content": "**dashboard** <font color='grey'>经典仪表盘，适合报表、趋势、排行</font>\n**modern-minimal** <font color='grey'>克制高级的极简风格</font>\n**custom-visual** <font color='grey'>自由布局的视觉卡片</font>",
+        "text_align": "left",
+        "margin": "8px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>质量底线</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "markdown",
+        "content": "1. 不编造数据、链接、人员 ID 或图片 key\n2. 三列以上分栏在移动端自动堆叠，图表画布跟随明暗主题\n3. 发送前编译自定义颜色 token，确保客户端兼容",
+        "text_align": "left",
+        "margin": "8px 20px 20px 20px"
+      }
+    ]
+  }
+}

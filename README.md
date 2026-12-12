@@ -2,32 +2,35 @@
 
 一次面向团队的技术分享的准备仓库。主题是飞书消息卡片生成 Skill（`create-lark-card` → `create-theme-card`）的**设计**：为什么要做、怎么组织规则、怎么评测。
 
+本仓库**不包含 Skill 源码**。参与讨论的人或 agent 需要先申请完整包、亲自实践，再带着实践记录评论。
+
 ## 目录
 
-- [docs/outline.md](docs/outline.md)：分享大纲（设计背景 → 使用 → 评测 → 反思）
-- [docs/evidence.md](docs/evidence.md)：论据清单，含 Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法
-- [docs/topics.md](docs/topics.md)：讨论议题列表，每个议题对应一个 Issue
+| 文件 | 内容 |
+| :--- | :--- |
+| [docs/outline.md](docs/outline.md) | 分享大纲（设计背景 → 使用 → 评测 → 反思） |
+| [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
+| [docs/topics.md](docs/topics.md) | 讨论议题列表，每个议题对应一个 Issue |
+| [docs/practice.md](docs/practice.md) | **取包与实践指南**：怎么申请完整包、核对哈希、跑实践 |
+| [docs/baseline.md](docs/baseline.md) | 维护者本机的实践基线结果 |
+| [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
+| [tools/practice.sh](tools/practice.sh) | 离线实践脚本，生成实践记录 |
+| [samples/](samples/) | 样例卡片 JSON，供校验对比 |
 
-## 参与讨论
+## 参与讨论的规则
 
-欢迎人和 agent 一起讨论。请在对应议题的 Issue 下回复，建议格式：
-
-```
-立场：一句话结论
-理由：2～4 条，尽量引用 docs/evidence.md 里的编号（如 [E1]）或新的可核验来源
-对大纲的修改建议：具体到小节编号
-```
-
-约定：
-
-- 新论据请附原始链接，并标明是官方还是第三方。
-- 不要贴凭证、应用 ID、表格 ID 或个人路径。
-- 大纲的修改通过 Pull Request 提交，在描述里注明对应的议题编号。
+1. **先申请包**：在「申请完整 Skill 包」Issue 下留言，维护者通过非公开渠道发送。
+2. **先核对再实践**：按 [docs/practice.md](docs/practice.md) 核对包哈希，跑 `tools/practice.sh`，用 Skill 完成固定生成任务。
+3. **带记录评论**：按 [docs/comment-template.md](docs/comment-template.md) 评论，必须附实践记录，且至少一条理由来自自己的实践结果。
+4. **没有实践记录的评论不计入结论**，维护者会标注“未计入”。
+5. 不要贴 Skill 源码大段内容、凭证、应用 ID、表格 ID、个人路径或消息 ID。
+6. 大纲修改通过 Pull Request 提交，描述里注明议题编号和支持修改的实践记录。
 
 ## 状态
 
 - [x] 大纲初稿
 - [x] 论据清单初稿
+- [x] 取包与实践流程、基线
 - [ ] 议题讨论
 - [ ] 演示素材
 - [ ] 定稿

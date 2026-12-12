@@ -1,0 +1,97 @@
+{
+  "schema": "2.0",
+  "config": {
+    "summary": { "content": "本周运营周报：新增用户 1,280（环比 +12%），活跃用户 8,640（环比 +3%）" },
+    "style": {
+      "color": {
+        "section_muted": { "light_mode": "rgba(143, 149, 158, 1)", "dark_mode": "rgba(168, 173, 181, 1)" }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px",
+        "icon": { "tag": "standard_icon", "token": "report_outlined", "color": "blue" },
+        "text": { "tag": "lark_md", "content": "**本周运营周报**", "text_align": "left" }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>用户增长与客服工单 · 本周数据</font>",
+        "text_align": "left",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>用户增长</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column", "width": "weighted", "weight": 1,
+            "background_style": "grey-50", "padding": "12px 12px 12px 12px", "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "<font color='grey'>新增用户</font>", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**1,280**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='green'>环比 +12%</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          },
+          {
+            "tag": "column", "width": "weighted", "weight": 1,
+            "background_style": "grey-50", "padding": "12px 12px 12px 12px", "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "<font color='grey'>活跃用户</font>", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**8,640**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='green'>环比 +3%</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>客服工单</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "8px 20px 20px 20px",
+        "columns": [
+          {
+            "tag": "column", "width": "weighted", "weight": 1,
+            "background_style": "grey-50", "padding": "12px 12px 12px 12px", "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "<font color='grey'>工单处理</font>", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**312 件**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>本周已处理</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          },
+          {
+            "tag": "column", "width": "weighted", "weight": 1,
+            "background_style": "grey-50", "padding": "12px 12px 12px 12px", "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "<font color='grey'>平均响应</font>", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**2.4 小时**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>本周平均</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
