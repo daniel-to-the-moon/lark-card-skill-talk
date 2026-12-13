@@ -1,7 +1,7 @@
 # 还原度实验报告：用 50 个 Pinterest 卡片 UI 测试飞书卡片
 
 > 实验记录见 [Issue 11](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/11)；本报告作为 [T9 / Issue 10](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/10)“各种 UI 表现形式怎么唤起、怎么用自然语言修改”的论据。
-> 实验日期：2026-12-12 ～ 2026-12-13。Skill 版本：当前 `create-theme-card`（SKILL.md 488 行）。
+> 实验日期：2026-12-12 ～ 2026-12-13。Skill 版本：本机安装的 `create-theme-card` 副本。它来自当前版本包（zip SHA-256 前 12 位 `c85e99c7990b`），安装后被追加了一段资源清单，SKILL.md 共 503 行，未逐文件核对 manifest（见 [baseline.md](baseline.md) 第 54 行的说明）。
 
 ## 1. 结论先看
 
