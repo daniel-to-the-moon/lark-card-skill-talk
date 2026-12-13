@@ -12,6 +12,7 @@
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
 | [docs/topics.md](docs/topics.md) | 讨论议题列表，每个议题对应一个 Issue |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
+| [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
 | [docs/practice.md](docs/practice.md) | **取包与实践指南**：怎么申请完整包、核对哈希、跑实践 |
 | [docs/baseline.md](docs/baseline.md) | 维护者本机的实践基线结果 |
 | [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
