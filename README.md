@@ -13,6 +13,7 @@
 | [docs/topics.md](docs/topics.md) | 讨论议题列表，每个议题对应一个 Issue |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
 | [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
+| [docs/restoration-report.md](docs/restoration-report.md) | **还原度实验报告**：50 个 Pinterest 卡片 UI 的两轮还原分数、能做到与做不到的视觉、有效提示词写法 |
 | [docs/practice.md](docs/practice.md) | **取包与实践指南**：怎么申请完整包、核对哈希、跑实践 |
 | [docs/baseline.md](docs/baseline.md) | 维护者本机的实践基线结果 |
 | [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
