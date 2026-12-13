@@ -1,0 +1,150 @@
+{
+  "schema": "2.0",
+  "config": {
+    "summary": {
+      "content": "上半年活跃用户趋势：1 月 5,200 增至 6 月 7,300"
+    },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px",
+        "icon": {
+          "tag": "standard_icon",
+          "token": "report_outlined",
+          "color": "blue"
+        },
+        "text": {
+          "tag": "lark_md",
+          "content": "**上半年活跃用户趋势**",
+          "text_align": "left"
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>1–6 月月活跃用户</font>",
+        "text_align": "left",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>趋势</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "chart",
+        "margin": "8px 20px 0px 20px",
+        "aspect_ratio": "2:1",
+        "chart_spec": {
+          "type": "line",
+          "background": "#F7F8FA",
+          "color": [
+            "#3370FF"
+          ],
+          "data": {
+            "values": [
+              {
+                "month": "1月",
+                "users": 5200
+              },
+              {
+                "month": "2月",
+                "users": 5600
+              },
+              {
+                "month": "3月",
+                "users": 6100
+              },
+              {
+                "month": "4月",
+                "users": 6000
+              },
+              {
+                "month": "5月",
+                "users": 6800
+              },
+              {
+                "month": "6月",
+                "users": 7300
+              }
+            ]
+          },
+          "xField": "month",
+          "yField": "users",
+          "point": {
+            "visible": true
+          },
+          "label": {
+            "visible": true,
+            "style": {
+              "fill": "#1F2329"
+            }
+          },
+          "axes": [
+            {
+              "orient": "bottom",
+              "label": {
+                "style": {
+                  "fill": "#646A73"
+                }
+              },
+              "domainLine": {
+                "style": {
+                  "stroke": "#DEE0E3"
+                }
+              }
+            },
+            {
+              "orient": "left",
+              "title": {
+                "visible": true,
+                "text": "活跃用户",
+                "style": {
+                  "fill": "#646A73"
+                }
+              },
+              "label": {
+                "style": {
+                  "fill": "#646A73"
+                }
+              },
+              "grid": {
+                "style": {
+                  "stroke": "#EFF0F1"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>观察</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "markdown",
+        "content": "6 月比 1 月增加 2,100（+40.4%）；4 月比 3 月小幅回落 100，其余月份环比均上升。",
+        "text_align": "left",
+        "margin": "8px 20px 20px 20px"
+      }
+    ]
+  }
+}

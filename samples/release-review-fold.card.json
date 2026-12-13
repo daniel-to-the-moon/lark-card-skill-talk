@@ -1,0 +1,103 @@
+{
+  "schema": "2.0",
+  "config": {
+    "summary": {
+      "content": "v2.3 发布复盘：已全量，回滚 0 次，遗留 2 个低优先级问题"
+    },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px",
+        "icon": {
+          "tag": "standard_icon",
+          "token": "approval_outlined",
+          "color": "green"
+        },
+        "text": {
+          "tag": "lark_md",
+          "content": "**v2.3 发布复盘**",
+          "text_align": "left"
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>已全量发布，回滚 0 次</font>",
+        "text_align": "left",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>结论</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "markdown",
+        "content": "发布按计划完成，核心指标稳定。遗留 2 个低优先级问题，下个迭代处理。",
+        "text_align": "left",
+        "margin": "8px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>遗留问题</font>",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "text_size": "normal"
+      },
+      {
+        "tag": "markdown",
+        "content": "1. 移动端折叠面板标题偶发换行\n2. 暗色模式下图表图例对比度偏低",
+        "text_align": "left",
+        "margin": "8px 20px 0px 20px"
+      },
+      {
+        "tag": "collapsible_panel",
+        "expanded": false,
+        "background_color": "grey-50",
+        "border": {
+          "corner_radius": "8px"
+        },
+        "padding": "0px 16px 12px 16px",
+        "margin": "20px 20px 20px 20px",
+        "header": {
+          "title": {
+            "tag": "plain_text",
+            "content": "发布时间线与检查记录",
+            "text_align": "left"
+          },
+          "icon": {
+            "tag": "standard_icon",
+            "token": "down_outlined",
+            "color": "grey"
+          },
+          "icon_position": "right",
+          "icon_expanded_angle": -180,
+          "padding": "8px 16px 8px 16px"
+        },
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "1. 灰度 5%：无异常\n2. 灰度 30%：无异常\n3. 全量：无异常",
+            "text_align": "left",
+            "margin": "0px 0px 0px 0px"
+          }
+        ]
+      }
+    ]
+  }
+}
