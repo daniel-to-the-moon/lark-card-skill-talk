@@ -1,0 +1,72 @@
+{
+  "schema": "2.0",
+  "config": {
+    "summary": {
+      "content": "示例数据 · 发布前检查"
+    }
+  },
+  "body": {
+    "elements": [
+      {
+        "tag": "markdown",
+        "content": "**示例数据 · 发布前检查**",
+        "text_align": "left"
+      },
+      {
+        "tag": "form",
+        "name": "review",
+        "elements": [
+          {
+            "tag": "checker",
+            "checked": false,
+            "name": "copy_review",
+            "text": {
+              "tag": "plain_text",
+              "text_align": "left",
+              "content": "核对标题和日期"
+            },
+            "checked_style": {
+              "show_strikethrough": true,
+              "opacity": 0.55
+            }
+          },
+          {
+            "tag": "checker",
+            "checked": false,
+            "name": "link_review",
+            "text": {
+              "tag": "plain_text",
+              "text_align": "left",
+              "content": "检查报名链接"
+            },
+            "checked_style": {
+              "show_strikethrough": true,
+              "opacity": 0.55
+            }
+          },
+          {
+            "tag": "button",
+            "type": "primary",
+            "name": "submit_review",
+            "form_name": "review",
+            "action_type": "form_submit",
+            "form_action_type": "submit",
+            "text": {
+              "tag": "plain_text",
+              "text_align": "left",
+              "content": "提交检查结果"
+            },
+            "behaviors": [
+              {
+                "type": "callback",
+                "value": {
+                  "action": "submit_review"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
