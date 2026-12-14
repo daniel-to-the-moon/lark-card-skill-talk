@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { paused } from './worker.mjs';
+import { paused, discussionContext } from './worker.mjs';
 import { requestText, eligibleTopic, eligiblePR, marker, alreadyPosted,
   current, pendingQuestions, render, redact, runBatch } from './policy.mjs';
 
@@ -8,6 +8,24 @@ const owner = { id: 15305918, type: 'User' };
 const labels = (...names) => names.map(name => ({ name }));
 const topic = { kind: 'topic', number: 1, id: 888 };
 const pr = { kind: 'pr', number: 23, sha: 'a'.repeat(40), base: 'b'.repeat(40) };
+
+test('participant evidence preserves its comment ID without granting command access', () => {
+  const c = {id:42,user:{id:13,type:'User'},body:'实践记录\n包哈希核对：待复核'};
+  const command = {...c, id:43, body:'/gpt '+c.body};
+  const ctx = discussionContext({},'记录？','doc','text',[c, command, {...c,id:44,body:'实践记录？'}]);
+  assert.equal(requestText(command),'');
+  assert.deepEqual(ctx.data.records,[{id:42,author:'参与者',text:c.body}]);
+  assert.equal(ctx.incomplete, false);
+});
+
+test('an omitted record or truncated document is disclosed to both the model and reader', () => {
+  const c = {user:owner, body:'实践记录'};
+  for (const [doc,thread] of [['a'.repeat(16001),[]],['',Array(6).fill(c)],['',[{...c,body:c.body.repeat(700)}]]]) {
+    const ctx = discussionContext({},'问题','file',doc,thread);
+    assert(ctx.incomplete && ctx.data.incomplete);
+    assert.match(render(topic,{status:'reply', summary:'答复', points:[]},ctx.incomplete),/部分资料/);
+  }
+});
 
 test('either pause variable is honored even on a subsequent page', () => {
   const first = {variables: Array.from({length:100}, (_,i) => ({name:'OTHER_'+i, value:'off'}))};

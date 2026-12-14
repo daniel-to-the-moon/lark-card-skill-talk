@@ -82,7 +82,8 @@ export function render(job, result, incomplete = false) {
     rows.push('**' + headings[status] + '**　' + plain(result.summary,340));
   } else {
     rows.push('回复[本次提问](https://github.com/' + repo + '/issues/' + job.number + '#issuecomment-' + job.id +
-      ')。仅核对公开资料，未独立跑包，不计入议题实践结论。', plain(result.summary,440));
+      ')。仅核对公开资料，未独立跑包，不计入议题实践结论。' +
+      (incomplete ? '本次仅收到部分资料，未覆盖的内容仍需核对。' : ''), plain(result.summary,440));
   }
   if (result.points.length) rows.push(result.points.map(p => '- ' + plain(p,480)).join('\n'));
   if (isPR) {

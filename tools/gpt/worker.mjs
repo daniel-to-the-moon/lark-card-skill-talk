@@ -58,16 +58,25 @@ function reviewInput(pr) {
   const guidelines = Buffer.from(get('contents/README.md?ref='+pr.base.sha).content,'base64').toString('utf8').slice(0,5000);
   return {incomplete,data:{baselineReadme:guidelines,title:pr.title, description:pr.body?.slice(0,3500),incomplete,changes}};
 }
+export function discussionContext(issue, question, file, md, thread) {
+  const description = issue.body || '';
+  const records = thread.filter(c => c.body?.includes('实践记录') &&
+    !c.body.includes('<!-- talk-gpt:') && !/^[ \t]*[/@]gpt\s/i.test(c.body) &&
+    (c.user?.id === ownerId || /包哈希核对|practice-record\.md/i.test(c.body)));
+  const recent = records.slice(-5);
+  const incomplete = recent.length < records.length || recent.some(c => c.body.length > 2600) ||
+    description.length > 3600 || md.length > 16000;
+  return {incomplete, data:{title:issue.title, description:description.slice(0,3600), question,
+    records:recent.map(c=>({id:c.id, author:c.user?.id === ownerId ? '维护者' : '参与者',
+      text:c.body.slice(0,2600)})), source:file, document:md.slice(0,16000), incomplete}};
+}
 function discussionInput(issue, question) {
   const n = issue.number;
   const related = {1:'baseline',2:'evidence',3:'baseline',4:'evidence',5:'prompt-guide',
     6:'baseline',7:'outline',8:'practice',10:'ui-catalog',11:'restoration-report'};
   const file = 'docs/' + (related[n] || 'outline') + '.md';
   const md = Buffer.from(get('contents/' + file + '?ref=main').content,'base64').toString('utf8');
-  const records = comments(n).filter(c=> c.user.id===ownerId && c.body?.includes('实践记录') &&
-    !c.body.includes('<!-- talk-gpt:')).slice(-5).map(c=>({id:c.id,text:c.body.slice(0,2600)}));
-  return {data:{title:issue.title,description:issue.body?.slice(0,3600),question:question.slice(0,2400),
-    records,source:file,document:md.slice(0,16000)}};
+  return discussionContext(issue, question, file, md, comments(n));
 }
 
 function queue(since) {
@@ -91,6 +100,9 @@ function fresh(job,item) {
   return current(job,item,comments(job.number));
 }
 function prepare(job,item) {
+  if (job.kind === 'topic' && job.question.length > 2400) {
+    return render(job,{status:'reply',summary:'问题过长，请把问题拆成几条较短的 /gpt 评论，每条不超过 2400 字符。',points:[]});
+  }
   const {data,incomplete} = job.kind==='pr' ? reviewInput(item) : discussionInput(item,job.question);
   return render(job,generate(job,data),incomplete);
 }
