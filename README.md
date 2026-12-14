@@ -16,6 +16,7 @@
 | [docs/restoration-report.md](docs/restoration-report.md) | **还原度实验报告**：50 个 Pinterest 卡片 UI 的两轮还原分数、能做到与做不到的视觉、有效提示词写法 |
 | [docs/practice.md](docs/practice.md) | **取包与实践指南**：怎么申请完整包、核对哈希、跑实践 |
 | [docs/baseline.md](docs/baseline.md) | 维护者本机的实践基线结果 |
+| [GPT 协作](docs/gpt-collaboration.md) | 自动审查 PR，维护者用 `/gpt` 在议题中提问，合并由维护者决定 |
 | [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
 | [tools/practice.sh](tools/practice.sh) | 离线实践脚本，生成实践记录 |
 | [samples/](samples/) | 样例卡片 JSON，供校验对比 |
