@@ -1,5 +1,7 @@
 # create-theme-card skill 迭代变更说明（2026-12-14）
 
+**验收状态：待验收。** 按 [docs/iterations/README.md](README.md) 的验收标准，还没有人通过 codex bridge 或 claude bridge 在真实飞书环境实际调用过这份候选包，也没有做美观度打分。下面的"验证"一节只是静态校验（schema + 本仓库自带测试脚本），不构成验收；有人完成真实验收后，请直接编辑本文件更新这一状态，并补上执行者、使用的 bridge、生成证据和美观度分数。
+
 候选迭代包，由 morita 在另一个工作环境里对 `create-theme-card-latest-local-20261212.zip` 做的改动，这里同步记录并附上候选包供申请方比对。**和 [docs/practice.md](../practice.md) 里钉住的基线包不是同一份**，没有替换基线，也没有重新跑 `tools/practice.sh` 的完整回归（见下方“未做的事”）；在议题讨论里引用这份候选包的实践记录时请明确标注是针对候选迭代、不是基线。
 
 按本仓库惯例，基线包不提交进源码树，只通过非公开渠道分发；但这次是 morita 本人明确要求把候选包同步进本仓库。原计划用 GitHub Release 附件分发（不进源码树，更接近现有惯例），但当前会话的 GitHub 权限不允许创建 Release（`Creating, editing, or deleting releases is not permitted for this session type`），所以改为直接提交进 [`candidates/2026-12-14-create-theme-card/`](../../candidates/2026-12-14-create-theme-card/)。发布前已过敏感信息扫描（未发现密钥、凭证、真实 app/table ID 或其他人员路径）：
