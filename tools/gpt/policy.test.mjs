@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { paused } from './worker.mjs';
 import { requestText, eligibleTopic, eligiblePR, marker, alreadyPosted,
   current, pendingQuestions, render, redact, runBatch } from './policy.mjs';
 
@@ -7,6 +8,23 @@ const owner = { id: 15305918, type: 'User' };
 const labels = (...names) => names.map(name => ({ name }));
 const topic = { kind: 'topic', number: 1, id: 888 };
 const pr = { kind: 'pr', number: 23, sha: 'a'.repeat(40), base: 'b'.repeat(40) };
+
+test('either pause variable is honored even on a subsequent page', () => {
+  const first = {variables: Array.from({length:100}, (_,i) => ({name:'OTHER_'+i, value:'off'}))};
+  assert.equal(paused(() => [first]), false);
+  for (const [name, value] of [['DEVLOOP_PAUSED','True'], ['DEVLOOP_REVIEWER',' OFF ']]) {
+    assert.equal(paused(path => {
+      assert.equal(path, 'actions/variables');
+      return [first, {variables:[{name, value}]}];
+    }), true);
+  }
+});
+
+test('render removes all C0 and C1 control characters from model text', () => {
+  const controls = String.fromCharCode(0, 31, 127, 128, 159);
+  const text = render(pr, {status:'clear',summary:'甲'+controls+'乙',points:[]});
+  assert.match(text, /甲 乙/);
+});
 
 test('only the owner can ask GPT with a leading command and a question', () => {
   for (const body of ['  /GpT  如何验证？  ', '@GPT 如何验证？']) {

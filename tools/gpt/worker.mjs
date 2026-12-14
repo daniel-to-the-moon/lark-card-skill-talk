@@ -30,9 +30,12 @@ function api(endpoint, options = {}) {
 const get = path => api(apiRoot + '/' + path);
 const all = path => api(apiRoot + '/' + path + (path.includes('?') ? '&' : '?') + 'per_page=100',{pages:true});
 const comments = n => all('issues/' + n + '/comments');
-function paused() {
-  const vars = Object.fromEntries(get('actions/variables?per_page=100').variables.map(v=>[v.name,v.value.toLowerCase()]));
-  return vars.DEVLOOP_PAUSED === 'true' || vars.DEVLOOP_REVIEWER === 'off';
+export function paused(fetchPages = all) {
+  // Unlike list endpoints, each page wraps its results in a variables array.
+  const pages = fetchPages('actions/variables');
+  return pages.some(page => page.variables.some(({name,value}) =>
+    (name === 'DEVLOOP_PAUSED' && value.trim().toLowerCase() === 'true') ||
+    (name === 'DEVLOOP_REVIEWER' && value.trim().toLowerCase() === 'off')));
 }
 function verifyTarget() {
   const target = api(apiRoot);

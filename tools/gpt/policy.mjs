@@ -66,7 +66,7 @@ export function redact(text) {
 }
 function plain(text, limit) {
   if (typeof text !== 'string' || !text.trim()) throw new Error('invalid response');
-  return redact(text).trim().replace(/[\s\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069]+/gu,' ')
+  return redact(text).trim().replace(/[\s\p{Cc}\u200b-\u200f\u202a-\u202e\u2066-\u2069]+/gu,' ')
     .replace(/(?:https?:\/\/|www\.)\S+/gi,'[链接已省略]').replace(/@/g,'＠').replace(/#/g,'＃')
     .replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/([\\`*_~\[\]|])/g,'\\$1').slice(0,limit);
 }
