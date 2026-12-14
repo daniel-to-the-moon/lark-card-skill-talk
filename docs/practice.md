@@ -21,7 +21,15 @@
 | `create-lark-card-1.0.12.zip` | 早期版本 Skill（v1.0.12），用于对比 | 1086982 | `c8a65c68db469798d6c344c32e4ab4406eb58d939aa8bdb39574f5177d9f48bf` |
 | `create-theme-card-evaluation-project-20261212.zip` | 评测项目（Harness、测试用例、实验记录） | 3518695 | `c4879c89e5739843f4d0e674cb617094885951a49bb04c0e27fe60d8210bcb5b` |
 
-当前版本 Skill 解压后，包内 `SOURCE-MANIFEST.json` 记录的目录树哈希应为：
+此外有一份**候选迭代包**，对基线做了小范围改动（详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)），发布前已过敏感信息扫描，改用 Release 附件公开分发，不走上面的非公开渠道：
+
+| 包 | 用途 | 大小（字节） | SHA-256 |
+| :--- | :--- | :--- | :--- |
+| `create-theme-card-iterated-20261214.zip` | 候选迭代：修复硬编码个人 Node 路径/内网 npm registry、补全双语摘要规则 | 1238532 | `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703` |
+
+这份候选包**没有**替换下面钉住的基线哈希，也没有跑过完整的 `tools/practice.sh` 回归；引用它的实践记录请在评论里明确标注“候选迭代”而不是“基线”。
+
+当前版本 Skill（基线）解压后，包内 `SOURCE-MANIFEST.json` 记录的目录树哈希应为：
 
 ```
 treeSHA256 = 3c074ec16db2d2ab80f39765e33f587adb4d963cb4b5faecbbdcae65c649e37e
