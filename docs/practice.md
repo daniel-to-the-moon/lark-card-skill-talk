@@ -21,7 +21,7 @@
 | `create-lark-card-1.0.12.zip` | 早期版本 Skill（v1.0.12），用于对比 | 1086982 | `c8a65c68db469798d6c344c32e4ab4406eb58d939aa8bdb39574f5177d9f48bf` |
 | `create-theme-card-evaluation-project-20261212.zip` | 评测项目（Harness、测试用例、实验记录） | 3518695 | `c4879c89e5739843f4d0e674cb617094885951a49bb04c0e27fe60d8210bcb5b` |
 
-此外有一份**候选迭代包**，对基线做了小范围改动（详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)），发布前已过敏感信息扫描，改用 Release 附件公开分发，不走上面的非公开渠道：
+此外有一份**候选迭代包**，对基线做了小范围改动（详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)）。这是 morita 本人明确要求同步进本仓库的候选包，发布前已过敏感信息扫描，直接提交在 [`candidates/2026-12-14-create-theme-card/`](../candidates/2026-12-14-create-theme-card/)，不走上面的非公开渠道，也不是基线分发方式的变更：
 
 | 包 | 用途 | 大小（字节） | SHA-256 |
 | :--- | :--- | :--- | :--- |

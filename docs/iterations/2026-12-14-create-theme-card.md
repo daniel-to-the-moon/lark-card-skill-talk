@@ -2,11 +2,11 @@
 
 候选迭代包，由 morita 在另一个工作环境里对 `create-theme-card-latest-local-20261212.zip` 做的改动，这里同步记录并附上候选包供申请方比对。**和 [docs/practice.md](../practice.md) 里钉住的基线包不是同一份**，没有替换基线，也没有重新跑 `tools/practice.sh` 的完整回归（见下方“未做的事”）；在议题讨论里引用这份候选包的实践记录时请明确标注是针对候选迭代、不是基线。
 
-候选包不直接提交进本仓库源码树，按本仓库惯例通过 Release 附件分发，并发布前已过敏感信息扫描（未发现密钥、凭证、真实 app/table ID 或其他人员路径）：
+按本仓库惯例，基线包不提交进源码树，只通过非公开渠道分发；但这次是 morita 本人明确要求把候选包同步进本仓库。原计划用 GitHub Release 附件分发（不进源码树，更接近现有惯例），但当前会话的 GitHub 权限不允许创建 Release（`Creating, editing, or deleting releases is not permitted for this session type`），所以改为直接提交进 [`candidates/2026-12-14-create-theme-card/`](../../candidates/2026-12-14-create-theme-card/)。发布前已过敏感信息扫描（未发现密钥、凭证、真实 app/table ID 或其他人员路径）：
 
 | 包 | 用途 | 大小（字节） | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| `create-theme-card-iterated-20261214.zip` | 候选迭代（见下方改动），对应 Release [`create-theme-card-iterated-20261214`](../../../releases/tag/create-theme-card-iterated-20261214) | 1238532 | `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703` |
+| `create-theme-card-iterated-20261214.zip` | 候选迭代（见下方改动），路径 [`candidates/2026-12-14-create-theme-card/create-theme-card-iterated-20261214.zip`](../../candidates/2026-12-14-create-theme-card/create-theme-card-iterated-20261214.zip) | 1238532 | `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703` |
 
 ## 输入
 - `create-theme-card-latest-local-20261212.zip`：本机当前安装的 create-theme-card skill。
