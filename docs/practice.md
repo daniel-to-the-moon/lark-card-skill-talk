@@ -21,7 +21,16 @@
 | `create-lark-card-1.0.12.zip` | 早期版本 Skill（v1.0.12），用于对比 | 1086982 | `c8a65c68db469798d6c344c32e4ab4406eb58d939aa8bdb39574f5177d9f48bf` |
 | `create-theme-card-evaluation-project-20261212.zip` | 评测项目（Harness、测试用例、实验记录） | 3518695 | `c4879c89e5739843f4d0e674cb617094885951a49bb04c0e27fe60d8210bcb5b` |
 
-当前版本 Skill 解压后，包内 `SOURCE-MANIFEST.json` 记录的目录树哈希应为：
+此外有一份**候选迭代包**，对基线做了小范围改动（详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)）。这是 morita 本人明确要求同步进本仓库的候选包，发布前已过敏感信息扫描，直接提交在 [`candidates/2026-12-14-create-theme-card/`](../candidates/2026-12-14-create-theme-card/)，不走上面的非公开渠道，也不是基线分发方式的变更：
+
+| 包 | 用途 | 大小（字节） | SHA-256 |
+| :--- | :--- | :--- | :--- |
+| `create-theme-card-iterated-20261214.zip` | 候选迭代 v1：修复硬编码个人 Node 路径/内网 npm registry、补全双语摘要规则 | 1238532 | `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703` |
+| `create-theme-card-iterated-20261214-v2.zip` | 候选迭代 v2：在 v1 基础上新增"同组指标卡视觉重点"和"周期性播报结论句"规则 | 1219258 | `12a7c65c1e50348ea815335d5432538e776bf399493560f13adbac7fd755a4c4` |
+
+这两份候选包**都没有**替换下面钉住的基线哈希，也没有跑过完整的 `tools/practice.sh` 回归；引用它们的实践记录请在评论里明确标注"候选迭代 v1/v2"而不是"基线"。验收标准见 [docs/iterations/README.md](iterations/README.md)：候选要通过 codex bridge 或 claude bridge 在真实飞书环境实际调用、验收后打完美观度分，才算验收通过。v1 完成了一轮真实生成+发送（claude 无头路径，非 cc-feishu-bridge 本体，严格说不满足"bridge 本体"要求），morita 看了真实渲染打分 1/10（执行侧自评 7.0/10 不可采信），**不通过，不计入验收**。v2 状态是**待验收**，详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)。
+
+当前版本 Skill（基线）解压后，包内 `SOURCE-MANIFEST.json` 记录的目录树哈希应为：
 
 ```
 treeSHA256 = 3c074ec16db2d2ab80f39765e33f587adb4d963cb4b5faecbbdcae65c649e37e
