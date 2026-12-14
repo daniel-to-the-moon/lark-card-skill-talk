@@ -1,6 +1,6 @@
 # create-theme-card skill 迭代变更说明（2026-12-14）
 
-**验收状态：v1 已验收但美观度不合格（morita 人工打分 1/10），已发 v2 候选 `create-theme-card-iterated-20261214-v2.zip`，v2 待验收。**
+**验收状态：待验收。** v1 完成了一轮真实生成+发送（claude 无头路径，非 cc-feishu-bridge 本体），但按 [docs/iterations/README.md](README.md) 的标准严格说还缺 bridge 本体调用；morita 看了真实渲染后打分 1/10，不通过，所以**不计入"验收通过"**，只作为失败案例记录根因。已发 v2 候选 `create-theme-card-iterated-20261214-v2.zip` 修复，v2 同样待验收。
 
 ## v2（美观度修复，待验收）
 
@@ -19,16 +19,17 @@ v2 只改了 SKILL.md 这一节，新增两条规则（没有改视觉主题体�
 
 **v2 还没有真实验收**：只跑过本仓库自带的 `validate_card.ts` 和 `scripts/test_*.mjs`（全部通过），新规则对真实生成效果的影响没有验证过，需要再跑一次 G1、让 morita 看真实渲染并重新打分。
 
-## v1（已验收，美观度不合格）
+## v1（真实生成+发送已完成，美观度不通过，不计入验收）
 
-## 验收记录（2026-12-14，G1 周报卡片）
+## 生成记录（2026-12-14，G1 周报卡片，不是通过验收）
 
-- **执行者与路径**：Claude Code 2.1.330 无头模式（`claude -p`），代表 morita 在他本人 Mac 上执行。这是 **claude bridge 的等价路径，不是 cc-feishu-bridge 本体**——那台机器 PATH 里没有 `cc-feishu-bridge` 和 `codex` 命令，所以这次既没有从飞书聊天发起，也没有经过 codex bridge；以后有人走 bridge 本体验收时请替换/补充这条记录，不要合并成一条。
+- **执行者与路径**：Claude Code 2.1.330 无头模式（`claude -p`），代表 morita 在他本人 Mac 上执行。这是 **claude bridge 的等价路径，不是 cc-feishu-bridge 本体**——那台机器 PATH 里没有 `cc-feishu-bridge` 和 `codex` 命令，所以这次既没有从飞书聊天发起，也没有经过 codex bridge；按 [docs/iterations/README.md](README.md) 的标准，这一条本身就不满足"通过 bridge 本体调用"，以后有人走 bridge 本体验收时请替换/补充这条记录，不要合并成一条。
 - **隔离与哈希**：候选包装进一个空工程的 `.claude/skills/`，用 `--setting-sources project` 只加载项目级 skill，没有碰这台机器已装的基线 skill。候选包 SHA-256 核对为 `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703`，和上面表格一致。
 - **任务**：`docs/practice.md` 的 G1（周报数据卡片），用文档给定的原始数字，没有占位数据。
 - **生成与校验**：子进程约 2 分 36 秒；`validate_card.ts` 一次通过，独立重跑一遍仍通过；`compile_card_for_lark_send.mjs` 编译成功（自定义色 `section_muted` 编译为 `cus-0`）；没有选用任何内置主题（dashboard/modern-minimal/custom-visual 均未使用）。
-- **真实发送**：用 bridge 机器人凭证通过 OpenAPI 发给 morita 本人（白名单内），返回 `code=0 success`，`message_id=om_x100b7ecfef2384b4de631ad49a3d4b8`。完整 JSON 留在 morita 本机 `/private/tmp/claude-501/s/359746654244/scratchpad/run/out/G1.card.json`（及编译后的 `G1.card.send.json`），未带回本仓库。
-- **美观度评分：7.0/10**（只依据 JSON 结构判断，没有看到真实渲染；评分口径是执行者自行判断，没有套用 `docs/restoration-report.md` 的七维口径）。加分：数据忠实、无编造；标题/小节标签/指标卡层级清楚；两列等权重 + stretch，移动端会自动堆叠；统一 `grey-50` 底和 12px 内边距；环比用绿色强调。扣分：未用任何主题，偏朴素，无图表/趋势/结论句；第三、四张卡缺对比信息，信息密度不均；无来源/日期；四张卡底色完全相同，缺重点区分。结论："合格的基线卡片"，不算精致。
+- **真实发送**：用 bridge 机器人凭证通过 OpenAPI 发给 morita 本人（白名单内），API 返回成功。发送证据（message_id、生成产物在 morita 本机的具体路径）按仓库规则不贴在公开文档里，只在项目线程里留存，需要时向 morita 本人核对。
+- **执行侧自评（不计入验收美观度）：7.0/10**。这只是执行者当时只依据 JSON 结构、用自定口径给出的主观判断，没有看到真实渲染，也没有套用 `docs/restoration-report.md` 的统一评测口径，**不能代表验收结论**。
+- **morita 人工评分（权威分数）：1/10**，看了飞书真实渲染截图后给出。截图显示：没有用任何主题，四张指标卡完全等重的灰色方块，没有结论句，观感很"默认 AI 输出"。这个分数和执行侧自评差 6 分，说明自评分不能单独采信，必须有人看真实渲染才算数。
 
 **没覆盖到的，明确记录，不算已验收**：
 - **官方预览**：`@lark/card-preview@0.0.6` 在公网 npm 上这次返回 404，没有生成本地预览图，也没有伪造替代图。
