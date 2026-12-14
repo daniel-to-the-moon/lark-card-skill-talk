@@ -1,6 +1,21 @@
 # create-theme-card skill 迭代变更说明（2026-12-14）
 
-**验收状态：待验收。** 按 [docs/iterations/README.md](README.md) 的验收标准，还没有人通过 codex bridge 或 claude bridge 在真实飞书环境实际调用过这份候选包，也没有做美观度打分。下面的"验证"一节只是静态校验（schema + 本仓库自带测试脚本），不构成验收；有人完成真实验收后，请直接编辑本文件更新这一状态，并补上执行者、使用的 bridge、生成证据和美观度分数。
+**验收状态：已验收（claude 无头路径，非 cc-feishu-bridge 本体；部分项未覆盖，见下）。**
+
+## 验收记录（2026-12-14，G1 周报卡片）
+
+- **执行者与路径**：Claude Code 2.1.330 无头模式（`claude -p`），代表 morita 在他本人 Mac 上执行。这是 **claude bridge 的等价路径，不是 cc-feishu-bridge 本体**——那台机器 PATH 里没有 `cc-feishu-bridge` 和 `codex` 命令，所以这次既没有从飞书聊天发起，也没有经过 codex bridge；以后有人走 bridge 本体验收时请替换/补充这条记录，不要合并成一条。
+- **隔离与哈希**：候选包装进一个空工程的 `.claude/skills/`，用 `--setting-sources project` 只加载项目级 skill，没有碰这台机器已装的基线 skill。候选包 SHA-256 核对为 `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703`，和上面表格一致。
+- **任务**：`docs/practice.md` 的 G1（周报数据卡片），用文档给定的原始数字，没有占位数据。
+- **生成与校验**：子进程约 2 分 36 秒；`validate_card.ts` 一次通过，独立重跑一遍仍通过；`compile_card_for_lark_send.mjs` 编译成功（自定义色 `section_muted` 编译为 `cus-0`）；没有选用任何内置主题（dashboard/modern-minimal/custom-visual 均未使用）。
+- **真实发送**：用 bridge 机器人凭证通过 OpenAPI 发给 morita 本人（白名单内），返回 `code=0 success`，`message_id=om_x100b7ecfef2384b4de631ad49a3d4b8`。完整 JSON 留在 morita 本机 `/private/tmp/claude-501/s/359746654244/scratchpad/run/out/G1.card.json`（及编译后的 `G1.card.send.json`），未带回本仓库。
+- **美观度评分：7.0/10**（只依据 JSON 结构判断，没有看到真实渲染；评分口径是执行者自行判断，没有套用 `docs/restoration-report.md` 的七维口径）。加分：数据忠实、无编造；标题/小节标签/指标卡层级清楚；两列等权重 + stretch，移动端会自动堆叠；统一 `grey-50` 底和 12px 内边距；环比用绿色强调。扣分：未用任何主题，偏朴素，无图表/趋势/结论句；第三、四张卡缺对比信息，信息密度不均；无来源/日期；四张卡底色完全相同，缺重点区分。结论："合格的基线卡片"，不算精致。
+
+**没覆盖到的，明确记录，不算已验收**：
+- **官方预览**：`@lark/card-preview@0.0.6` 在公网 npm 上这次返回 404，没有生成本地预览图，也没有伪造替代图。
+- **真实渲染截图**：飞书客户端里的实际渲染（手机端、电脑端、深色模式）还需要 morita 自己看一眼确认，执行者拿不到这个截图。
+- **双语摘要规则**：这次任务本身是纯中文、没有 `config.locales` 双语，所以这次迭代新加的 `config.summary.i18n_content` 规则没有被触发，仍未覆盖。
+- **Node 路径可移植性**：候选包改动确实在这台机器上没有因写死路径报错，但子进程是靠执行者在提示里给的 Node 22 路径跑起来的，所以这只说明"没有触发写死的旧路径"，不算是对新加的 `node -v` 检查提示的实测。
 
 候选迭代包，由 morita 在另一个工作环境里对 `create-theme-card-latest-local-20261212.zip` 做的改动，这里同步记录并附上候选包供申请方比对。**和 [docs/practice.md](../practice.md) 里钉住的基线包不是同一份**，没有替换基线，也没有重新跑 `tools/practice.sh` 的完整回归（见下方“未做的事”）；在议题讨论里引用这份候选包的实践记录时请明确标注是针对候选迭代、不是基线。
 
