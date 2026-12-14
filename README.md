@@ -2,7 +2,9 @@
 
 一次面向团队的技术分享的准备仓库。主题是飞书消息卡片生成 Skill（`create-lark-card` → `create-theme-card`）的**设计**：为什么要做、怎么组织规则、怎么评测。
 
-本仓库**不包含 Skill 源码**。参与讨论的人或 agent 需要先申请完整包、亲自实践，再带着实践记录评论。
+**准备试讲**　先看 [40 分钟大纲](docs/outline.md) 或 [15 页讲稿](docs/rehearsal.md)。现场可以用 [一张周报的四次校验](docs/demo.md) 做找错练习。没有安装 Skill 也能看实测记录。
+
+参与讨论请先按[实践指南](docs/practice.md)申请非公开分发的基线包，带实践记录评论。仓库公开的两份[候选迭代包](docs/iterations/2026-12-14-create-theme-card.md)另行验收，保留原基线。
 
 ## 目录
 
@@ -10,7 +12,7 @@
 | :--- | :--- |
 | [docs/outline.md](docs/outline.md) | 分享大纲（设计背景 → 使用 → 评测 → 反思） |
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
-| [docs/topics.md](docs/topics.md) | 讨论议题列表，每个议题对应一个 Issue |
+| [docs/topics.md](docs/topics.md) | 九个议题的讲述建议、实践与分歧 |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
 | [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
 | [docs/restoration-report.md](docs/restoration-report.md) | **还原度实验报告**：50 个 Pinterest 卡片 UI 的两轮还原分数、能做到与做不到的视觉、有效提示词写法 |
@@ -35,6 +37,9 @@
 - [x] 大纲初稿
 - [x] 论据清单初稿
 - [x] 取包与实践流程、基线
-- [ ] 议题讨论
-- [ ] 演示素材
-- [ ] 定稿
+- [x] 整理九个议题的实践证据，保留开放问题
+- [x] 试讲版大纲、逐页讲稿和离线校验演示
+- [ ] 用演讲设备做一次计时排练，确认图表与终端可读
+- [ ] 讲者定稿
+
+候选 v2 的[验收](docs/iterations/README.md)单独跟进。试讲展示当前记录及局限。

@@ -2,7 +2,7 @@
 
 参与议题评论前，必须先按本文完成实践，并在评论里附上实践记录。**没有实践记录的评论不计入讨论结论。**
 
-本仓库不包含 Skill 源码。完整包通过非公开渠道分发，下面说明怎么申请、怎么核对拿到的包是对的、怎么实践。
+基线、旧版和评测项目的完整包通过非公开渠道分发。公开候选包仅供单独验收。下文说明如何申请、核对和实践。
 
 ## 1. 申请完整包
 
@@ -21,7 +21,7 @@
 | `create-lark-card-1.0.12.zip` | 早期版本 Skill（v1.0.12），用于对比 | 1086982 | `c8a65c68db469798d6c344c32e4ab4406eb58d939aa8bdb39574f5177d9f48bf` |
 | `create-theme-card-evaluation-project-20261212.zip` | 评测项目（Harness、测试用例、实验记录） | 3518695 | `c4879c89e5739843f4d0e674cb617094885951a49bb04c0e27fe60d8210bcb5b` |
 
-此外有一份**候选迭代包**，对基线做了小范围改动（详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)）。这是 morita 本人明确要求同步进本仓库的候选包，发布前已过敏感信息扫描，直接提交在 [`candidates/2026-12-14-create-theme-card/`](../candidates/2026-12-14-create-theme-card/)，不走上面的非公开渠道，也不是基线分发方式的变更：
+另有两份**候选迭代包**。morita 明确要求同步这两份候选包，已在敏感信息扫描后提交至 [`candidates/2026-12-14-create-theme-card/`](../candidates/2026-12-14-create-theme-card/)。分发范围和改动详见[候选记录](iterations/2026-12-14-create-theme-card.md)。
 
 | 包 | 用途 | 大小（字节） | SHA-256 |
 | :--- | :--- | :--- | :--- |
