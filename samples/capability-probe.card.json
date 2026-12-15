@@ -1,0 +1,501 @@
+{
+ "schema": "2.0",
+ "config": {
+  "summary": {
+   "content": "组件能力探针：进度图、标签、按钮、表格、选择器实测"
+  },
+  "style": {
+   "color": {
+    "section_muted": {
+     "light_mode": "rgba(143, 149, 158, 1)",
+     "dark_mode": "rgba(168, 173, 181, 1)"
+    },
+    "probe_surface": {
+     "light_mode": "rgba(245,246,247,1)",
+     "dark_mode": "rgba(43,47,54,1)"
+    }
+   },
+   "text_size": {
+    "ct_xl": {
+     "default": "xxx-large",
+     "pc": "xxx-large",
+     "mobile": "xx-large"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "vertical_spacing": "0px",
+  "padding": "0px 0px 0px 0px",
+  "elements": [
+   {
+    "tag": "div",
+    "icon": {
+     "tag": "standard_icon",
+     "token": "app-default_outlined",
+     "color": "blue"
+    },
+    "text_size": "heading",
+    "margin": "20px 20px 0px 20px",
+    "text": {
+     "tag": "plain_text",
+     "content": "组件能力探针",
+     "text_align": "left"
+    }
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>用于宣讲手册实测：每块对应一条能力结论</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "4px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>1 图表做进度：环形 circularProgress 与条形 linearProgress</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "column_set",
+    "flex_mode": "stretch",
+    "horizontal_spacing": "12px",
+    "margin": "8px 20px 0px 20px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "课程完成度",
+        "text_align": "left",
+        "text_size": "notation",
+        "margin": "0px 0px 0px 0px"
+       },
+       {
+        "tag": "chart",
+        "height": "120px",
+        "preview": false,
+        "chart_spec": {
+         "type": "circularProgress",
+         "data": {
+          "values": [
+           {
+            "name": "进度",
+            "value": 0.68
+           }
+          ]
+         },
+         "valueField": "value",
+         "categoryField": "name",
+         "background": "#F5F6F7",
+         "color": [
+          "#3370FF"
+         ],
+         "media": [],
+         "animation": false,
+         "padding": 0,
+         "legends": {
+          "visible": false
+         },
+         "radius": 0.9,
+         "innerRadius": 0.75,
+         "cornerRadius": 20,
+         "maxValue": 1,
+         "indicator": {
+          "visible": true,
+          "title": {
+           "style": {
+            "text": "68%",
+            "fontSize": 20,
+            "fill": "#1F2329"
+           }
+          }
+         }
+        }
+       }
+      ],
+      "padding": "12px 12px 12px 12px",
+      "background_style": "probe_surface"
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "markdown",
+        "content": "本周目标",
+        "text_align": "left",
+        "text_size": "notation",
+        "margin": "0px 0px 0px 0px"
+       },
+       {
+        "tag": "markdown",
+        "content": "**68%**",
+        "text_align": "left",
+        "text_size": "ct_xl",
+        "margin": "0px 0px 0px 0px"
+       },
+       {
+        "tag": "chart",
+        "height": "24px",
+        "preview": false,
+        "chart_spec": {
+         "type": "linearProgress",
+         "data": {
+          "values": [
+           {
+            "name": "进度",
+            "value": 0.68
+           }
+          ]
+         },
+         "xField": "value",
+         "yField": "name",
+         "background": "#F5F6F7",
+         "color": [
+          "#34C724"
+         ],
+         "media": [],
+         "animation": false,
+         "padding": 0,
+         "legends": {
+          "visible": false
+         },
+         "cornerRadius": 6,
+         "bandWidth": 12,
+         "maxValue": 1,
+         "axes": [
+          {
+           "orient": "left",
+           "visible": false
+          },
+          {
+           "orient": "bottom",
+           "visible": false,
+           "min": 0,
+           "max": 1
+          }
+         ]
+        }
+       }
+      ],
+      "padding": "12px 12px 12px 12px",
+      "background_style": "probe_surface"
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>2 富文本内联：标签、数字角标、本地时间、带图标链接、表情</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<text_tag color='green'>已完成</text_tag> <text_tag color='orange'>待复习</text_tag> 未读 <number_tag background_color='red' font_color='white'>9</number_tag>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "8px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "发送时间：<local_datetime millisecond='1797300000000' format_type='date_num'></local_datetime>　<link icon='link-copy_outlined' url='https://github.com/daniel-to-the-moon/lark-card-skill-talk'>项目仓库</link>　:OK: :THUMBSUP:",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "8px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>3 按钮样式</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "column_set",
+    "flex_mode": "stretch",
+    "horizontal_spacing": "8px",
+    "margin": "8px 20px 0px 20px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "button",
+        "type": "primary_filled",
+        "width": "fill",
+        "text": {
+         "tag": "plain_text",
+         "content": "primary_filled",
+         "text_align": "left"
+        },
+        "behaviors": [
+         {
+          "type": "open_url",
+          "default_url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "button",
+        "type": "laser",
+        "width": "fill",
+        "text": {
+         "tag": "plain_text",
+         "content": "laser",
+         "text_align": "left"
+        },
+        "behaviors": [
+         {
+          "type": "open_url",
+          "default_url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "button",
+        "type": "default",
+        "width": "fill",
+        "text": {
+         "tag": "plain_text",
+         "content": "default",
+         "text_align": "left"
+        },
+        "behaviors": [
+         {
+          "type": "open_url",
+          "default_url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>4 原生表格（只能放在 body 顶层）</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "table",
+    "margin": "8px 20px 0px 20px",
+    "page_size": 5,
+    "row_height": "low",
+    "header_style": {
+     "text_align": "left",
+     "text_size": "normal",
+     "background_style": "grey",
+     "text_color": "default",
+     "bold": true,
+     "lines": 1
+    },
+    "columns": [
+     {
+      "name": "c",
+      "display_name": "组件",
+      "data_type": "text",
+      "width": "auto"
+     },
+     {
+      "name": "n",
+      "display_name": "数量",
+      "data_type": "number",
+      "width": "auto"
+     },
+     {
+      "name": "s",
+      "display_name": "状态",
+      "data_type": "options",
+      "width": "auto"
+     }
+    ],
+    "rows": [
+     {
+      "c": "chart",
+      "n": 13,
+      "s": [
+       {
+        "text": "可用",
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "c": "img_combination",
+      "n": 0,
+      "s": [
+       {
+        "text": "需图片",
+        "color": "orange"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>5 选择类组件（不放表单）</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "column_set",
+    "flex_mode": "stretch",
+    "horizontal_spacing": "8px",
+    "margin": "8px 20px 0px 20px",
+    "columns": [
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "select_static",
+        "placeholder": {
+         "tag": "plain_text",
+         "content": "选择主题",
+         "text_align": "left"
+        },
+        "width": "fill",
+        "behaviors": [
+         {
+          "type": "callback",
+          "value": {
+           "probe": "theme"
+          }
+         }
+        ],
+        "options": [
+         {
+          "text": {
+           "tag": "plain_text",
+           "content": "dashboard",
+           "text_align": "left"
+          },
+          "value": "d"
+         },
+         {
+          "text": {
+           "tag": "plain_text",
+           "content": "modern-minimal",
+           "text_align": "left"
+          },
+          "value": "m"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "column",
+      "width": "weighted",
+      "weight": 1,
+      "elements": [
+       {
+        "tag": "date_picker",
+        "placeholder": {
+         "tag": "plain_text",
+         "content": "选择日期",
+         "text_align": "left"
+        },
+        "width": "fill",
+        "behaviors": [
+         {
+          "type": "callback",
+          "value": {
+           "probe": "date"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>6 勾选器与折叠面板</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "checker",
+    "margin": "8px 20px 0px 20px",
+    "checked": false,
+    "overall_checkable": true,
+    "checked_style": {
+     "show_strikethrough": true,
+     "opacity": 0.6
+    },
+    "text": {
+     "tag": "plain_text",
+     "content": "读完手册第 3 章",
+     "text_align": "left"
+    }
+   },
+   {
+    "tag": "collapsible_panel",
+    "expanded": false,
+    "margin": "8px 20px 20px 20px",
+    "padding": "0px 16px 12px 16px",
+    "background_color": "grey-50",
+    "border": {
+     "color": "grey",
+     "corner_radius": "8px"
+    },
+    "header": {
+     "title": {
+      "tag": "markdown",
+      "content": "展开看说明",
+      "text_align": "left"
+     },
+     "padding": "8px 16px 8px 16px",
+     "icon": {
+      "tag": "standard_icon",
+      "token": "down_outlined",
+      "color": "grey"
+     },
+     "icon_position": "right",
+     "icon_expanded_angle": -180
+    },
+    "elements": [
+     {
+      "tag": "markdown",
+      "content": "折叠内容：只承载追溯细节。",
+      "text_align": "left",
+      "text_size": "notation",
+      "margin": "0px 0px 0px 0px"
+     }
+    ]
+   }
+  ]
+ }
+}
