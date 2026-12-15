@@ -1,0 +1,91 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "width_mode": "fill",
+    "summary": {
+      "content": "create-theme-card 能力介绍"
+    }
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "create-theme-card 能力介绍"
+    },
+    "template": "indigo",
+    "subtitle": {
+      "tag": "plain_text",
+      "content": "一句话需求，生成主题卡片"
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "8px",
+    "elements": [
+      {
+        "tag": "markdown",
+        "content": "**它能做什么**\n用自然语言描述你要的卡片（如周报、发布复盘、数据趋势），create-theme-card 帮你生成可直接发送的飞书卡片，统一配色与版式。"
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>适用场景</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**周报 / 复盘 / 通知**",
+                "text_size": "heading"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>输出</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**飞书卡片 JSON 2.0**",
+                "text_size": "heading"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "**怎么用**\n1. 说清楚卡片用途和受众\n2. 给出要展示的数据或原文\n3. 检查预览后发送到群"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>有问题或建议，欢迎在团队群里反馈。</font>",
+        "text_size": "notation"
+      }
+    ]
+  }
+}

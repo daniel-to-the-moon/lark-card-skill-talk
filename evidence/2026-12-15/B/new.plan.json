@@ -1,0 +1,5 @@
+{"title":"本周学习小结","summary":"本周学习小结","accent":"butter","blocks":[
+{"type":"metrics","items":[["已学","21 节"],["待学","4 节"],["笔记","15 篇"]]},
+{"type":"trend","values":[30,22,52,26,40,35,44],"kind":"line"},
+{"type":"progress","done":21,"total":25},
+{"type":"details","title":"下周计划","lines":["准备期末模拟考","整理错题本","复习市场营销第 5 章"],"open":false}]}

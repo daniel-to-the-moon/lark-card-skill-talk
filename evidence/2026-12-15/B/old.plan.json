@@ -1,0 +1,5 @@
+{"title":"本周学习小结","summary":"本周学习小结","accent":"butter","blocks":[
+{"type":"metrics","items":[["已学","17 节"],["待学","8 节"],["笔记","12 篇"]]},
+{"type":"trend","values":[18,24,21,34,28,46,38],"kind":"line"},
+{"type":"progress","done":17,"total":25},
+{"type":"details","title":"下周计划","lines":["复习统计学第 3 章","重做两套错题"],"open":false}]}

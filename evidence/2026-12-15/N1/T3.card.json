@@ -1,0 +1,86 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "width_mode": "fill"
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "1～6 月活跃用户趋势"
+    },
+    "template": "blue"
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "8px",
+    "elements": [
+      {
+        "tag": "chart",
+        "element_id": "mau_chart",
+        "aspect_ratio": "16:9",
+        "color_theme": "brand",
+        "preview": true,
+        "chart_spec": {
+          "type": "line",
+          "data": [
+            {
+              "id": "mau",
+              "values": [
+                {
+                  "month": "1月",
+                  "users": 5200
+                },
+                {
+                  "month": "2月",
+                  "users": 5600
+                },
+                {
+                  "month": "3月",
+                  "users": 6100
+                },
+                {
+                  "month": "4月",
+                  "users": 6000
+                },
+                {
+                  "month": "5月",
+                  "users": 6800
+                },
+                {
+                  "month": "6月",
+                  "users": 7300
+                }
+              ]
+            }
+          ],
+          "xField": "month",
+          "yField": "users",
+          "point": {
+            "visible": true
+          },
+          "label": {
+            "visible": true
+          },
+          "axes": [
+            {
+              "orient": "left",
+              "title": {
+                "visible": true,
+                "text": "活跃用户（人）"
+              }
+            },
+            {
+              "orient": "bottom"
+            }
+          ]
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "4 月比 3 月少了 **100** 人（6,100 → 6,000），其余月份均环比增长。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "schema": "2.0",
+  "config": {
+    "compact_width": false,
+    "width_mode": "fill",
+    "summary": {
+      "content": "create-theme-card：一句话诉求生成可校验、可预览的飞书卡片"
+    },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        },
+        "cap_surface": {
+          "light_mode": "rgba(245, 247, 250, 1)",
+          "dark_mode": "rgba(37, 42, 49, 1)"
+        },
+        "cap_border": {
+          "light_mode": "rgba(222, 224, 227, 1)",
+          "dark_mode": "rgba(58, 64, 73, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text": {
+          "tag": "plain_text",
+          "content": "飞书主题卡片生成 create-theme-card",
+          "text_align": "left"
+        },
+        "text_size": "heading",
+        "icon": {
+          "tag": "standard_icon",
+          "token": "card_outlined",
+          "color": "blue"
+        },
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>把自然语言诉求变成通过校验的飞书卡片 JSON 2.0</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "disabled": false,
+        "background_style": "cap_surface",
+        "has_border": true,
+        "border_color": "cap_border",
+        "corner_radius": "8px",
+        "padding": "12px 12px 12px 12px",
+        "direction": "vertical",
+        "vertical_spacing": "4px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "**一句话诉求 → 一张可发送的飞书卡片**",
+            "text_align": "left",
+            "text_size": "normal"
+          },
+          {
+            "tag": "div",
+            "text": {
+              "tag": "lark_md",
+              "content": "输入：自然语言诉求，可附群消息、文档或 Base 数据",
+              "text_align": "left"
+            },
+            "icon": {
+              "tag": "standard_icon",
+              "token": "chat_outlined",
+              "color": "grey"
+            }
+          },
+          {
+            "tag": "div",
+            "text": {
+              "tag": "lark_md",
+              "content": "输出：卡片 JSON、PC / 移动端预览图，可导入编辑器或发送",
+              "text_align": "left"
+            },
+            "icon": {
+              "tag": "standard_icon",
+              "token": "web-card_outlined",
+              "color": "grey"
+            }
+          }
+        ],
+        "margin": "12px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "12px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "markdown",
+                    "content": "**适用场景**",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "• 周报、日报与数据看板\n• 通知、审批与告警\n• 宣传推广与能力介绍\n• 表单与操作类卡片",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "markdown",
+                    "content": "**输入材料**",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "• 一句话描述卡片诉求\n• 指标、群消息、文档或 Base 结果\n• 真实图片 img_key、人员 ID 与链接（有才用）",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>工作流程</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "div",
+                    "text": {
+                      "tag": "lark_md",
+                      "content": "**01 拆解需求 →**",
+                      "text_align": "left"
+                    },
+                    "icon": {
+                      "tag": "standard_icon",
+                      "token": "describe_outlined",
+                      "color": "grey"
+                    }
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "识别场景，选择业务基线、仪表盘、现代极简或自由视觉主题",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "div",
+                    "text": {
+                      "tag": "lark_md",
+                      "content": "**02 生成卡片 JSON →**",
+                      "text_align": "left"
+                    },
+                    "icon": {
+                      "tag": "standard_icon",
+                      "token": "code_outlined",
+                      "color": "grey"
+                    }
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "按组件 schema 与主题规范组装，只使用真实数据、图片与链接",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "div",
+                    "text": {
+                      "tag": "lark_md",
+                      "content": "**03 校验与自检 →**",
+                      "text_align": "left"
+                    },
+                    "icon": {
+                      "tag": "standard_icon",
+                      "token": "done_outlined",
+                      "color": "grey"
+                    }
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "validate_card 检查结构、栅格与折叠面板等门禁，再做美观度自检",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "8px",
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "disabled": false,
+                "background_style": "cap_surface",
+                "has_border": true,
+                "border_color": "cap_border",
+                "corner_radius": "8px",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  {
+                    "tag": "div",
+                    "text": {
+                      "tag": "lark_md",
+                      "content": "**04 预览与交付**",
+                      "text_align": "left"
+                    },
+                    "icon": {
+                      "tag": "standard_icon",
+                      "token": "preview_outlined",
+                      "color": "grey"
+                    }
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "生成 PC / 移动端、明暗模式预览，可导入编辑器或经 lark-cli 发送",
+                    "text_align": "left",
+                    "text_size": "normal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "disabled": false,
+        "background_style": "cap_surface",
+        "has_border": true,
+        "border_color": "cap_border",
+        "corner_radius": "8px",
+        "padding": "12px 12px 12px 12px",
+        "direction": "vertical",
+        "vertical_spacing": "4px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "**交付物**",
+            "text_align": "left",
+            "text_size": "normal"
+          },
+          {
+            "tag": "markdown",
+            "content": "• card.json：校验通过的卡片 JSON\n• card-preview.png：同一份 JSON 的预览图\n• 编辑器链接或飞书消息：按需生成",
+            "text_align": "left",
+            "text_size": "normal"
+          }
+        ],
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "disabled": false,
+        "background_style": "cap_surface",
+        "has_border": true,
+        "border_color": "cap_border",
+        "corner_radius": "8px",
+        "padding": "12px 12px 12px 12px",
+        "direction": "vertical",
+        "vertical_spacing": "4px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "**开始使用**",
+            "text_align": "left",
+            "text_size": "normal"
+          },
+          {
+            "tag": "markdown",
+            "content": "在对话中描述卡片用途并附上数据来源；需要发送时，再提供接收人或群聊。",
+            "text_align": "left",
+            "text_size": "normal"
+          }
+        ],
+        "margin": "12px 20px 20px 20px"
+      }
+    ]
+  }
+}

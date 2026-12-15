@@ -1,0 +1,79 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "summary": { "content": "1～6 月活跃用户趋势：6 月达 7300，4 月比 3 月少 100 人" },
+    "style": {
+      "color": {
+        "section_muted": { "light_mode": "rgba(143, 149, 158, 1)", "dark_mode": "rgba(168, 173, 181, 1)" }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "icon": { "tag": "standard_icon", "token": "sheet-line_outlined", "color": "blue" },
+        "text": { "tag": "plain_text", "content": "1～6 月活跃用户趋势", "text_align": "left" },
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>月度活跃用户 · 单位：人</font>",
+        "text_align": "left",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "chart",
+        "aspect_ratio": "2:1",
+        "margin": "12px 20px 0px 20px",
+        "chart_spec": {
+          "type": "line",
+          "background": "#FFFFFF",
+          "color": ["#3370FF"],
+          "data": [
+            {
+              "id": "mau",
+              "values": [
+                { "month": "1月", "users": 5200 },
+                { "month": "2月", "users": 5600 },
+                { "month": "3月", "users": 6100 },
+                { "month": "4月", "users": 6000 },
+                { "month": "5月", "users": 6800 },
+                { "month": "6月", "users": 7300 }
+              ]
+            }
+          ],
+          "xField": "month",
+          "yField": "users",
+          "point": { "visible": true, "style": { "size": 6 } },
+          "line": { "style": { "lineWidth": 2 } },
+          "label": { "visible": true, "style": { "fill": "#1F2329", "fontSize": 11 } },
+          "axes": [
+            {
+              "orient": "left",
+              "title": { "visible": true, "text": "活跃用户（人）", "style": { "fill": "#646A73" } },
+              "label": { "style": { "fill": "#646A73" } },
+              "grid": { "style": { "stroke": "#E4E6EA" } }
+            },
+            {
+              "orient": "bottom",
+              "label": { "style": { "fill": "#646A73" } },
+              "domainLine": { "style": { "stroke": "#C9CDD4" } }
+            }
+          ]
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "4 月活跃用户 6000 人，比 3 月的 6100 人少 **<font color='orange'>100 人</font>**。",
+        "text_align": "left",
+        "margin": "8px 20px 20px 20px"
+      }
+    ]
+  }
+}

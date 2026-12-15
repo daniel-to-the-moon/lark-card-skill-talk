@@ -1,0 +1,55 @@
+# 素材清单
+
+按[大纲](outline.md)逐页列出要用的素材、文件位置、现在的状态和依据类型。依据类型的含义见[宣讲手册开头](handbook.md)：**可复核**（仓库里有文件，能自己跑）、**维护者报告**（做过但没有公开记录）、**按文档**（只读了官方文档）。
+
+状态：✅ 已有　🟡 有替代，正式素材待做　❌ 缺
+
+## 逐页素材
+
+| 页 | 素材 | 位置 | 状态 | 依据 |
+| --- | --- | --- | --- | --- |
+| 1 | 「学习手记」桌面端浅色截图 | [images/handbook/study-notes-pc-light.png](images/handbook/study-notes-pc-light.png) | ✅ | 维护者报告 |
+| 1 | 模板结构统计（16 个交互容器、24 个分栏、8 层嵌套） | [手册 §1.2](handbook.md#12-用了哪些能力统计自模板-json) | ✅ | 维护者报告（模板 JSON 未入库） |
+| 2 | 官方文档核对表（27 种组件、200 上限、2.0 声明、搭建工具缺 3 种） | [取证 §1](evidence-runs/2026-12-15.md#1-官方文档核对) | ✅ | 按文档，2026-12-15 核对 |
+| 3 | 不用 Skill 与用 Skill 对照结果 | [取证 §2](evidence-runs/2026-12-15.md#2-不用-skill-与用-skill-对照)；卡片在 [evidence/2026-12-15/](../evidence/2026-12-15/) | ✅ | 可复核 |
+| 3 | 两组卡片的飞书截图并排（N1/T1 与 S1/T1） | 需维护者发送并截图 | ❌ | — |
+| 4 | 录屏 01：发布消息 → 折叠复盘 | 分镜见 [recording.md](recording.md#01把发布消息做成折叠复盘卡) | 🟡 替代：[release-review-fold.card.json](../samples/release-review-fold.card.json) 加[离线演示](components-demo.md) | — |
+| 4 | CLI、Skill、人的分工 | [大纲「哪一步交给谁」](outline.md#哪一步交给谁) | ✅ | 按文档 |
+| 5 | 周报四次校验 | `node tools/demo.mjs --step`，说明见 [demo.md](demo.md) | ✅ 需本机装有基线 Skill | 可复核 |
+| 6 | 场景骨架表、三套主题表 | [手册 §2](handbook.md#2-skill-能生成什么样的卡片) | ✅ | 按文档 |
+| 7 | 能力探针卡截图 | [images/handbook/capability-probe-pc-light.png](images/handbook/capability-probe-pc-light.png) | ✅ | 维护者报告 |
+| 7 | 能力探针卡 JSON | [samples/capability-probe.card.json](../samples/capability-probe.card.json) | ✅ 2026-12-15 复跑校验通过 | 可复核 |
+| 7 | 24 种布局清单（讲 8 种） | [手册 §4](handbook.md#4-布局清单24-种可以点名的布局) | ✅ | 按文档 |
+| 8 | 对话改稿三档表 | [功能宣讲稿 §2.4](feature-talk.md#24-哪些能在对话里改) | ✅ | 按文档加维护者报告 |
+| 8 | 8 种改法实测 | [ui-catalog §8.2](ui-catalog.md#82-实测8-种常见修改说法2026-12-12) | ✅ | 维护者报告 |
+| 8 | 「只改默认展开」四次运行都只改一个字段 | [取证 §2](evidence-runs/2026-12-15.md#2-不用-skill-与用-skill-对照) | ✅ | 可复核 |
+| 9 | 录屏 03：图库只换第一栏 | 分镜见 [recording.md](recording.md#03整理图片库让-ai-选图再换图) | 🟡 替代：[离线演示](components-demo.md)的两版图片对照 | — |
+| 10 | 局限表 | [手册 §7](handbook.md#7-局限与绕法) | ✅ | 按文档 |
+| 10 | 还原度实验（2.68 → 3.16） | [restoration-report.md](restoration-report.md) | ✅ 分差可用 `node tools/check-restoration.mjs` 复核 | 维护者报告 |
+| 11 | 两种做法对比表 | [功能宣讲稿 §3.1](feature-talk.md#31-核心思路模型管内容模板管样子) | ✅ | 按文档 |
+| 12 | 锁模板 3 次 vs 脚本 5 次 | [取证 §3](evidence-runs/2026-12-15.md#3-模板一致性锁模板让模型改-vs-脚本生成) | ✅ | 可复核 |
+| 13 | 模板现场练习两组命令 | [templates/study-notes-card/references/practice.md](../templates/study-notes-card/references/practice.md) | ✅ 只需 Node 18 以上 | 可复核 |
+| 14 | 维护清单、能保证 / 不能保证 | [功能宣讲稿 §3.3–3.4](feature-talk.md#33-维护模板的日常) | ✅ | 按文档 |
+| 15 | 会后资料 | [提示词手册](prompt-guide.md)、[组件手册](ui-catalog.md)、[宣讲手册](handbook.md) | ✅ | — |
+
+## 现场演示前的准备
+
+| 演示 | 需要 | 检查方法 |
+| --- | --- | --- |
+| 第 5 页周报校验 | Node（能直接运行 TypeScript）和本机已核验的基线 Skill | 提前跑一次 `node tools/demo.mjs`，退出码为 0 |
+| 第 13 页模板练习 | Node 18 以上，仓库检出 | 提前跑一次 practice.md 里的两组命令，输出目录要是新目录 |
+| 录屏没好时的替代 | `node tools/demo-components.mjs` 生成的离线 HTML | 双击能打开，切换按钮能用 |
+| 复跑实验数字（备问） | Python 3、Node 22.6 以上、解压后的候选包 v2 | `python3 tools/check-experiment-2026-12-15.py --skill <目录>` |
+
+## 还缺的素材（按优先级）
+
+| # | 缺什么 | 用在 | 谁能做 | 预计 |
+| --- | --- | --- | --- | --- |
+| 1 | 录屏 01 | 第 4 页 | 维护者（需要飞书 CLI 和授权） | 45 秒成片 |
+| 2 | N1/T1 与 S1/T1 的飞书截图并排 | 第 3 页 | 维护者（需要机器人发给自己） | 两张截图 |
+| 3 | 「学习手记」和探针卡的手机端、暗色截图 | 第 1、7、14 页 | 维护者 | 四张截图；顺便确认图表画布写死浅色的风险 |
+| 4 | 录屏 03 | 第 9 页 | 维护者 | 60–90 秒成片 |
+| 5 | 用演讲设备计时排练一次 | 全场 | 讲者 | 40 分钟 |
+| 6 | 录屏 02（备用） | 备问 | 维护者 | 60 秒 |
+
+缺的都需要真实飞书环境，本仓库的自动化环境做不了。

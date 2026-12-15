@@ -1,0 +1,121 @@
+{
+  "schema": "2.0",
+  "config": {
+    "compact_width": false,
+    "width_mode": "fill",
+    "summary": { "content": "v2.3 发布复盘：已全量、回滚 0 次，遗留 2 个问题" },
+    "style": {
+      "color": {
+        "section_muted": { "light_mode": "rgba(143, 149, 158, 1)", "dark_mode": "rgba(168, 173, 181, 1)" }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text": { "tag": "lark_md", "content": "**v2.3 发布复盘** <text_tag color='green'>已全量</text_tag>", "text_align": "left" },
+        "text_size": "heading",
+        "icon": { "tag": "standard_icon", "token": "version_outlined", "color": "green" },
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>整体按计划完成，核心指标稳定</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>发布结果</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "发布结果", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**<font color='green'>今天全量</font>**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>整体按计划完成</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "回滚次数", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**0 次**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>核心指标稳定</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>遗留问题（2）</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "disabled": false,
+        "background_style": "grey-50",
+        "corner_radius": "8px",
+        "padding": "12px 12px 12px 12px",
+        "direction": "vertical",
+        "vertical_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "elements": [
+          { "tag": "markdown", "content": "**<font color='orange'>1</font>**  移动端折叠面板标题偶发换行", "text_align": "left", "text_size": "normal" },
+          { "tag": "hr" },
+          { "tag": "markdown", "content": "**<font color='orange'>2</font>**  暗色模式下图表图例对比度偏低", "text_align": "left", "text_size": "normal" }
+        ]
+      },
+      {
+        "tag": "collapsible_panel",
+        "expanded": true,
+        "background_color": "grey-50",
+        "border": { "corner_radius": "8px" },
+        "padding": "0px 16px 12px 16px",
+        "margin": "20px 20px 20px 20px",
+        "header": {
+          "title": { "tag": "plain_text", "content": "发布时间线与检查记录", "text_align": "left" },
+          "icon": { "tag": "standard_icon", "token": "down_outlined", "color": "grey" },
+          "icon_position": "right",
+          "icon_expanded_angle": -180,
+          "padding": "8px 16px 8px 16px"
+        },
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "1. 灰度 5%：<font color='green'>无异常</font>\n2. 灰度 30%：<font color='green'>无异常</font>\n3. 全量：<font color='green'>无异常</font>",
+            "text_align": "left",
+            "text_size": "normal"
+          }
+        ]
+      }
+    ]
+  }
+}

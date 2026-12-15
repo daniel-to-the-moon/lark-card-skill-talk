@@ -1,5 +1,7 @@
 # 讨论议题
 
+> 本文的「第 N 页」对应 2026-12-15 之前的三场景版讲稿。现行讲稿按功能宣讲重排，见 [rehearsal.md](rehearsal.md)；本文保留作备讲。
+
 本次[实操课](outline.md)以 [T9 的自然语言调整](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/10)为主。开场先展示图文公告，现场练习保留折叠、图表与图库三个场景。原有架构、评测和协作讨论留作问答。
 
 以下是依据实践记录作出的编辑建议。九个议题仍开放，分歧留在各节。G1–G7 是 [实践指南](practice.md) 里的固定任务。文中基线指 `create-theme-card` 原始分发包（SHA-256 前 12 位 `c85e99c7990b`），旧版指 `create-lark-card` v1.0.12。[候选迭代](iterations/README.md) 单独验收。
