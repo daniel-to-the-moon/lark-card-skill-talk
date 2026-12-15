@@ -1,0 +1,19 @@
+{
+  "title": "学习周报",
+  "accent": "butter",
+  "blocks": [
+    {
+      "type": "trend",
+      "values": [
+        18,
+        24,
+        21,
+        34,
+        28,
+        46,
+        38
+      ],
+      "kind": "line"
+    }
+  ]
+}

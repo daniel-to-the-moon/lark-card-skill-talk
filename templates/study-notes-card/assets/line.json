@@ -1,0 +1,199 @@
+{
+  "tag": "chart",
+  "height": "191px",
+  "preview": true,
+  "chart_spec": {
+    "background": "#FFFEFC",
+    "animation": false,
+    "media": [],
+    "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+    },
+    "legends": {
+      "visible": false
+    },
+    "color": [
+      "#292628",
+      "#F9DC66",
+      "#F5DAD5"
+    ],
+    "type": "line",
+    "data": {
+      "values": [
+        {
+          "day": "一",
+          "v": 18,
+          "total": 18,
+          "goal": 30
+        },
+        {
+          "day": "二",
+          "v": 24,
+          "total": 42,
+          "goal": 30
+        },
+        {
+          "day": "三",
+          "v": 21,
+          "total": 63,
+          "goal": 30
+        },
+        {
+          "day": "四",
+          "v": 34,
+          "total": 97,
+          "goal": 30
+        },
+        {
+          "day": "五",
+          "v": 28,
+          "total": 125,
+          "goal": 30
+        },
+        {
+          "day": "六",
+          "v": 46,
+          "total": 171,
+          "goal": 30
+        },
+        {
+          "day": "日",
+          "v": 38,
+          "total": 209,
+          "goal": 30
+        }
+      ]
+    },
+    "xField": "day",
+    "yField": "v",
+    "axes": [
+      {
+        "orient": "bottom",
+        "type": "band",
+        "tick": {
+          "visible": false
+        },
+        "domainLine": {
+          "visible": false
+        },
+        "grid": {
+          "visible": false
+        },
+        "label": {
+          "visible": true,
+          "autoRotate": false,
+          "space": 6,
+          "style": {
+            "fontSize": 11,
+            "fill": "#645E5C"
+          }
+        }
+      },
+      {
+        "orient": "left",
+        "type": "linear",
+        "tick": {
+          "visible": false
+        },
+        "domainLine": {
+          "visible": false
+        },
+        "grid": {
+          "visible": true,
+          "style": {
+            "stroke": "#E7E3DF",
+            "lineDash": [
+              3,
+              3
+            ]
+          }
+        },
+        "label": {
+          "visible": true,
+          "autoRotate": false,
+          "space": 6,
+          "style": {
+            "fontSize": 11,
+            "fill": "#645E5C"
+          }
+        },
+        "min": 0,
+        "max": 55
+      }
+    ],
+    "line": {
+      "style": {
+        "stroke": "#292628",
+        "lineWidth": 2.5,
+        "curveType": "monotoneX"
+      }
+    },
+    "point": {
+      "visible": true,
+      "style": {
+        "fill": "#FFFEFC",
+        "stroke": "#292628",
+        "lineWidth": 2,
+        "size": 6
+      }
+    },
+    "markPoint": {
+      "coordinate": {
+        "day": "六",
+        "v": 46
+      },
+      "targetSymbol": {
+        "visible": true,
+        "size": 10,
+        "style": {
+          "size": 11,
+          "fill": "#E7A943",
+          "stroke": "#FFFEFC",
+          "lineWidth": 1.5
+        }
+      },
+      "itemLine": {
+        "type": "type-s",
+        "startSymbol": {
+          "visible": false
+        },
+        "endSymbol": {
+          "visible": false
+        },
+        "line": {
+          "style": {
+            "stroke": "#E7A943",
+            "lineWidth": 1.4
+          }
+        }
+      },
+      "itemContent": {
+        "type": "text",
+        "position": "middle",
+        "offsetX": -38,
+        "offsetY": 0,
+        "autoRotate": false,
+        "confine": true,
+        "text": {
+          "text": "46",
+          "style": {
+            "fill": "#1F1D1A",
+            "fontSize": 12,
+            "fontWeight": 650,
+            "textAlign": "right",
+            "textBaseline": "middle"
+          },
+          "labelBackground": {
+            "visible": false
+          }
+        }
+      }
+    },
+    "label": {
+      "visible": false
+    }
+  }
+}

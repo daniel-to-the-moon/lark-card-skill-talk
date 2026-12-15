@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习手记 · 飞书卡片"
+  short_description: "用同一套暖白组件拼装飞书告示、图文、周报和音视频卡片，支持局部改稿。"
+  default_prompt: "用 $study-notes-card 生成一张学习手记主题复习通知，先预览，不发送。"

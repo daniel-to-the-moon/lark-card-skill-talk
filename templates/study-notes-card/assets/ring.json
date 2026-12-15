@@ -1,0 +1,73 @@
+{
+  "tag": "chart",
+  "height": "191px",
+  "preview": true,
+  "chart_spec": {
+    "background": "#FFFEFC",
+    "animation": false,
+    "media": [],
+    "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+    },
+    "legends": {
+      "visible": false
+    },
+    "color": [
+      "#292628",
+      "#E7E3DF"
+    ],
+    "type": "pie",
+    "categoryField": "item",
+    "valueField": "n",
+    "outerRadius": 0.92,
+    "innerRadius": 0.75,
+    "data": {
+      "values": [
+        {
+          "item": "已学",
+          "n": 17
+        },
+        {
+          "item": "待学",
+          "n": 8
+        }
+      ]
+    },
+    "padAngle": 2,
+    "cornerRadius": 5,
+    "pie": {
+      "style": {
+        "stroke": "#FFFEFC",
+        "lineWidth": 1
+      }
+    },
+    "indicator": {
+      "visible": true,
+      "title": {
+        "visible": true,
+        "style": {
+          "text": "68%",
+          "fill": "#1F1D1A",
+          "fontSize": 28,
+          "fontWeight": 600
+        }
+      },
+      "content": [
+        {
+          "visible": true,
+          "style": {
+            "text": "已完成",
+            "fill": "#645E5C",
+            "fontSize": 11
+          }
+        }
+      ]
+    },
+    "label": {
+      "visible": false
+    }
+  }
+}
