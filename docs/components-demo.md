@@ -36,6 +36,14 @@
 
 飞书文档列出了[勾选器](https://open.feishu.cn/document/feishu-cards/card-json-v2-components/interactive-components/checker)和[表单容器](https://open.feishu.cn/document/feishu-cards/card-json-v2-components/containers/form-container)的配置方式。个人自查和提交结果是不同需求。
 
+## 同主题音频、视频与封面图
+
+音视频已经进入「学习手记」的组件模板。仓库里提供两份可编辑的内容计划：[音频计划](../templates/study-notes-card/assets/audio.plan.json) 和 [视频计划](../templates/study-notes-card/assets/video.plan.json)，以及配套的 [封面图片](../templates/study-notes-card/assets/media-cover-template.png) 和 [SVG 源图](../templates/study-notes-card/assets/media-cover-template.svg)。封面使用暖白、奶黄与浅紫，沿用组件看板的视觉语言。
+
+计划中的素材键留空是有意的：音频和视频需要各自目标机器人返回的真实 `file_key`，视频封面需要该应用返回的真实 `img_key`。填好后，按 [媒体组件说明](media-components.md) 用 Skill 生成完整 Card 2.0 JSON。模板脚本会拒绝空键；不要把本次私有上传得到的素材键提交到公开仓库。
+
+以上模板负责组合布局和主题色，媒体播放器本体由飞书客户端渲染。离线 HTML 演示不模拟播放器，也不能替代实际客户端预览。
+
 ## 讲者备用的离线演示
 
 在仓库根目录执行一次，双击生成的 `components-demo.html` 即可演示。页面可单独复制到投屏电脑，打开后无需联网。

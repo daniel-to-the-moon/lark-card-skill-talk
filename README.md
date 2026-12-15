@@ -4,7 +4,7 @@
 
 **从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md)
 
-**马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。页面使用演示数据，无需飞书账号。
+**马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
 
 参与讨论请先按[实践指南](docs/practice.md)申请非公开分发的基线包，带实践记录评论。仓库公开的两份[候选迭代包](docs/iterations/2026-12-14-create-theme-card.md)另行验收，保留原基线。
 
@@ -24,6 +24,8 @@
 | [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
 | [tools/practice.sh](tools/practice.sh) | 离线实践脚本，生成实践记录 |
 | [samples/](samples/) | 样例卡片 JSON，供校验对比 |
+| [templates/study-notes-card/](templates/study-notes-card/) | 最新「学习手记」Skill 模板：图文、折叠、指标、图表及音视频计划 |
+| [docs/media-components.md](docs/media-components.md) | 音视频、封面图片的真实素材绑定与生成方式 |
 
 ## 参与讨论的规则
 
@@ -42,6 +44,7 @@
 - [x] 整理九个议题的实践证据，保留开放问题
 - [x] 试讲版大纲、逐页讲稿和离线校验演示
 - [x] 确定录制题目、两轮提示词与离线演练材料
+- [x] 发布学习手记组件模板，补入音频、视频与封面图的绑定流程
 - [ ] 录制消息、数据表和图库三个场景的生成与修改过程
 - [ ] 用演讲设备做一次计时排练，确认图表、视频与现场演示可读
 - [ ] 讲者定稿

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="72" y1="48" x2="1117" y2="417" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9"/>
+      <stop offset=".52" stop-color="#FFF8E9"/>
+      <stop offset="1" stop-color="#F1EAF5"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="640" y1="87" x2="995" y2="364" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6DBF4"/>
+      <stop offset="1" stop-color="#C9B6E8"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="500" y1="112" x2="842" y2="369" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8DCCB"/>
+      <stop offset="1" stop-color="#F1B797"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="450" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#867982" flood-opacity=".13"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="450" fill="url(#paper)"/>
+  <circle cx="1080" cy="93" r="100" fill="#FFF3B4" fill-opacity=".63"/>
+  <circle cx="981" cy="360" r="118" fill="#E8DDF4" fill-opacity=".68"/>
+  <circle cx="522" cy="376" r="106" fill="#F8E1D1" fill-opacity=".62"/>
+  <g filter="url(#shadow)">
+    <rect x="498" y="93" width="315" height="238" rx="26" fill="#FFFEFC"/>
+    <rect x="826" y="119" width="281" height="210" rx="26" fill="#FFFEFC"/>
+  </g>
+  <rect x="526" y="121" width="259" height="182" rx="18" fill="#F7F2EF"/>
+  <rect x="850" y="143" width="233" height="162" rx="18" fill="url(#violet)"/>
+  <path d="M548 212c16 0 16-30 32-30s16 60 32 60 16-45 32-45 16 30 32 30 16-54 32-54 16 72 32 72 16-32 32-32" stroke="#88769D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="577" cy="264" r="7" fill="#F0AE8A"/>
+  <circle cx="609" cy="264" r="7" fill="#E5D7EF"/>
+  <circle cx="641" cy="264" r="7" fill="#F4D86E"/>
+  <rect x="873" y="166" width="187" height="116" rx="12" fill="#FFFDF9" fill-opacity=".88"/>
+  <path d="M873 178c0-6.627 5.373-12 12-12h163c6.627 0 12 5.373 12 12v7H873v-7Z" fill="#F4EBDD"/>
+  <circle cx="889" cy="175" r="3.5" fill="#E5A180"/>
+  <circle cx="902" cy="175" r="3.5" fill="#E8D56B"/>
+  <circle cx="915" cy="175" r="3.5" fill="#94B69A"/>
+  <path d="M957 212v37l33-18.5L957 212Z" fill="#6F5A84"/>
+  <path d="M895 269h145" stroke="#D4C9D9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M509 353h574" stroke="#D9D0CC" stroke-width="2" stroke-dasharray="4 11"/>
+  <text x="82" y="164" fill="#6D6663" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="600" letter-spacing="3">STUDY NOTES  /  MEDIA KIT</text>
+  <text x="80" y="238" fill="#191716" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="51" font-weight="700">听一段 · 看一遍</text>
+  <text x="83" y="281" fill="#746D69" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="21">音频讲解与视频回放，同一套学习手记主题</text>
+  <rect x="82" y="322" width="118" height="37" rx="18.5" fill="#FFF3B4"/>
+  <text x="141" y="347" text-anchor="middle" fill="#514B45" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14" font-weight="600" letter-spacing="1">AUDIO</text>
+  <rect x="213" y="322" width="118" height="37" rx="18.5" fill="#E7DDF2"/>
+  <text x="272" y="347" text-anchor="middle" fill="#514B45" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14" font-weight="600" letter-spacing="1">VIDEO</text>
+  <path d="M1100 367c-11 0-20-9-20-20s9-20 20-20 20 9 20 20" stroke="#D59C79" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1092 348h16M1100 340v16" stroke="#D59C79" stroke-width="3" stroke-linecap="round"/>
+</svg>

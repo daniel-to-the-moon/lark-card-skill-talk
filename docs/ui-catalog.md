@@ -48,12 +48,16 @@
 
 ## 4. 图片与媒体
 
+「学习手记」当前模板包含图文总览、科目图标、音频和视频。对应的可复用计划与封面图见 [媒体组件说明](media-components.md) 和 [Skill 模板](../templates/study-notes-card/)。公开模板不携带机器人专属素材键。
+
 | 想要 | 怎么说 | 语法 | 枚举 / 限制 |
 | :--- | :--- | :--- | :--- |
-| 单张图 | “放这张截图（附文件）” | `img` | 〔S〕`scale_type`：fit_horizontal / crop_center / crop_top；`size` 只能写比例（`100:50`）或像素（`100px 50px`）；必须是上传得到的真实 `img_key` |
+| 单张图 | “放这张截图（附文件）” | `img` | 〔S〕`scale_type`：fit_horizontal / crop_center / crop_top；`size` 只能写比例（`100:50`）或像素（`100px 50px`）；必须是目标应用上传得到的真实 `img_key` |
 | 多图拼排 | “这 4 张图排在一起（附文件）” | Skill 用规划脚本生成多列 `img`；官方另有 `img_combination` | 〔官〕`img_combination` 模式 double / triple / bisect / trisect；〔S〕2～10 张走智能排版，每排最多 4 张，裁切默认不超过 20% |
 | 小图标 | “每条前面加个图标” | `standard_icon` 或上传图标 | 〔S〕内置约 1,150 个官方图标 token，未知 token 会被拦截 〔测〕；上传的图标必须套 48px 底座 |
-| 音频 / 视频 | “附上这段录音（附 file_key）” | `audio` / `video` | 〔S〕没有真实 file_key 不生成，也不做假播放器 |
+| 封面图 | “视频使用这张封面” | `video.cover.img_key` | 必须先将图片上传到目标机器人所属应用。模板附有可上传的暖白、奶黄与浅紫 PNG 封面，以及可编辑的 SVG 源图；图片仍需上传以取得 `img_key` |
+| 音频 | “播放这段讲解（附目标应用素材）” | `audio` + `file_key` | 〔S〕使用目标应用返回的真实 `file_key`；播放控件由飞书客户端绘制，离线拼装不验证播放 |
+| 视频 | “播放这段演示（附目标应用素材）” | `video` + `file_key`，可选 `cover.img_key` | 〔S〕素材键按目标应用绑定；视频组件不承诺自定义原生控制条。无真实键不生成，也不做假播放器 |
 
 ## 5. 数据展示
 

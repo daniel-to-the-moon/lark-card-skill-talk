@@ -1,0 +1,11 @@
+{
+  "title": "听一条改稿建议",
+  "summary": "学习手记 · 音频组件示例",
+  "accent": "butter",
+  "blocks": [
+    {
+      "type": "audio",
+      "file_key": ""
+    }
+  ]
+}
