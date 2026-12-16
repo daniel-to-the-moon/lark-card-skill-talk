@@ -36,6 +36,7 @@
 | [samples/](samples/) | 样例卡片 JSON，供校验对比 |
 | [templates/study-notes-card/](templates/study-notes-card/) | 最新「学习手记」Skill 模板：图文、折叠、指标、图表及音视频计划 |
 | [docs/media-components.md](docs/media-components.md) | 音视频、封面图片的真实素材绑定与生成方式 |
+| [docs/icon-library.md](docs/icon-library.md) | **怎样维护一个手绘图标库**：从参考图采集图标、按形状查重、按意思稳定召回、放进卡片能过校验，以及版权规则和实测记录 |
 
 ## 参与讨论的规则
 
