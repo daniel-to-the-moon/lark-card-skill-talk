@@ -84,6 +84,12 @@ function chart(n) {
     peak = `${dx ? `<line x1="${px + dx + 12}" y1="${py}" x2="${px}" y2="${py}" stroke="${lc}" stroke-width="1.4"/>` : ''}<circle cx="${px}" cy="${py}" r="5.5" fill="${s.markPoint.targetSymbol?.style?.fill || '#E7A943'}"/><text x="${px + dx}" y="${dx ? py + 4 : py - 10}" text-anchor="middle" font-size="12" font-weight="600" fill="#1F1D1A">${esc(s.markPoint.itemContent?.text?.text ?? mp[s.yField])}</text>`; } }
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;background:${bg};border-radius:8px">${grid}${xl}${marks}${peak}</svg>`;
 }
+// 图片只画占位框，但尺寸按卡片写的来：固定像素（"40px 40px"）按原值，比例（"77:29"）按宽度换算高度，圆角照抄。
+function img(n) {
+  const px = /^(\d+)px(?:\s+(\d+)px)?$/.exec(n.size || ''), ratio = /^(\d+):(\d+)$/.exec(n.size || '');
+  const box = px ? `width:${px[1]}px;height:${px[2] || px[1]}px;flex:none` : ratio ? `width:100%;aspect-ratio:${ratio[1]}/${ratio[2]}` : 'width:100%;height:120px';
+  return `<div style="${box};background:#E9E2DE;border-radius:${n.corner_radius || '8px'};display:flex;align-items:center;justify-content:center;color:#8F959E;font-size:${px ? 9 : 12}px;overflow:hidden;text-align:center">${px ? '图' : '图片（需真实 img_key）'}</div>`;
+}
 function render(n) {
   if (!n || typeof n !== 'object') return '';
   switch (n.tag) {
@@ -95,7 +101,7 @@ function render(n) {
     case 'chart': return chart(n);
     case 'hr': return '<hr style="border:none;border-top:1px solid #DEE0E3;margin:0">';
     case 'standard_icon': return `<span style="color:${color(n.color)}">●</span>`;
-    case 'img': return `<div style="background:#E9E2DE;border-radius:8px;height:120px;display:flex;align-items:center;justify-content:center;color:#8F959E;font-size:12px">图片（需真实 img_key）</div>`;
+    case 'img': return img(n);
     default: return `<div style="font-size:12px;color:#F54A45">[未支持的组件 ${esc(n.tag)}]</div>`;
   }
 }

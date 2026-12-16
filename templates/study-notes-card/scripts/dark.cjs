@@ -17,7 +17,8 @@ function dark(plan) {
   if(root.chart_spec){
     const s=root.chart_spec=JSON.parse(JSON.stringify(root.chart_spec,(_,v)=>typeof v==='string'?(lookup[v]??v):v))
     // 常规版图表文字不写颜色、随客户端明暗取色；深色副本在浅色客户端里也是深底，所以文字要写死成浅色
-    s.background='#2B292C'
+    // 图表放在浅底（soft）色块里，画布取 soft 的深色值，和色块同色
+    s.background='#383539'
     s.axes?.forEach(a=>{a.label.style.fill='#D0C8C5'})
     if(s.indicator){s.indicator.title.style.fill='#FFFCF6';s.indicator.content.forEach(c=>{c.style.fill='#D0C8C5'})}
     if(s.label?.visible)s.label.style.fill='#FFFCF6'
