@@ -75,7 +75,11 @@ function block(b,accent){
   const v=b.values.map(x=>integer(x,1440)),top=Math.max(...v),ix=v.indexOf(top),sum=v.reduce((a,b)=>a+b,0)
   ok(['line','bar'].includes(b.kind),'趋势支持 line 或 bar')
   const chart=asset(b.kind),s=chart.chart_spec,days=[...'一二三四五六日']
-  s.background='#FFFEFD'
+  // 背景透明、文字不写颜色，交给飞书按明暗主题取色；线和柱用强调色，明暗底上都可读
+  const tint=accent==='mint'?'#348368':'#7E952F'
+  s.color[0]=tint
+  if(s.line){s.line.style.stroke=tint;s.point.style.fill=s.point.style.stroke=tint}
+  if(s.bar)s.bar.style.fill=tint
   s.data.values=v.map((n,i)=>({day:days[i],v:n}))
   s.axes[1].max=Math.max(5,Math.ceil(top*1.2/5)*5)
   const hits=days.filter((_,i)=>v[i]===top).map(d=>'周'+d)
@@ -84,7 +88,6 @@ function block(b,accent){
    s.markPoint.itemContent.text.text=String(top)
    s.markPoint.itemContent.offsetX=ix<3?38:-38
    s.markPoint.itemContent.text.style.textAlign=ix<3?'left':'right'
-   if(accent==='mint')s.markPoint.itemLine.line.style.stroke=s.markPoint.targetSymbol.style.fill='#348368'
    if(hits.length===7)delete s.markPoint
   }
   const desc=hits.length===7?'每天均为 '+top+' 分钟':hits.join('、')+(hits.length>1?' 并列最高':' 最高')+' · '+top+' 分钟'
@@ -95,7 +98,7 @@ function block(b,accent){
   const chart=asset('ring'),s=chart.chart_spec
   s.data.values=[{item:'已学',n:d},{item:'待学',n:n-d}]
   s.indicator.title.style.text=Math.round(100*d/n)+'%'
-  s.background='#FFFEFD';s.color[0]=accent==='mint'?'#348368':'#7E952F'
+  s.color[0]=accent==='mint'?'#348368':'#7E952F'
   return box([heading('课程完成度'),chart,md('已学 '+d+' 节  ·  还剩 '+(n-d)+' 节','normal',false,'muted','center')],'paper',12,8)}
  case 'action':{
   shape(b,'type label url')
@@ -103,6 +106,13 @@ function block(b,accent){
   const u=new URL(b.url)
   ok(!u.username&&!u.password&&!/(^|\.)(example\.(org|com|net)|localhost|invalid)$/.test(u.hostname)&&!/(token=|secret=)/i.test(b.url),'需要真实且可分享的地址')
   return {...box([md(txt(b.label,16),'normal',true,'white','center')],'black',12,0,12),horizontal_align:'center',vertical_align:'center',behaviors:[{type:'open_url',default_url:b.url}]}}
+ case 'poster':{
+  // 顶部海报：沿用总览海报的 77∶29 比例和圆角，图片必须是当前应用上传得到的真实 img_key
+  shape(b,'type img_key alt')
+  ok(typeof b.img_key==='string'&&/^img_[\w-]{15,}$/.test(b.img_key)&&!/bind|required|placeholder|example|sample/i.test(b.img_key),'请取得当前应用真实海报 img_key')
+  const img=find('study_poster');delete img.element_id
+  img.img_key=b.img_key;img.alt.content=b.alt===undefined?'学习手记海报':txt(b.alt,40)
+  return img}
  case 'audio':
  case 'video':{
   const audio=b.type==='audio'
@@ -122,6 +132,7 @@ function compose(p){
  ok(new Set(types).size===types.length,'同种模块不能重复')
  const blocks=p.blocks.map(b=>id(block(b,accent),'sn_'+b.type))
  const config=copy(board.config),colors=config.style.color
+ delete config.width_mode // 总览是三列宽版才铺满；按模块拼的普通卡用默认宽度（最宽 600px）
  config.summary.content=txt(p.summary??title,100)
  if(types.some(t=>['audio','video'].includes(t)))config.enable_forward=false
  if(accent==='mint')for(const [k,light_mode,dark_mode] of [['yellow','#CFEDDD','#234537'],['note','#E0F3E9','#26453D'],['butter','#E4F6EB','#1D392F']])colors['study_'+k]={light_mode,dark_mode}

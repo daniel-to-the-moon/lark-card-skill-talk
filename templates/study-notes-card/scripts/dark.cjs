@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Explicit dark copy for a dark presentation. Chart colors in these examples are fixed VChart values.
+// Explicit dark copy for a dark presentation. Regular charts follow the client theme; this copy pins surfaces, chart canvas and chart text to dark.
 'use strict'
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto')
 const {compose,compile}=require('./compose.cjs')
@@ -15,7 +15,13 @@ function dark(plan) {
  function apply(root){
   if(!root||typeof root!=='object')return
   if(root.chart_spec){
-    root.chart_spec=JSON.parse(JSON.stringify(root.chart_spec,(_,v)=>typeof v==='string'?(lookup[v]??v):v))
+    const s=root.chart_spec=JSON.parse(JSON.stringify(root.chart_spec,(_,v)=>typeof v==='string'?(lookup[v]??v):v))
+    // 常规版图表文字不写颜色、随客户端明暗取色；深色副本在浅色客户端里也是深底，所以文字要写死成浅色
+    s.background='#2B292C'
+    s.axes?.forEach(a=>{a.label.style.fill='#D0C8C5'})
+    if(s.indicator){s.indicator.title.style.fill='#FFFCF6';s.indicator.content.forEach(c=>{c.style.fill='#D0C8C5'})}
+    if(s.label?.visible)s.label.style.fill='#FFFCF6'
+    if(s.markPoint)s.markPoint.itemContent.text.style.fill='#1F1D1A'
   }else Object.values(root).forEach(apply)
  }
  apply(source.body)
