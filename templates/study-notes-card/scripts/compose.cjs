@@ -20,10 +20,11 @@ const pad=(v,h=v)=>[v,h,v,h].map(n=>n+'px').join(' ')
 const md=(v,size='normal',bold=false,c='ink',a='left')=>({tag:'markdown',text_size:size,text_align:a,content:(bold?'**':'')+"<font color='study_"+c+"'>"+v+"</font>"+(bold?'**':'')})
 // 提示条的关键信息：数字连同单位加粗，沿用原看板强调数字的写法 **<font>…</font>**（加粗在 font 外，每段 font 各自闭合）
 // 「第 3 章」这类序号不算关键信息，不加粗；区间（18–21 节）和分数（17/25 节）整体加粗
+// 数字和单位之间换成不换行空格，手机上折行时「46 分钟」「8 节」不会被拆到两行
 const KEY=/(第\s*)?\d+(?:\.\d+)?(?:\s*[\/–~-]\s*\d+(?:\.\d+)?)?(?:\s*(?:%|分钟|小时|节|篇|次|天|周|章|页|题|个|分))?/g
 const ink=v=>"<font color='study_ink'>"+v+"</font>"
 const emph=v=>{let out='',at=0
- for(const m of v.matchAll(KEY)){if(m[1])continue;out+=(m.index>at?ink(v.slice(at,m.index)):'')+'**'+ink(m[0])+'**';at=m.index+m[0].length}
+ for(const m of v.matchAll(KEY)){if(m[1])continue;out+=(m.index>at?ink(v.slice(at,m.index)):'')+'**'+ink(m[0].replace(/\s+/g,'\u00a0'))+'**';at=m.index+m[0].length}
  return {tag:'markdown',text_size:'normal',text_align:'left',content:out+(at<v.length?ink(v.slice(at)):'')}}
 const heading=v=>md(v,'cus-13',true)
 const muted=v=>md(v,'notation',false,'muted')
@@ -62,12 +63,13 @@ function block(b,accent){
  case 'subjects':{
   shape(b,'type items');pairs(b.items);requireBoundBoardImages()
   // 沿用原模板绑定的两张纸艺图标。图标固定 40px 见方、不加负边距，不随列宽缩放，手机上不会被裁
+  // 电脑上两项并排；手机上两项上下堆叠，科目名不会被挤成两行（并排时「市场营销」会折成「市场营/销」）
   const icons=find('notes').elements[2].columns.map(c=>c.elements[0].columns[0].elements[0])
   return row(b.items.map(([title,n],i)=>{
    const img={...icons[i],size:'40px 40px',corner_radius:'10px'};delete img.margin
    const text={tag:'column',width:'weighted',weight:1,vertical_align:'center',vertical_spacing:'0px',padding:pad(0),elements:[md(txt(title,4),'normal',true),muted(integer(n,99)+' 篇笔记')]}
    return col([box([row([{tag:'column',width:'auto',vertical_align:'center',padding:pad(0),elements:[img]},text],'none')],'soft',12,0)])
-  }),'none')}
+  }))}
  case 'details':{
   shape(b,'type title lines open');const f=find('answers')
   ok(b.open===undefined||typeof b.open==='boolean','open 需为布尔值')
