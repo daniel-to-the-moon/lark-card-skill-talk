@@ -17,6 +17,7 @@
 | 4 | CLI、Skill、人的分工 | [大纲「哪一步交给谁」](outline.md#哪一步交给谁) | ✅ | 按文档 |
 | 5 | 周报四次校验 | `node tools/demo.mjs --step`，说明见 [demo.md](demo.md) | ✅ 需本机装有基线 Skill | 可复核 |
 | 6 | 场景骨架表、三套主题表 | [手册 §2](handbook.md#2-skill-能生成什么样的卡片) | ✅ | 按文档 |
+| 6 | 三套主题的灵感图（公开链接加分析，不含原图） | [inspiration.md](inspiration.md) | 🟡 12 条已打开核对，6 条 Dribbble 未看图；提示词还没真机出卡 | 公开网页，版权归原作者 |
 | 7 | 能力探针卡截图 | [images/handbook/capability-probe-pc-light.png](images/handbook/capability-probe-pc-light.png) | ✅ | 维护者报告 |
 | 7 | 能力探针卡 JSON | [samples/capability-probe.card.json](../samples/capability-probe.card.json) | ✅ 2026-12-15 复跑校验通过 | 可复核 |
 | 7 | 24 种布局清单（讲 8 种） | [手册 §4](handbook.md#4-布局清单24-种可以点名的布局) | ✅ | 按文档 |
