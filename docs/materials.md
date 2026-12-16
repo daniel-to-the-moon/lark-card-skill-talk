@@ -43,8 +43,8 @@
 | 休眠后 7 次适用任务犯 5 次、全被门禁兜住 | [取证 §2.2](evidence-runs/2026-12-16-memory.md#22-休眠规则一离开必读清单下一次就会犯) | ✅ | 可复核（模拟团队） |
 | 第二版休眠规则：首稿 9 处 → 5 处 | [取证 §6](evidence-runs/2026-12-16-memory.md#6-第二版休眠规则) | ✅ | 可复核（模拟团队，重跑 4 轮） |
 | 卡片截图：空记忆 vs 最终记忆、改偏好前后 | [取证 §2.4](evidence-runs/2026-12-16-memory.md#24-卡片截图离线预览)；图在 [images/memory/](images/memory/) | ✅ 离线预览，非飞书客户端 | 可复核（`tools/preview-card.mjs`） |
-| 同组卡片的飞书真机截图 | 步骤见 [real-device.md §2.2](real-device.md#22-最省事的做法通过-cc-bridge-在个人飞书里验证) | ❌ 待维护者用个人飞书拍 | — |
-| 怎么用、怎么真机验证 | [real-device.md](real-device.md) | 🟡 真机结果待补 | — |
+| 同组卡片的飞书真机截图 | [真机记录](evidence-runs/2026-12-16-real-device.md)；图在 [images/real-device/](images/real-device/) | ✅ 电脑亮色、窄窗；暗色和手机没测；cF05 折叠面板不通过 | 可复核（截图） |
+| 怎么用、怎么真机验证 | [real-device.md](real-device.md)；结果见[真机记录](evidence-runs/2026-12-16-real-device.md) | 🟡 电脑端已测，暗色和手机待补 | — |
 | 三层记忆、迭代标准表 | [skill-memory §1、§4](skill-memory.md#1-三层越往下越难改) | ✅ | 设计 |
 | 官方 Skill 与用户记忆分开（`MEMORY_DIR`） | [skill-memory §6](skill-memory.md#6-skill-是官方的用户改不了记忆还有用吗) | ✅ 离线测试覆盖；未在第三方产品验证 | 设计加可复核测试 |
 | 记忆规则离线测试 | `node --test templates/study-notes-card/scripts/memory.test.cjs` | ✅ 8 项通过 | 可复核 |

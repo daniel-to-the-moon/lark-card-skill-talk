@@ -19,6 +19,7 @@
 | [docs/evidence-runs/2026-12-15.md](docs/evidence-runs/2026-12-15.md) | **取证记录**：官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验 |
 | [docs/skill-memory.md](docs/skill-memory.md) | **Skill 怎样越用越好**：三层记忆、rubric 门禁、硬门禁怎样迭代、迭代标准、官方 Skill 与用户记忆分开 |
 | [docs/evidence-runs/2026-12-16-memory.md](docs/evidence-runs/2026-12-16-memory.md) | **记忆迭代取证**：20 轮模拟使用、空记忆对照、局限；原始文件在 [evidence/2026-12-16-memory/](evidence/2026-12-16-memory/)，用 [tools/check-memory-run.py](tools/check-memory-run.py) 复跑 |
+| [docs/evidence-runs/2026-12-16-real-device.md](docs/evidence-runs/2026-12-16-real-device.md) | **真机验证**：记忆实验的卡片在飞书电脑端逐项核对、第 21 轮真机记忆闭环、和离线预览的差异；截图在 [docs/images/real-device/](docs/images/real-device/) |
 | [docs/real-device.md](docs/real-device.md) | **怎么用、怎么真机验证**：带记忆的模板日常用法、记反馈，以及把卡片发到飞书逐项核对的清单 |
 | [evidence/2026-12-15/](evidence/2026-12-15/) | 实验生成的全部卡片和日志；用 [tools/check-experiment-2026-12-15.py](tools/check-experiment-2026-12-15.py) 复跑 |
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
@@ -54,7 +55,7 @@
 - [x] 素材清单
 - [x] 模板加上记忆和门禁，跑 20 轮迭代和空记忆对照（2026-12-16，模拟团队）
 - [x] 休眠规则第二版，重跑受影响的 4 轮（2026-12-16）
-- [ ] 记忆效果的飞书真机验证（步骤见 docs/real-device.md）
+- [x] 记忆效果的飞书真机验证（2026-12-16，电脑端；暗色和手机没测，见 docs/evidence-runs/2026-12-16-real-device.md）
 - [ ] 录屏 01（发布消息 → 折叠复盘）和 03（图库换图）；02 备用
 - [ ] 对照实验卡片和模板的飞书真实截图（电脑、手机、暗色）
 - [ ] 用演讲设备做一次计时排练
