@@ -1,0 +1,9 @@
+{
+  "title": "统计学模拟考通知",
+  "summary": "学习手记 · 统计学模拟考通知",
+  "accent": "butter",
+  "blocks": [
+    {"type":"schedule","date":"06-10","time":"14:00–16:00","place":"教学楼 B305","name":"统计学模拟考"},
+    {"type":"pair","layout":"columns","items":[["复习范围","第 1–6 章"],["考前准备","带草稿纸"]]}
+  ]
+}
