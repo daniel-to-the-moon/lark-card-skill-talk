@@ -2,7 +2,9 @@
 
 一场 40 分钟的功能宣讲，另留 15 分钟练习。回答三个问题：为什么需要飞书卡片 Skill；它能生成哪些组件和布局、哪些能在对话里改；怎样维护模板让卡片稳定一致。每个结论都附实验或官方文档作证据。
 
-**从这里开始**　[40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
+**名字**　Skill 统一叫 `create-lark-card`。分发包文件名、哈希和 2026-12-16 以前的取证记录里写的是 `create-theme-card`，指的是同一个 Skill 的分发包，记录保持原样不改。
+
+**从这里开始**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
 
@@ -15,7 +17,7 @@
 | [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排和待补素材 |
 | [docs/audience-review.md](docs/audience-review.md) | **听众视角复盘**：听众最关心的 8 件事，讲稿答了没有、补了什么、还要维护者确认什么 |
 | [docs/outline.md](docs/outline.md) | 40 分钟功能宣讲大纲：三个问题、每页安排、结论与证据 |
-| [docs/rehearsal.md](docs/rehearsal.md) | 15 页逐页讲稿 |
+| [docs/rehearsal.md](docs/rehearsal.md) | 16 页逐页讲稿 |
 | [docs/materials.md](docs/materials.md) | **素材清单**：每页素材、位置、状态、依据类型，以及还缺什么 |
 | [docs/evidence-runs/2026-12-15.md](docs/evidence-runs/2026-12-15.md) | **取证记录**：官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验 |
 | [docs/skill-memory.md](docs/skill-memory.md) | **Skill 怎样越用越好**：三层记忆、rubric 门禁、硬门禁怎样迭代、迭代标准、官方 Skill 与用户记忆分开 |
@@ -52,7 +54,7 @@
 
 - [x] 论据清单、取包与实践流程、九个议题
 - [x] 学习手记组件模板，含音频、视频与封面图
-- [x] 按功能宣讲重写大纲和 15 页讲稿（2026-12-15）
+- [x] 按功能宣讲重写大纲和 16 页讲稿（2026-12-15）
 - [x] 官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验（2026-12-15）
 - [x] 素材清单
 - [x] 模板加上记忆和门禁，跑 20 轮迭代和空记忆对照（2026-12-16，模拟团队）

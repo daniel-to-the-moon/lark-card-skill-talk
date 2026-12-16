@@ -12,7 +12,7 @@
 node tools/demo.mjs --step
 ```
 
-需要支持直接运行 TypeScript 的 Node 和本机已核验的 `create-theme-card`。脚本默认读取 `~/.agents/skills/create-theme-card`，其他安装位置可用 `--skill` 指定技能根目录。演示不读取仓库里的候选包。若本机缺少该技能或脚本指纹不同，可直接投屏下方回放。
+需要支持直接运行 TypeScript 的 Node 和本机已核验的 `create-lark-card`。脚本默认读取 `~/.agents/skills/create-lark-card`，找不到时再读旧目录 `create-theme-card`；其他安装位置可用 `--skill` 指定技能根目录。演示不读取仓库里的候选包。若本机缺少该技能或脚本指纹不同，可直接投屏下方回放。
 
 [演示脚本](../tools/demo.mjs)在内存中修改周报副本，通过标准输入交给技能自带的 `scripts/validate_card.ts --json`。校验器读取本地 schema 和图标枚举。演示不下载依赖，不解压候选包，不渲染或发送消息，不改动样例。终端只显示结果摘要，省略原始 JSON 里的机器路径。
 

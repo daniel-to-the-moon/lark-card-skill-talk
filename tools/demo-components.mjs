@@ -76,7 +76,7 @@ log('月份和数值逐项一致 · ' + points.map(p => p.month + ' ' + num(p.us
 log(insight);
 
 // Only the inspected, installed copy can run, never an executable from the samples or a bundle.
-const skill = join(homedir(), '.agents', 'skills', 'create-theme-card');
+const skill = ['create-lark-card', 'create-theme-card'].map(n => join(homedir(), '.agents', 'skills', n)).find(d => existsSync(d)) ?? join(homedir(), '.agents', 'skills', 'create-lark-card');
 const script = join(skill, 'scripts', 'validate_card.ts');
 const digest = 'e8d6f7d4afb6933d9d49b44333469e4b1763fe290f153d8278592ba097de2f38';
 const verified = existsSync(script) && createHash('sha256').update(readFileSync(script)).digest('hex') === digest;
