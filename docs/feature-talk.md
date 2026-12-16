@@ -275,7 +275,7 @@ AI 收到这条提示后，把标题缩成「本周学习小结」，原句完�
 | :--- | :--- | :--- |
 | ![改之前暗色下的白块](images/edit-examples/dark-before-fix-pc-dark.png) | ![浅色](images/edit-examples/theme-butter-pc-light.png) | ![暗色](images/edit-examples/theme-butter-pc-dark.png) |
 
-**固定深色副本**：要投屏时用 `node scripts/dark.cjs plan.json 新目录`，生成一份在浅色客户端里也是深色的副本（下图就是在浅色客户端里截的）。这份副本不随客户端切换，常规发送用默认版。副本里图表画布取浅底色块的深色值 `#383539`，和所在色块同色。
+**固定深色副本**：要投屏时用 `node scripts/dark.cjs plan.json 新目录`，生成一份在浅色客户端里也是深色的副本（下图就是在浅色客户端里截的）。这份副本不随客户端切换，常规发送用默认版。副本里图表画布取浅底色块的深色值 `#383539`，和所在色块同色；下图是 2026-12-16 改后重拍的，进度和趋势两块里不再有更深的底。
 
 <img src="images/edit-examples/dark-copy-pc-light.png" alt="浅色客户端里的固定深色副本" width="460">
 
