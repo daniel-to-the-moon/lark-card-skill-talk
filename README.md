@@ -1,8 +1,8 @@
-# 用飞书 CLI 和 Skill 做出好用的卡片
+# 卡片 Skill 功能宣讲：为什么需要、能做什么、怎么做稳
 
-一堂 40 分钟实操课，另留 15 分钟现场改稿。让助手从指定消息、两列数据和一套图片库取材，分别做出**折叠复盘、月活趋势、图文公告**。每次生成首稿后，试着只改一处。
+一场 40 分钟的功能宣讲，另留 15 分钟练习。回答三个问题：为什么需要飞书卡片 Skill；它能生成哪些组件和布局、哪些能在对话里改；怎样维护模板让卡片稳定一致。每个结论都附实验或官方文档作证据。
 
-**从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md)
+**从这里开始**　[40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [录屏分镜](docs/recording.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
 
@@ -12,7 +12,12 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [docs/outline.md](docs/outline.md) | 三次实操、组件能力对照与现场练习 |
+| [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排和待补素材 |
+| [docs/outline.md](docs/outline.md) | 40 分钟功能宣讲大纲：三个问题、每页安排、结论与证据 |
+| [docs/rehearsal.md](docs/rehearsal.md) | 15 页逐页讲稿 |
+| [docs/materials.md](docs/materials.md) | **素材清单**：每页素材、位置、状态、依据类型，以及还缺什么 |
+| [docs/evidence-runs/2026-12-15.md](docs/evidence-runs/2026-12-15.md) | **取证记录**：官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验 |
+| [evidence/2026-12-15/](evidence/2026-12-15/) | 实验生成的全部卡片和日志；用 [tools/check-experiment-2026-12-15.py](tools/check-experiment-2026-12-15.py) 复跑 |
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
 | [docs/topics.md](docs/topics.md) | 九个议题的实践依据、分歧与备讲建议 |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
@@ -39,15 +44,14 @@
 
 ## 状态
 
-- [x] 大纲初稿
-- [x] 论据清单初稿
-- [x] 取包与实践流程、基线
-- [x] 整理九个议题的实践证据，保留开放问题
-- [x] 试讲版大纲、逐页讲稿和离线校验演示
-- [x] 确定录制题目、两轮提示词与离线演练材料
-- [x] 发布学习手记组件模板，补入音频、视频与封面图的绑定流程
-- [ ] 录制消息、数据表和图库三个场景的生成与修改过程
-- [ ] 用演讲设备做一次计时排练，确认图表、视频与现场演示可读
+- [x] 论据清单、取包与实践流程、九个议题
+- [x] 学习手记组件模板，含音频、视频与封面图
+- [x] 按功能宣讲重写大纲和 15 页讲稿（2026-12-15）
+- [x] 官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验（2026-12-15）
+- [x] 素材清单
+- [ ] 录屏 01（发布消息 → 折叠复盘）和 03（图库换图）；02 备用
+- [ ] 对照实验卡片和模板的飞书真实截图（电脑、手机、暗色）
+- [ ] 用演讲设备做一次计时排练
 - [ ] 讲者定稿
 
 候选 v2 的[验收](docs/iterations/README.md)单独跟进。试讲展示当前记录及局限。

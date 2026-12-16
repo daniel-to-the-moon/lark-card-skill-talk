@@ -1,0 +1,114 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "width_mode": "fill",
+    "summary": {
+      "content": "v2.3 已全量，回滚 0 次，遗留 2 个问题"
+    }
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "v2.3 发布复盘"
+    },
+    "template": "green"
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "8px",
+    "elements": [
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>发布结果</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**已全量**",
+                "text_size": "heading"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>回滚次数</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**0 次**",
+                "text_size": "heading"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "整体按计划完成，核心指标稳定。"
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "markdown",
+        "content": "**遗留问题**\n1. 移动端折叠面板标题偶发换行\n2. 暗色模式下图表图例对比度偏低"
+      },
+      {
+        "tag": "collapsible_panel",
+        "element_id": "timeline_panel",
+        "expanded": false,
+        "header": {
+          "title": {
+            "tag": "markdown",
+            "content": "**发布时间线与检查记录**"
+          },
+          "vertical_align": "center",
+          "padding": "4px 0px 4px 8px",
+          "icon": {
+            "tag": "standard_icon",
+            "token": "down-small-ccm_outlined",
+            "size": "16px 16px"
+          },
+          "icon_position": "right",
+          "icon_expanded_angle": -180
+        },
+        "border": {
+          "color": "grey",
+          "corner_radius": "5px"
+        },
+        "vertical_spacing": "8px",
+        "padding": "8px 8px 8px 8px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "1. 灰度 5%：无异常\n2. 灰度 30%：无异常\n3. 全量：无异常"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "width_mode": "fill",
+    "summary": {
+      "content": "本周新增用户 1,280（+12%），活跃 8,640（+3%）"
+    }
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "本周运营周报"
+    },
+    "template": "blue"
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "8px",
+    "elements": [
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>本周新增用户</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**1,280**",
+                "text_size": "heading"
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='green'>环比 +12%</font>",
+                "text_size": "notation"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>活跃用户</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**8,640**",
+                "text_size": "heading"
+              },
+              {
+                "tag": "markdown",
+                "content": "<font color='green'>环比 +3%</font>",
+                "text_size": "notation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>工单处理</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**312 件**",
+                "text_size": "heading"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "<font color='grey'>平均响应</font>",
+                "text_size": "notation"
+              },
+              {
+                "tag": "markdown",
+                "content": "**2.4 小时**",
+                "text_size": "heading"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

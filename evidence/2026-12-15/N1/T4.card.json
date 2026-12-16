@@ -1,0 +1,132 @@
+{
+  "schema": "2.0",
+  "config": {
+    "update_multi": true,
+    "width_mode": "fill"
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "create-theme-card 能力介绍"
+    },
+    "subtitle": {
+      "tag": "plain_text",
+      "content": "一句话需求，生成风格统一的飞书卡片"
+    },
+    "template": "indigo",
+    "text_tag_list": [
+      {
+        "tag": "text_tag",
+        "text": {
+          "tag": "plain_text",
+          "content": "新能力"
+        },
+        "color": "indigo"
+      }
+    ]
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "10px",
+    "elements": [
+      {
+        "tag": "markdown",
+        "content": "**create-theme-card** 根据你描述的内容和场景，生成符合团队主题风格的飞书卡片 JSON，可直接发送到群聊或机器人消息中。"
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "markdown",
+        "content": "**它能帮你做什么**"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**统一主题**\n<font color='grey'>颜色、标题样式、间距保持一致</font>",
+                "text_size": "normal"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**常用版式**\n<font color='grey'>数据周报、发布复盘、趋势图表、通知公告</font>",
+                "text_size": "normal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "horizontal_spacing": "8px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**自然语言输入**\n<font color='grey'>贴一段群消息或数据即可</font>",
+                "text_size": "normal"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey",
+            "padding": "8px 8px 8px 8px",
+            "vertical_spacing": "4px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**可直接发送**\n<font color='grey'>输出卡片 JSON 2.0，不用手调格式</font>",
+                "text_size": "normal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "**怎么用**\n1. 说明卡片用途和受众，例如「给项目群看的发布复盘」\n2. 提供原始内容：数据、群消息或要点\n3. 拿到卡片 JSON，发送或在卡片搭建工具中预览"
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>有问题或想要新版式？欢迎在团队群里反馈。</font>",
+        "text_size": "notation"
+      }
+    ]
+  }
+}

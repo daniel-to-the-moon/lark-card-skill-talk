@@ -1,0 +1,123 @@
+{
+  "schema": "2.0",
+  "config": {
+    "compact_width": false,
+    "width_mode": "fill",
+    "summary": { "content": "本周周报：新增用户 1,280（+12%），活跃用户 8,640（+3%）" },
+    "style": {
+      "color": {
+        "section_muted": { "light_mode": "rgba(143, 149, 158, 1)", "dark_mode": "rgba(168, 173, 181, 1)" }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text": { "tag": "plain_text", "content": "本周数据周报", "text_align": "left" },
+        "text_size": "heading",
+        "icon": { "tag": "standard_icon", "token": "sheet-line_outlined", "color": "blue" },
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>用户增长与工单服务 · 环比上周</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "新增用户环比 **<font color='green'>+12%</font>**、活跃用户环比 **<font color='green'>+3%</font>**，用户规模保持增长；本周处理工单 312 件，平均响应 2.4 小时。",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "12px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>用户增长</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "新增用户 <text_tag color='blue'>本周焦点</text_tag>", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**1,280**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='green'>环比 +12%</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "活跃用户", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**8,640**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='green'>环比 +3%</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>工单服务</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 20px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "工单处理", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**312 件**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>本周累计处理量</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "grey-50",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "4px",
+            "elements": [
+              { "tag": "markdown", "content": "平均响应", "text_align": "left", "text_size": "notation" },
+              { "tag": "markdown", "content": "**2.4 小时**", "text_align": "left", "text_size": "heading" },
+              { "tag": "markdown", "content": "<font color='grey'>本周工单平均响应时长</font>", "text_align": "left", "text_size": "notation" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
