@@ -28,7 +28,7 @@
 | `create-theme-card-iterated-20261214.zip` | 候选迭代 v1：修复硬编码个人 Node 路径/内网 npm registry、补全双语摘要规则 | 1238532 | `abd1c925249d3c8624a35e3891fe47209bfb113bf1c13abd4299c9d8d9029703` |
 | `create-theme-card-iterated-20261214-v2.zip` | 候选迭代 v2：在 v1 基础上新增"同组指标卡视觉重点"和"周期性播报结论句"规则 | 1219258 | `12a7c65c1e50348ea815335d5432538e776bf399493560f13adbac7fd755a4c4` |
 
-这两份候选包**都没有**替换下面钉住的基线哈希，也没有跑过完整的 `tools/practice.sh` 回归；引用它们的实践记录请在评论里明确标注"候选迭代 v1/v2"而不是"基线"。验收标准见 [docs/iterations/README.md](iterations/README.md)：候选要通过 codex bridge 或 claude bridge 在真实飞书环境实际调用、验收后打完美观度分，才算验收通过。v1 完成了一轮真实生成+发送（claude 无头路径，非 cc-feishu-bridge 本体，严格说不满足"bridge 本体"要求），morita 看了真实渲染打分 1/10（执行侧自评 7.0/10 不可采信），**不通过，不计入验收**。v2 状态是**待验收**，详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-lark-card.md)。
+这两份候选包**都没有**替换下面钉住的基线哈希，也没有跑过完整的 `tools/practice.sh` 回归；引用它们的实践记录请在评论里明确标注"候选迭代 v1/v2"而不是"基线"。验收标准见 [docs/iterations/README.md](iterations/README.md)：候选要通过 codex bridge 或 claude bridge 在真实飞书环境实际调用、验收后打完美观度分，才算验收通过。v1 完成了一轮真实生成+发送（claude 无头路径，非 cc-feishu-bridge 本体，严格说不满足"bridge 本体"要求），morita 看了真实渲染打分 1/10（执行侧自评 7.0/10 不可采信），**不通过，不计入验收**。v2 状态是**待验收**，详见 [docs/iterations/2026-12-14-create-theme-card.md](iterations/2026-12-14-create-theme-card.md)。
 
 当前版本 Skill（基线）解压后，包内 `SOURCE-MANIFEST.json` 记录的目录树哈希应为：
 
