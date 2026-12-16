@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 生成前必读 | `notes.md` | 写计划前逐条照做的提醒 | `remember.cjs` 每次使用后重新生成 |
 | rubric 门禁 | `rubric.json` | 交稿前检查。能用脚本判断的由 `gate.cjs` 判，判不了的列出来让模型自查 | `remember.cjs` 根据用户反馈自动更新 |
-| checklist 硬门禁 | `scripts/compose.cjs` 的字段校验，以及 create-theme-card 的 `validate_card.ts` | 平台和安全底线，不通过就不出卡 | 只能走 PR：过回归集、有人审核 |
+| checklist 硬门禁 | `scripts/compose.cjs` 的字段校验，以及 create-lark-card 的 `validate_card.ts` | 平台和安全底线，不通过就不出卡 | 只能走 PR：过回归集、有人审核 |
 
 另有 `log.jsonl` 记录每次使用：轮次、任务、用户指出的问题类别、门禁跑了几次、拦下了什么。
 

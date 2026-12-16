@@ -1,7 +1,7 @@
 // Run from any directory. Only the installed, fingerprinted validator is executed.
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
@@ -9,7 +9,7 @@ import { createInterface } from 'node:readline/promises';
 const args = process.argv.slice(2);
 const step = args.includes('--step');
 const skill = args.indexOf('--skill');
-const root = skill < 0 ? join(homedir(), '.agents', 'skills', 'create-theme-card') : args[skill + 1];
+const root = skill < 0 ? ['create-lark-card', 'create-theme-card'].map(n => join(homedir(), '.agents', 'skills', n)).find(d => existsSync(d)) ?? join(homedir(), '.agents', 'skills', 'create-lark-card') : args[skill + 1];
 const sha = data => createHash('sha256').update(data).digest('hex');
 const validatorSha = 'e8d6f7d4afb6933d9d49b44333469e4b1763fe290f153d8278592ba097de2f38';
 

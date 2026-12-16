@@ -2,7 +2,7 @@
 
 > 本文讲原则、主题和最常用的版式。**全部组件的说法、属性枚举、局限，以及怎么用自然语言修改**，见 [ui-catalog.md](ui-catalog.md)。
 
-适用于当前版本 `create-theme-card`（分发包 SKILL.md 488 行）。
+适用于当前版本 `create-lark-card`（分发包 SKILL.md 488 行）。
 
 **依据说明**
 
@@ -119,7 +119,7 @@ Skill 的路由规则是“主题由用户点选，内容只决定组件”。**
 ## 7. 提示词模板
 
 ```
-用 create-theme-card 生成飞书卡片。
+用 create-lark-card 生成飞书卡片。
 主题：<不写 / 仪表盘风格的经营汇报型 / 现代极简 / Lime Slab ……>
 内容：
 - <事实 1>
@@ -136,7 +136,7 @@ Skill 的路由规则是“主题由用户点选，内容只决定组件”。**
 示例（对应 `samples/release-review-fold.card.json`）：
 
 ```
-用 create-theme-card 生成飞书卡片。
+用 create-lark-card 生成飞书卡片。
 主题：不指定。
 内容：
 - v2.3 已全量发布，回滚 0 次

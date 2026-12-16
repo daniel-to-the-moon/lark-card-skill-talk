@@ -30,11 +30,12 @@
 | 12 | 锁模板 3 次 vs 脚本 5 次 | [取证 §3](evidence-runs/2026-12-15.md#3-模板一致性锁模板让模型改-vs-脚本生成) | ✅ | 可复核 |
 | 13 | 模板现场练习两组命令 | [templates/study-notes-card/references/practice.md](../templates/study-notes-card/references/practice.md) | ✅ 只需 Node 18 以上 | 可复核 |
 | 14 | 维护清单、能保证 / 不能保证 | [功能宣讲稿 §3.3–3.4](feature-talk.md#33-维护模板的日常) | ✅ | 按文档 |
-| 15 | 会后资料 | [提示词手册](prompt-guide.md)、[组件手册](ui-catalog.md)、[宣讲手册](handbook.md) | ✅ | — |
+| 15 | 越用越好 | 见下方[第 15 页](#第-15-页skill-越用越好) | ✅ | 可复核（模拟团队）加真机截图 |
+| 16 | 会后资料 | [提示词手册](prompt-guide.md)、[组件手册](ui-catalog.md)、[宣讲手册](handbook.md) | ✅ | — |
 
-## 备用页：Skill 越用越好
+## 第 15 页：Skill 越用越好
 
-时间允许或问答时用，一页讲完。讲法见 [Skill 怎样越用越好 §8](skill-memory.md#8-讲的时候怎么用)。
+2026-12-16 从备用页提为正式页，2 分钟。讲法见 [Skill 怎样越用越好 §8](skill-memory.md#8-讲的时候怎么用)。
 
 | 素材 | 位置 | 状态 | 依据 |
 | --- | --- | --- | --- |

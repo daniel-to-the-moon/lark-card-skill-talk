@@ -2,7 +2,7 @@
   "schema": "2.0",
   "config": {
     "summary": {
-      "content": "create-theme-card：一句话生成可校验、可发送的飞书互动卡片"
+      "content": "create-lark-card：一句话生成可校验、可发送的飞书互动卡片"
     },
     "style": {
       "color": {
@@ -37,7 +37,7 @@
         },
         "text": {
           "tag": "lark_md",
-          "content": "**create-theme-card 飞书卡片生成技能**",
+          "content": "**create-lark-card 飞书卡片生成技能**",
           "text_align": "left"
         }
       },
