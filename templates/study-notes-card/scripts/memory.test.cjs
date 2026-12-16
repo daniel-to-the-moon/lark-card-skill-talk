@@ -29,20 +29,30 @@ test('偏好改变：以新意见为准，旧文字进 history，检查值跟着
   const it=item(mem,'accent'); assert.equal(it.count,2); assert.equal(it.check.equals,'butter')
   assert.deepEqual(it.history,[{until:13,rule:MINT.say}])
 })
-test('连续 6 轮安静转休眠：移出必读，门禁仍检查；被门禁拦下就恢复', () => {
+const PC={key:'periodic_conclusion',say:'周期汇报要有一句用数字说话的结论。'}
+test('团队约定（配了脚本检查）不休眠：安静多少轮都留在必读里，门禁照查', () => {
   const mem=tmp(); round(mem,1,[MINT])
-  for(let i=2;i<=6;i++)assert.deepEqual(round(mem,i,[],ok).dormant,[])
-  assert.deepEqual(round(mem,7,[],ok).dormant,['accent'])
-  assert.doesNotMatch(fs.readFileSync(path.join(mem,'notes.md'),'utf8'),/\[accent\]/)
-  const bad={...ok,accent:'butter'},run=tmp(); fs.writeFileSync(path.join(run,'plan.json'),JSON.stringify(bad))
-  assert.equal(spawnSync(process.execPath,[GATE,path.join(run,'plan.json')],{env:env(mem)}).status,1,'休眠条目门禁照样拦')
-  assert.deepEqual(round(mem,8,[],bad).active,['accent'])
+  for(let i=2;i<=12;i++)assert.deepEqual(round(mem,i,[],ok).dormant,[])
+  assert.match(fs.readFileSync(path.join(mem,'notes.md'),'utf8'),/\[accent\]/)
 })
-test('自查修正用 --fixed 报上，同样算门禁拦下，条目不进入休眠', () => {
-  const mem=tmp(); round(mem,1,[{key:'periodic_conclusion',say:'周期汇报要有一句用数字说话的结论。'}])
-  for(let i=2;i<=6;i++)round(mem,i,[],ok)
-  assert.deepEqual(round(mem,7,[],ok,['--fixed','periodic_conclusion']).active,['periodic_conclusion'])
-  assert.equal(item(mem,'periodic_conclusion').gate_hits,1)
+test('判断类条目：只数适用的轮次，连续 6 个适用且没出问题才休眠', () => {
+  const mem=tmp(); round(mem,1,[PC])
+  for(let i=2;i<=9;i++)assert.deepEqual(round(mem,i,[],ok).dormant,[],'不适用的轮次不计数')
+  for(let i=10;i<=14;i++)assert.deepEqual(round(mem,i,[],ok,['--applies','periodic_conclusion']).dormant,[])
+  assert.deepEqual(round(mem,15,[],ok,['--applies','periodic_conclusion']).dormant,['periodic_conclusion'])
+  assert.doesNotMatch(fs.readFileSync(path.join(mem,'notes.md'),'utf8'),/\[periodic_conclusion\]/)
+})
+test('休眠的判断类条目：自查改了计划（--fixed）就恢复，重新计数', () => {
+  const mem=tmp(); round(mem,1,[PC])
+  for(let i=2;i<=7;i++)round(mem,i,[],ok,['--applies','periodic_conclusion'])
+  assert.equal(item(mem,'periodic_conclusion').status,'dormant')
+  assert.deepEqual(round(mem,8,[],ok,['--fixed','periodic_conclusion']).active,['periodic_conclusion'])
+  assert.equal(item(mem,'periodic_conclusion').clean,0); assert.equal(item(mem,'periodic_conclusion').gate_hits,1)
+})
+test('放第一块的检查：计划里没有日程时不算适用', () => {
+  const mem=tmp(); round(mem,1,[{key:'schedule_first',say:'有日程时日程放第一块。'}])
+  const run=tmp(),p=path.join(run,'plan.json'); fs.writeFileSync(p,JSON.stringify(ok)); spawnSync(process.execPath,[GATE,p],{env:env(mem)})
+  const log=JSON.parse(fs.readFileSync(path.join(run,'gate-log.jsonl'),'utf8').trim()); assert.deepEqual(log.applicable,[])
 })
 test('硬门禁候选：只有普适类别累计 3 次才标记，口味类不标', () => {
   const mem=tmp(),F={key:'fidelity',say:'不要编数字。'}

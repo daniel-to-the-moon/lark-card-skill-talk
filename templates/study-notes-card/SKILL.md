@@ -18,7 +18,7 @@ description: 需要用「学习手记」暖白纸艺模板拼装或局部修改�
 这个模板会在使用中积累团队的要求，越用越贴合。机制见 [记忆说明](memory/README.md)。
 
 - 写计划前先读 `memory/notes.md`，逐条照做。那是用户反复提过的要求。
-- 交稿前运行 `node <本技能目录>/scripts/gate.cjs plan.json`。有未通过的条目就改计划再跑，直到通过；列出的自查条目逐条核对；自查发现问题并改了，再跑时加 `--fixed 条目id`。
+- 交稿前运行 `node <本技能目录>/scripts/gate.cjs plan.json`。有未通过的条目就改计划再跑，直到通过；列出的自查条目逐条核对；适用的自查条目再跑时用 `--applies 条目id` 报上；自查发现问题并改了，用 `--fixed 条目id` 报上。
 - 不要自己改 `memory/` 里的文件。用户的反馈由 `scripts/remember.cjs` 记录和归纳。
 
 ## 复用与自检

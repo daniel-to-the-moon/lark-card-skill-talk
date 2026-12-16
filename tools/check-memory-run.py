@@ -48,3 +48,18 @@ for t in range(1, 6):
     for k in range(4): tot[k] += len(c[k])
     print(f"| {t} | " + ' | '.join(f"{len(x)}（{'、'.join(i['key'] for i in x)}）" if x else '0' for x in c) + ' |')
 print(f"| 合计 | {tot[0]} | {tot[1]} | {tot[2]} | {tot[3]} |")
+
+print()
+print('## 第二版休眠规则：重放加重跑（v2/）')
+print('第二版下「生成前必读」和第一版不同的轮次才重跑；其余轮次必读相同，沿用第一版的记录。')
+print('| 轮 | 来源 | 首稿问题 | 交付稿问题 | 记录后活跃 | 记录后休眠 |')
+print('| --- | --- | --- | --- | --- | --- |')
+V2 = os.path.join(EV, 'v2'); tot2 = [0, 0]
+for i in range(1, 21):
+    r2 = os.path.join(V2, 'runs', f'i{i:02d}'); rerun = os.path.isdir(r2); r = r2 if rerun else os.path.join(EV, 'runs', f'i{i:02d}')
+    d = j(os.path.join(r, 'draft-feedback.json'), {'items': []}); f = j(os.path.join(r, 'feedback.json'), {'items': []})
+    rub = j(os.path.join(V2, 'snap', f'i{i:02d}', 'rubric.json'), {'items': []})
+    tot2[0] += len(d['items']); tot2[1] += len(f['items'])
+    act = [x['id'] for x in rub['items'] if x.get('status') == 'active']; dor = [x['id'] for x in rub['items'] if x.get('status') == 'dormant']
+    print(f"| {i} | {'重跑' if rerun else '沿用'} | {len(d['items'])} | {len(f['items'])} | {'、'.join(act) or '—'} | {'、'.join(dor) or '—'} |")
+print(f'首稿问题合计 {tot2[0]}；交付稿问题合计 {tot2[1]}')

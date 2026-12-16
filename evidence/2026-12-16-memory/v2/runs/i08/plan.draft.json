@@ -1,0 +1,8 @@
+{
+  "title": "科目对比卡",
+  "accent": "mint",
+  "summary": "学习手记 · 科目对比卡",
+  "blocks": [
+    {"type": "subjects", "items": [["市场营销", 4], ["统计学", 6]]}
+  ]
+}
