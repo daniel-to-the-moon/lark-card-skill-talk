@@ -61,3 +61,13 @@ test('手机宽度叠放时，固定像素列只定宽度、不占高度', () =>
   const cols = columnStyles(preview(f, '--width', '375'));
   assert.equal(cols[1].split(';min-width')[0], 'flex:none;width:1px');
 });
+
+test('图片占位按卡片写的尺寸：固定像素按原值，比例按宽度换算', () => {
+  const card = { schema: '2.0', body: { elements: [
+    { tag: 'img', img_key: 'img_v3_x', size: '40px 40px', corner_radius: '10px' },
+    { tag: 'img', img_key: 'img_v3_y', size: '77:29', corner_radius: '12px' },
+  ] } };
+  const html = preview(fixture(card), '--width', '375');
+  assert.match(html, /width:40px;height:40px;flex:none;[^"]*border-radius:10px/);
+  assert.match(html, /width:100%;aspect-ratio:77\/29;[^"]*border-radius:12px/);
+});
