@@ -43,8 +43,8 @@
 | 休眠后 7 次适用任务犯 5 次、全被门禁兜住 | [取证 §2.2](evidence-runs/2026-12-16-memory.md#22-休眠规则一离开必读清单下一次就会犯) | ✅ | 可复核（模拟团队） |
 | 第二版休眠规则：首稿 9 处 → 5 处 | [取证 §6](evidence-runs/2026-12-16-memory.md#6-第二版休眠规则) | ✅ | 可复核（模拟团队，重跑 4 轮） |
 | 卡片截图：空记忆 vs 最终记忆、改偏好前后 | [取证 §2.4](evidence-runs/2026-12-16-memory.md#24-卡片截图离线预览)；图在 [images/memory/](images/memory/) | ✅ 离线预览，非飞书客户端 | 可复核（`tools/preview-card.mjs`） |
-| 同组卡片的飞书真机截图 | [真机记录](evidence-runs/2026-12-16-real-device.md)；图在 [images/real-device/](images/real-device/) | ✅ 电脑亮色、窄窗；暗色和手机没测；cF05 折叠面板不通过 | 可复核（截图） |
-| 怎么用、怎么真机验证 | [real-device.md](real-device.md)；结果见[真机记录](evidence-runs/2026-12-16-real-device.md) | 🟡 电脑端已测，暗色和手机待补 | — |
+| 同组卡片的飞书真机截图 | [真机记录](evidence-runs/2026-12-16-real-device.md)；图在 [images/real-device/](images/real-device/) | ✅ 电脑亮色、窄窗，暗色一张；手机没测；cF05 折叠面板、暗色下图表不通过 | 可复核（截图） |
+| 怎么用、怎么真机验证 | [real-device.md](real-device.md)；结果见[真机记录](evidence-runs/2026-12-16-real-device.md) | 🟡 电脑端已测，暗色只测了图表，手机待补 | — |
 | 三层记忆、迭代标准表 | [skill-memory §1、§4](skill-memory.md#1-三层越往下越难改) | ✅ | 设计 |
 | 官方 Skill 与用户记忆分开（`MEMORY_DIR`） | [skill-memory §6](skill-memory.md#6-skill-是官方的用户改不了记忆还有用吗) | ✅ 离线测试覆盖；未在第三方产品验证 | 设计加可复核测试 |
 | 记忆规则离线测试 | `node --test templates/study-notes-card/scripts/memory.test.cjs` | ✅ 8 项通过 | 可复核 |
@@ -64,7 +64,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | 录屏 01 | 第 4 页 | 维护者（需要飞书 CLI 和授权） | 45 秒成片 |
 | 2 | N1/T1 与 S1/T1 的飞书截图并排 | 第 3 页 | 维护者（需要机器人发给自己） | 两张截图 |
-| 3 | 「学习手记」和探针卡的手机端、暗色截图 | 第 1、7、14 页 | 维护者 | 四张截图；顺便确认图表画布写死浅色的风险 |
+| 3 | 「学习手记」和探针卡的手机端、暗色截图 | 第 1、7、14 页 | 维护者 | 四张截图；学习手记的电脑暗色截图已补，图表画布已修，见[讲稿 §2.5](feature-talk.md#25-改卡示例用学习手记模板逐项改真机截图) |
 | 4 | 录屏 03 | 第 9 页 | 维护者 | 60–90 秒成片 |
 | 5 | 用演讲设备计时排练一次 | 全场 | 讲者 | 40 分钟 |
 | 6 | 录屏 02（备用） | 备问 | 维护者 | 60 秒 |

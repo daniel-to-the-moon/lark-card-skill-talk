@@ -96,7 +96,7 @@ MEMORY_DIR=/path/to/team-memory node scripts/gate.cjs plan.json
 这一节可以当备用页，或回答「Skill 能不能越用越好」时用。一页讲完：
 
 1. 左边放第 2.1 节的 20 轮表，只标红第 1 轮和第 13 轮。
-2. 右边放对照表：8 处 → 1 处，配真机截图：同一任务空记忆的[卡片](images/real-device/ce01-pc-light.png)和[会话摘要](images/real-device/ce01-list-summary.png)，对第 20 轮后的[卡片](images/real-device/cf01-pc-light.png)和[会话摘要](images/real-device/cf01-list-summary.png)。想讲「说一次就记」，用第 21 轮的[真机闭环](evidence-runs/2026-12-16-real-device.md#5-记忆闭环第-21-轮)。电脑亮色截图，暗色和手机没测。
+2. 右边放对照表：8 处 → 1 处，配真机截图：同一任务空记忆的[卡片](images/real-device/ce01-pc-light.png)和[会话摘要](images/real-device/ce01-list-summary.png)，对第 20 轮后的[卡片](images/real-device/cf01-pc-light.png)和[会话摘要](images/real-device/cf01-list-summary.png)。想讲「说一次就记」，用第 21 轮的[真机闭环](evidence-runs/2026-12-16-real-device.md#5-记忆闭环第-21-轮)。这些是电脑亮色截图；暗色下图表是白底，讲暗色时先看真机记录。
 3. 一句话收：要求进数据，底线进代码；说一次就记，门禁兜底，硬门禁只由人改。
 4. 主动讲局限：模拟团队，不是真人；8 条偏好只触发 3 条；没出现硬门禁候选。
 

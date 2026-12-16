@@ -3,6 +3,8 @@
 // 只覆盖模板用到的组件：interactive_container、column_set/column、markdown（含 <font>、<text_tag>）、collapsible_panel、chart（pie/line/bar）、standard_icon。
 // column 的 width 支持 auto、weighted 和固定像素（如 "41px"、做竖分隔线的 "1px"）。
 // 这是近似渲染，不是飞书客户端：字体、间距、图表细节以真机为准；暗色模式下图表沿用卡片里的亮色配置。
+// 2026-12-16 按真机截图（docs/evidence-runs/2026-12-16-real-device.md §6）修正：text_tag 标签、固定宽度的分隔列、平滑折线、刻度步长、峰值引线。
+// 已知仍不同：折叠面板按 expanded 画，真机电脑端不一定展开；环形图中心小字真机更大；真机宽度填满会话区。
 import { readFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
@@ -64,16 +66,22 @@ function chart(n) {
   // line / bar
   const xs = vals.map(v => v[s.xField]), ys = vals.map(v => +v[s.yField]);
   const yAxis = (s.axes || []).find(a => a.orient === 'left') || {}, max = yAxis.max ?? Math.max(...ys, 1), min = yAxis.min ?? 0;
+  // 刻度取 1、2、5 乘 10 的幂，约 6 格，接近飞书图表（VChart）的取法
+  const raw = (max - min) / 6, mag = 10 ** Math.floor(Math.log10(raw || 1)), tick = [1, 2, 5, 10].map(k => k * mag).find(t => t >= raw) || mag;
   const L = 36, Rr = 12, T = 16, B = 24, iw = W - L - Rr, ih = H - T - B, step = iw / Math.max(xs.length, 1);
   const X = i => L + step * (i + 0.5), Y = v => T + ih - (v - min) / (max - min || 1) * ih;
-  const grid = [0, 0.25, 0.5, 0.75, 1].map(f => { const v = Math.round(min + f * (max - min)), y = Y(v); return `<line x1="${L}" x2="${W - Rr}" y1="${y}" y2="${y}" stroke="#E7E3DF" stroke-dasharray="3 3"/><text x="${L - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="${txt}">${v}</text>`; }).join('');
+  const ticks = []; for (let v = min; v <= max + 1e-9; v += tick) ticks.push(+v.toFixed(6));
+  const grid = ticks.map(v => { const y = Y(v); return `<line x1="${L}" x2="${W - Rr}" y1="${y}" y2="${y}" stroke="#E7E3DF" stroke-dasharray="3 3"/><text x="${L - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="${txt}">${v}</text>`; }).join('');
   const xl = xs.map((x, i) => `<text x="${X(i)}" y="${H - 6}" text-anchor="middle" font-size="11" fill="${txt}">${esc(x)}</text>`).join('');
   const c0 = s.line?.style?.stroke || s.color?.[0] || '#333';
   let marks;
   if (s.type === 'bar') marks = ys.map((v, i) => `<rect x="${X(i) - step * 0.3}" y="${Y(v)}" width="${step * 0.6}" height="${T + ih - Y(v)}" rx="4" fill="${s.color?.[0] || c0}"/>`).join('');
-  else marks = `<polyline fill="none" stroke="${c0}" stroke-width="${s.line?.style?.lineWidth || 2}" points="${ys.map((v, i) => `${X(i)},${Y(v)}`).join(' ')}"/>` + ys.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${bg}" stroke="${c0}" stroke-width="2"/>`).join('');
+  else { const pts = ys.map((v, i) => [X(i), Y(v)]), smooth = /monotone|basis|catmull/i.test(s.line?.style?.curveType || '');
+    let d = `M${pts[0]}`; for (let i = 1; i < pts.length; i++) { if (!smooth) { d += ` L${pts[i]}`; continue; } const p0 = pts[i - 2] || pts[i - 1], p1 = pts[i - 1], p2 = pts[i], p3 = pts[i + 1] || p2; d += ` C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2}`; }
+    marks = `<path d="${d}" fill="none" stroke="${c0}" stroke-width="${s.line?.style?.lineWidth || 2}"/>` + ys.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${bg}" stroke="${c0}" stroke-width="2"/>`).join(''); }
   const mp = s.markPoint?.coordinate; let peak = '';
-  if (mp) { const i = xs.indexOf(mp[s.xField]); if (i >= 0) peak = `<circle cx="${X(i)}" cy="${Y(mp[s.yField])}" r="5.5" fill="${s.markPoint.targetSymbol?.style?.fill || '#E7A943'}"/><text x="${X(i)}" y="${Y(mp[s.yField]) - 10}" text-anchor="middle" font-size="12" font-weight="600" fill="#1F1D1A">${esc(s.markPoint.itemContent?.text?.text ?? mp[s.yField])}</text>`; }
+  if (mp) { const i = xs.indexOf(mp[s.xField]); if (i >= 0) { const px = X(i), py = Y(mp[s.yField]), dx = s.markPoint.itemContent?.offsetX ?? 0, lc = s.markPoint.itemLine?.line?.style?.stroke || '#E7A943';
+    peak = `${dx ? `<line x1="${px + dx + 12}" y1="${py}" x2="${px}" y2="${py}" stroke="${lc}" stroke-width="1.4"/>` : ''}<circle cx="${px}" cy="${py}" r="5.5" fill="${s.markPoint.targetSymbol?.style?.fill || '#E7A943'}"/><text x="${px + dx}" y="${dx ? py + 4 : py - 10}" text-anchor="middle" font-size="12" font-weight="600" fill="#1F1D1A">${esc(s.markPoint.itemContent?.text?.text ?? mp[s.yField])}</text>`; } }
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;background:${bg};border-radius:8px">${grid}${xl}${marks}${peak}</svg>`;
 }
 function render(n) {
