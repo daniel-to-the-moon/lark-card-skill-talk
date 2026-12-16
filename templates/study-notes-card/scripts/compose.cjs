@@ -108,7 +108,7 @@ function block(b,accent){
   const audio=b.type==='audio'
   shape(b,audio?'type file_key':'type file_key cover')
   ok(typeof b.file_key==='string'&&/^file_[\w-]{15,}$/.test(b.file_key)&&!/placeholder|example|sample/i.test(b.file_key),'请取得当前应用真实 file_key')
-  if(b.cover!==undefined)ok(/^img_[\w-]{15,}$/.test(b.cover),'请取得当前应用真实封面 img_key')
+  if(b.cover!==undefined&&b.cover!=='')ok(typeof b.cover==='string'&&/^img_[\w-]{15,}$/.test(b.cover)&&!/placeholder|example|sample/i.test(b.cover),'请取得当前应用真实封面 img_key')   // 封面可选：留空和省略一样，不加封面
   return audio?{tag:'audio',file_key:b.file_key,width:'fill',style:'normal',show_progress_bar:true,show_time:true,time_display:'both',background_style:'study_butter',fill_color:'study_yellow',border:{color:'study_yellow',corner_radius:'12px'}}:{tag:'video',file_key:b.file_key,show_time:true,enable_download:false,...(b.cover?{cover:{img_key:b.cover}}:{})}}
  default:throw Error('模板未定义组件 '+b.type)
  }}
