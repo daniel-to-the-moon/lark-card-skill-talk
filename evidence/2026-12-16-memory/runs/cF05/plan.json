@@ -1,0 +1,9 @@
+{
+  "title": "复盘会检查清单",
+  "summary": "学习手记 · 复盘会检查清单",
+  "accent": "butter",
+  "blocks": [
+    {"type": "notice", "text": "复盘会上请逐条核查以下三项。"},
+    {"type": "details", "title": "核查清单", "lines": ["作业提交率", "出勤", "错题订正"], "open": true}
+  ]
+}

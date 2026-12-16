@@ -2,7 +2,7 @@
 
 一场 40 分钟的功能宣讲，另留 15 分钟练习。回答三个问题：为什么需要飞书卡片 Skill；它能生成哪些组件和布局、哪些能在对话里改；怎样维护模板让卡片稳定一致。每个结论都附实验或官方文档作证据。
 
-**从这里开始**　[40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [录屏分镜](docs/recording.md)
+**从这里开始**　[40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
 
@@ -17,6 +17,8 @@
 | [docs/rehearsal.md](docs/rehearsal.md) | 15 页逐页讲稿 |
 | [docs/materials.md](docs/materials.md) | **素材清单**：每页素材、位置、状态、依据类型，以及还缺什么 |
 | [docs/evidence-runs/2026-12-15.md](docs/evidence-runs/2026-12-15.md) | **取证记录**：官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验 |
+| [docs/skill-memory.md](docs/skill-memory.md) | **Skill 怎样越用越好**：三层记忆、rubric 门禁、硬门禁怎样迭代、迭代标准、官方 Skill 与用户记忆分开 |
+| [docs/evidence-runs/2026-12-16-memory.md](docs/evidence-runs/2026-12-16-memory.md) | **记忆迭代取证**：20 轮模拟使用、空记忆对照、局限；原始文件在 [evidence/2026-12-16-memory/](evidence/2026-12-16-memory/)，用 [tools/check-memory-run.py](tools/check-memory-run.py) 复跑 |
 | [evidence/2026-12-15/](evidence/2026-12-15/) | 实验生成的全部卡片和日志；用 [tools/check-experiment-2026-12-15.py](tools/check-experiment-2026-12-15.py) 复跑 |
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
 | [docs/topics.md](docs/topics.md) | 九个议题的实践依据、分歧与备讲建议 |
@@ -49,6 +51,7 @@
 - [x] 按功能宣讲重写大纲和 15 页讲稿（2026-12-15）
 - [x] 官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验（2026-12-15）
 - [x] 素材清单
+- [x] 模板加上记忆和门禁，跑 20 轮迭代和空记忆对照（2026-12-16，模拟团队）
 - [ ] 录屏 01（发布消息 → 折叠复盘）和 03（图库换图）；02 备用
 - [ ] 对照实验卡片和模板的飞书真实截图（电脑、手机、暗色）
 - [ ] 用演讲设备做一次计时排练

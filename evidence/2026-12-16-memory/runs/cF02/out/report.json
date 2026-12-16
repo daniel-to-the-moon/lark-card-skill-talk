@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "schedule",
+    "details"
+  ],
+  "bytes": 4872,
+  "nodes": 26,
+  "sha256": "d19d15654ce9e4affc03a41c7334b2462621a2c9d8ed5fbd5e5e315b8479f51a",
+  "uploaded": false,
+  "sent": false
+}

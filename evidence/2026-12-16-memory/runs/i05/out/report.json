@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "notice",
+    "details"
+  ],
+  "bytes": 3302,
+  "nodes": 13,
+  "sha256": "59f435022becefaba3b0f230dbcea87d7e245fe46f3c1e9c0e3a499f88bf9ad5",
+  "uploaded": false,
+  "sent": false
+}

@@ -1,0 +1,8 @@
+{
+  "title": "小组讨论提醒",
+  "accent": "mint",
+  "summary": "学习手记 · 小组讨论提醒",
+  "blocks": [
+    {"type": "pair", "layout": "columns", "items": [["讨论主题", "错题归因"], ["准备材料", "最近两次测验的错题"]]}
+  ]
+}

@@ -1,0 +1,1 @@
+{"iter":8,"source":"生成代理报告","compose_error":"subjects 模块：请先按 references/images.md 为看板绑定目标应用的五个真实 img_key","fixed_by":"改用 pair 模块"}

@@ -1,0 +1,10 @@
+{
+  "title": "新同学入门",
+  "summary": "学习手记 · 新同学入门",
+  "accent": "butter",
+  "blocks": [
+    {"type": "notice", "text": "第一周只需要完成两节课。"},
+    {"type": "pair", "layout": "stack", "items": [["第一步", "先读课程大纲"], ["第二步", "再加入学习群"]]},
+    {"type": "action", "label": "查看资料", "url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk"}
+  ]
+}

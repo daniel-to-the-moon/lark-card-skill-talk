@@ -1,0 +1,9 @@
+{
+  "title": "复习计划卡",
+  "accent": "butter",
+  "summary": "学习手记 · 复习计划卡",
+  "blocks": [
+    {"type": "notice", "text": "复盘会上逐条核查本周计划完成情况。"},
+    {"type": "details", "title": "本周计划", "lines": ["重做错题", "整理笔记", "预习第 7 章"], "open": true}
+  ]
+}

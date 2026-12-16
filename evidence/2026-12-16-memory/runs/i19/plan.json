@@ -1,0 +1,11 @@
+{
+  "title": "第 8 周学习周报",
+  "summary": "学习手记 · 第 8 周学习周报",
+  "accent": "butter",
+  "blocks": [
+    {"type": "notice", "text": "本周共学习 325 分钟，周六最多（70 分钟）；课程已学 20 节，占 25 节的 80%，还剩 5 节。"},
+    {"type": "metrics", "items": [["已学", "20 节"], ["待学", "5 节"]]},
+    {"type": "progress", "done": 20, "total": 25},
+    {"type": "trend", "values": [35, 40, 45, 30, 50, 70, 55], "kind": "line"}
+  ]
+}

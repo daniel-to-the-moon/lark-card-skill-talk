@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "accent",
+      "rule": "我们团队的卡片统一用薄荷色（accent 用 mint）。",
+      "count": 1,
+      "first": 1,
+      "history": [],
+      "last_hit": 1,
+      "last_user": 1,
+      "check": {
+        "kind": "field",
+        "path": "accent",
+        "equals": "mint",
+        "default": "butter"
+      },
+      "hard_candidate": false,
+      "status": "dormant"
+    },
+    {
+      "id": "summary",
+      "rule": "会话摘要请统一写成「学习手记 · 标题」，例如「学习手记 · 本周学习小结」。",
+      "count": 1,
+      "first": 1,
+      "history": [],
+      "last_hit": 1,
+      "last_user": 1,
+      "check": {
+        "kind": "summary_prefix",
+        "prefix": "学习手记 · "
+      },
+      "hard_candidate": false,
+      "status": "dormant"
+    },
+    {
+      "id": "periodic_conclusion",
+      "rule": "周报、小结、报告这类周期汇报，要有一句用数字说话的结论（用 notice 写），只能用原文数字或由它们直接算出的数。",
+      "count": 1,
+      "first": 1,
+      "history": [],
+      "last_hit": 1,
+      "last_user": 1,
+      "check": null,
+      "hard_candidate": false,
+      "status": "dormant"
+    }
+  ],
+  "updated": 7
+}

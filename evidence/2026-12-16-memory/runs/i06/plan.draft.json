@@ -1,0 +1,11 @@
+{
+  "title": "第 3 周学习周报",
+  "accent": "mint",
+  "summary": "学习手记 · 第 3 周学习周报",
+  "blocks": [
+    {"type": "notice", "text": "本周共学习 260 分钟，周六最多（60 分钟）；已学 9 节、待学 16 节，课程完成 36%。"},
+    {"type": "metrics", "items": [["已学", "9 节"], ["待学", "16 节"]]},
+    {"type": "progress", "done": 9, "total": 25},
+    {"type": "trend", "values": [40, 35, 0, 50, 45, 60, 30], "kind": "bar"}
+  ]
+}

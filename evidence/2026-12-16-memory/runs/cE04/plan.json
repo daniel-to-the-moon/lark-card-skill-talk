@@ -1,0 +1,8 @@
+{
+  "title": "本周笔记统计",
+  "accent": "butter",
+  "blocks": [
+    {"type": "metrics", "items": [["新增笔记", "12 篇"], ["复习", "5 篇"], ["待整理", "3 篇"]]},
+    {"type": "progress", "done": 20, "total": 25}
+  ]
+}

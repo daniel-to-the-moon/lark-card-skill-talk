@@ -1,0 +1,9 @@
+{
+  "title": "统计学答疑时间通知",
+  "summary": "学习手记 · 统计学答疑时间通知",
+  "accent": "butter",
+  "blocks": [
+    {"type":"schedule","date":"05-28","time":"16:00–17:00","place":"线上会议室","name":"统计学答疑"},
+    {"type":"action","label":"提交问题","url":"https://github.com/daniel-to-the-moon/lark-card-skill-talk/discussions"}
+  ]
+}
