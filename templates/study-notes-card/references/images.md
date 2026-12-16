@@ -10,6 +10,8 @@
 | `progress` | 课程进度环，方图 | 总览插图 |
 | `quiz` | 测验答题纸与铅笔，方图 | 总览插图 |
 
+没有原图时，可以上传 `assets/` 里的原创替代图：`weekly-poster.png`（海报，77∶29，也可用于 `poster` 模块）、`subject-marketing.png` 和 `subject-statistics.png`（方图，用于 `subjects` 两栏）。SVG 源图在同一目录。
+
 1. 在原 Skill 目录外的工作目录执行以下命令。示例假设原 Skill 位于当前目录的 `study-notes-card` 下，`images.json` 尚不存在。
 
    ```sh

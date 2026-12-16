@@ -3,7 +3,7 @@
   "height": "191px",
   "preview": true,
   "chart_spec": {
-    "background": "#FFFEFC",
+    "background": "transparent",
     "animation": false,
     "media": [],
     "padding": {
@@ -16,7 +16,7 @@
       "visible": false
     },
     "color": [
-      "#292628",
+      "#7E952F",
       "#F9DC66",
       "#F5DAD5"
     ],
@@ -87,8 +87,7 @@
           "autoRotate": false,
           "space": 6,
           "style": {
-            "fontSize": 11,
-            "fill": "#645E5C"
+            "fontSize": 11
           }
         }
       },
@@ -104,7 +103,7 @@
         "grid": {
           "visible": true,
           "style": {
-            "stroke": "#E7E3DF",
+            "stroke": "rgba(128,120,116,0.32)",
             "lineDash": [
               3,
               3
@@ -116,8 +115,7 @@
           "autoRotate": false,
           "space": 6,
           "style": {
-            "fontSize": 11,
-            "fill": "#645E5C"
+            "fontSize": 11
           }
         },
         "min": 0,
@@ -126,7 +124,7 @@
     ],
     "line": {
       "style": {
-        "stroke": "#292628",
+        "stroke": "#7E952F",
         "lineWidth": 2.5,
         "curveType": "monotoneX"
       }
@@ -134,9 +132,9 @@
     "point": {
       "visible": true,
       "style": {
-        "fill": "#FFFEFC",
-        "stroke": "#292628",
-        "lineWidth": 2,
+        "fill": "#7E952F",
+        "stroke": "#7E952F",
+        "lineWidth": 0,
         "size": 6
       }
     },
@@ -151,7 +149,6 @@
         "style": {
           "size": 11,
           "fill": "#E7A943",
-          "stroke": "#FFFEFC",
           "lineWidth": 1.5
         }
       },
@@ -187,7 +184,17 @@
             "textBaseline": "middle"
           },
           "labelBackground": {
-            "visible": false
+            "visible": true,
+            "padding": {
+              "left": 5,
+              "right": 5,
+              "top": 2,
+              "bottom": 2
+            },
+            "style": {
+              "fill": "#E7A943",
+              "cornerRadius": 4
+            }
           }
         }
       }

@@ -3,7 +3,7 @@
   "height": "191px",
   "preview": true,
   "chart_spec": {
-    "background": "#FFFEFC",
+    "background": "transparent",
     "animation": false,
     "media": [],
     "padding": {
@@ -16,7 +16,7 @@
       "visible": false
     },
     "color": [
-      "#292628",
+      "#7E952F",
       "#F9DC66",
       "#F5DAD5"
     ],
@@ -87,8 +87,7 @@
           "autoRotate": false,
           "space": 6,
           "style": {
-            "fontSize": 11,
-            "fill": "#645E5C"
+            "fontSize": 11
           }
         }
       },
@@ -104,7 +103,7 @@
         "grid": {
           "visible": true,
           "style": {
-            "stroke": "#E7E3DF",
+            "stroke": "rgba(128,120,116,0.32)",
             "lineDash": [
               3,
               3
@@ -116,8 +115,7 @@
           "autoRotate": false,
           "space": 6,
           "style": {
-            "fontSize": 11,
-            "fill": "#645E5C"
+            "fontSize": 11
           }
         },
         "min": 0,
@@ -126,7 +124,7 @@
     ],
     "bar": {
       "style": {
-        "fill": "#292628",
+        "fill": "#7E952F",
         "cornerRadius": [
           5,
           5,
@@ -139,11 +137,8 @@
     "label": {
       "visible": true,
       "style": {
-        "fill": "#1F1D1A",
         "fontSize": 11,
-        "fontWeight": 600,
-        "stroke": "#FFFEFC",
-        "lineWidth": 2
+        "fontWeight": 600
       },
       "position": "outside",
       "offset": 3
