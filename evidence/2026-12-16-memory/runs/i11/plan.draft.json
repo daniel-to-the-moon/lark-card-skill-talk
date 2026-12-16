@@ -1,0 +1,11 @@
+{
+  "title": "本周学习小结",
+  "accent": "mint",
+  "summary": "学习手记 · 本周学习小结",
+  "blocks": [
+    {"type": "notice", "text": "本周共学习 230 分钟，周六最多 55 分钟；已学 12 节，还剩 13 节。"},
+    {"type": "metrics", "items": [["已学", "12 节"], ["待学", "13 节"]]},
+    {"type": "progress", "done": 12, "total": 25},
+    {"type": "trend", "values": [25, 30, 28, 32, 20, 55, 40], "kind": "line"}
+  ]
+}

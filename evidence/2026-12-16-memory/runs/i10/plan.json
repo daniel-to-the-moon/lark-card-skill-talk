@@ -1,0 +1,9 @@
+{
+  "title": "统计学期末考试",
+  "accent": "mint",
+  "summary": "学习手记 · 统计学期末考试",
+  "blocks": [
+    {"type": "schedule", "date": "06-20", "time": "09:00–11:00", "place": "体育馆", "name": "统计学期末考试"},
+    {"type": "notice", "text": "注意事项：请带学生证，提前 20 分钟入场。"}
+  ]
+}

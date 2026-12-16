@@ -1,0 +1,9 @@
+{
+  "title": "月度学习报告",
+  "accent": "mint",
+  "summary": "学习手记 · 月度学习报告",
+  "blocks": [
+    {"type": "metrics", "items": [["本月完成", "22 节"], ["剩余", "3 节"], ["本月笔记", "31 篇"]]},
+    {"type": "progress", "done": 22, "total": 25}
+  ]
+}

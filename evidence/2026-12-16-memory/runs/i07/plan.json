@@ -1,0 +1,19 @@
+{
+  "title": "讲座通知：如何做读书笔记",
+  "accent": "mint",
+  "summary": "学习手记 · 讲座通知：如何做读书笔记",
+  "blocks": [
+    {
+      "type": "schedule",
+      "date": "06-02",
+      "time": "19:00–20:30",
+      "place": "教学楼 A201",
+      "name": "如何做读书笔记"
+    },
+    {
+      "type": "action",
+      "label": "立即报名",
+      "url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{"iter":1,"task":1,"feedback":["accent","summary","periodic_conclusion"],"gate_runs":1,"gate_hits":[]}
+{"iter":2,"task":2,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":3,"task":3,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":4,"task":4,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":5,"task":5,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":6,"task":6,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":7,"task":7,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":8,"task":8,"feedback":[],"gate_runs":3,"gate_hits":["accent","summary"]}
+{"iter":9,"task":9,"feedback":[],"gate_runs":2,"gate_hits":["periodic_conclusion"]}
+{"iter":10,"task":10,"feedback":[],"gate_runs":1,"gate_hits":[]}
+{"iter":11,"task":11,"feedback":[],"gate_runs":1,"gate_hits":[]}

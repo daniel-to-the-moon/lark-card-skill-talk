@@ -1,0 +1,9 @@
+{
+  "title": "统计学期中复习",
+  "accent": "butter",
+  "summary": "学习手记 · 统计学期中复习",
+  "blocks": [
+    {"type": "schedule", "date": "05-16", "time": "14:00–15:30", "place": "图书馆", "name": "统计学期中复习"},
+    {"type": "details", "title": "准备清单", "lines": ["带课堂笔记", "带铅笔", "带计算器"], "open": true}
+  ]
+}

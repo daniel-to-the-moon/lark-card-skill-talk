@@ -1,0 +1,13 @@
+{
+  "modules": [
+    "notice",
+    "metrics",
+    "progress",
+    "trend"
+  ],
+  "bytes": 6592,
+  "nodes": 22,
+  "sha256": "1ab4e31c1eeff4a63f88038bff6a3fd8dac3ecd11c6d9eb223d8d66d733e1d90",
+  "uploaded": false,
+  "sent": false
+}

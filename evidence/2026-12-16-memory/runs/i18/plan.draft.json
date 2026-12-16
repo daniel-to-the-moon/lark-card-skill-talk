@@ -1,0 +1,9 @@
+{
+  "title": "学习打卡提醒",
+  "summary": "学习手记 · 学习打卡提醒",
+  "accent": "butter",
+  "blocks": [
+    {"type": "pair", "layout": "columns", "items": [["什么时候", "每天晚上 21:00 前"], ["打卡写什么", "在群里写今天学了哪一节"]]},
+    {"type": "action", "label": "查看补充资料", "url": "https://github.com/daniel-to-the-moon/lark-card-skill-talk/blob/main/README.md"}
+  ]
+}

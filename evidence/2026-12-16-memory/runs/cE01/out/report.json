@@ -1,0 +1,12 @@
+{
+  "modules": [
+    "metrics",
+    "progress",
+    "trend"
+  ],
+  "bytes": 6146,
+  "nodes": 20,
+  "sha256": "785369a9e044752d225b7f8359f1039ba0fd7ac8df93991e8931968ef4893bce",
+  "uploaded": false,
+  "sent": false
+}
