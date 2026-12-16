@@ -1,6 +1,7 @@
 // 离线预览：把「学习手记」模板生成的 Card JSON 2.0 渲染成近似飞书样式的 HTML，用于截图存证。
 // 用法：node tools/preview-card.mjs card.json [--width 600] [--dark] [--label 说明] > preview.html
-// 只覆盖模板用到的组件：interactive_container、column_set/column、markdown、collapsible_panel、chart（pie/line/bar）、standard_icon。
+// 只覆盖模板用到的组件：interactive_container、column_set/column、markdown（含 <font>、<text_tag>）、collapsible_panel、chart（pie/line/bar）、standard_icon。
+// column 的 width 支持 auto、weighted 和固定像素（如 "41px"、做竖分隔线的 "1px"）。
 // 这是近似渲染，不是飞书客户端：字体、间距、图表细节以真机为准；暗色模式下图表沿用卡片里的亮色配置。
 import { readFileSync } from 'node:fs';
 
@@ -17,9 +18,13 @@ const PX = { 'heading-0': 30, 'heading-1': 24, 'heading-2': 20, 'heading-3': 17,
 const size = s => { const v = sizes[s]; const k = v ? (mobile ? v.mobile : v.pc) || v.default : s; return PX[k] || 14; };
 const esc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const pad = p => p || '0';
+// markdown 里 <text_tag color='…'> 的近似配色：[浅色底, 文字色]；暗色模式用半透明文字色做底、浅色底做字。未知颜色按 neutral。
+const TAG = { neutral: ['#EFF0F1', '#646A73'], blue: ['#E1EAFF', '#245BDB'], turquoise: ['#D5F6F2', '#078372'], lime: ['#EEF6C6', '#667901'], orange: ['#FEEAD2', '#C25705'], violet: ['#ECE2FE', '#6425D0'], indigo: ['#E0E9FF', '#4954E6'], wathet: ['#D9F3FD', '#037EAA'], green: ['#D9F5D6', '#237B19'], yellow: ['#FAF1D1', '#946B00'], red: ['#FDE2E2', '#D83931'], purple: ['#F8DEF8', '#9F2CB2'], carmine: ['#FDDDEF', '#B8216E'] };
+const textTag = (c, t) => { const [bg, fg] = TAG[c] || TAG.neutral; return `<span style="display:inline-block;padding:0 6px;border-radius:4px;font-size:12px;line-height:20px;white-space:nowrap;vertical-align:middle;background:${dark ? fg + '40' : bg};color:${dark ? bg : fg}">${t}</span>`; };
 
 function md(n) {
   let h = esc(n.content || '');
+  h = h.replace(/&lt;text_tag(?:\s+color=['"]?([\w-]+)['"]?)?\s*&gt;([\s\S]*?)&lt;\/text_tag&gt;/g, (_, c, t) => textTag(c, t));
   h = h.replace(/&lt;font color=['"]?([\w-]+)['"]?&gt;([\s\S]*?)&lt;\/font&gt;/g, (_, c, t) => `<span style="color:${color(c)}">${t}</span>`);
   h = h.replace(/\*\*([\s\S]+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>').replace(/\n/g, '<br>');
   return `<div style="font-size:${size(n.text_size)}px;line-height:1.5;text-align:${n.text_align || 'left'};margin:${n.margin || 0}">${h}</div>`;
@@ -32,7 +37,9 @@ function container(n) {
 function columns(n) {
   const cols = n.columns || [];
   const stack = mobile && n.flex_mode === 'stretch';
-  return `<div style="display:flex;flex-direction:${stack ? 'column' : 'row'};gap:${n.horizontal_spacing || '8px'}">${cols.map(c => `<div style="flex:${c.width === 'auto' ? '0 0 auto' : (c.weight || 1)};min-width:0;display:flex;flex-direction:column;gap:${c.vertical_spacing || '4px'};padding:${pad(c.padding)};background:${c.background_style ? color(c.background_style) : 'transparent'};justify-content:${c.vertical_align === 'center' ? 'center' : 'flex-start'}">${(c.elements || []).map(render).join('')}</div>`).join('')}</div>`;
+  // 固定像素宽度按原值占位，不参与按比例分配；否则 1px 的竖分隔列会被画成半张卡宽的色块。
+  const flex = c => /^\d+(\.\d+)?px$/.test(c.width || '') ? `${stack ? 'none' : `0 0 ${c.width}`};width:${c.width}` : c.width === 'auto' ? '0 0 auto' : (c.weight || 1);
+  return `<div style="display:flex;flex-direction:${stack ? 'column' : 'row'};gap:${n.horizontal_spacing || '8px'}">${cols.map(c => `<div style="flex:${flex(c)};min-width:0;display:flex;flex-direction:column;gap:${c.vertical_spacing || '4px'};padding:${pad(c.padding)};background:${c.background_style ? color(c.background_style) : 'transparent'};justify-content:${c.vertical_align === 'center' ? 'center' : 'flex-start'}">${(c.elements || []).map(render).join('')}</div>`).join('')}</div>`;
 }
 function panel(n) {
   const h = n.header || {}, open = !!n.expanded, title = open && h.expanded_title ? h.expanded_title : h.title;
