@@ -1,0 +1,1724 @@
+{
+ "schema": "2.0",
+ "config": {
+  "width_mode": "fill",
+  "compact_width": false,
+  "update_multi": true,
+  "summary": {
+   "content": "学习手记 · 今天答对 17 题，还需复习 4 题。课程进度 68%。 · Wellness Planner"
+  },
+  "style": {
+   "color": {
+    "cus-0": {
+     "light_mode": "#F7F1E3",
+     "dark_mode": "#F7F1E3"
+    },
+    "cus-1": {
+     "light_mode": "#FFFAF2",
+     "dark_mode": "#FFFAF2"
+    },
+    "cus-2": {
+     "light_mode": "#F6EFE0",
+     "dark_mode": "#F6EFE0"
+    },
+    "cus-3": {
+     "light_mode": "#746C5B",
+     "dark_mode": "#746C5B"
+    },
+    "cus-4": {
+     "light_mode": "#27301E",
+     "dark_mode": "#27301E"
+    },
+    "cus-5": {
+     "light_mode": "#F3D95F",
+     "dark_mode": "#F3D95F"
+    },
+    "cus-6": {
+     "light_mode": "#F6D6E2",
+     "dark_mode": "#F6D6E2"
+    },
+    "cus-7": {
+     "light_mode": "#FAE896",
+     "dark_mode": "#FAE896"
+    },
+    "cus-8": {
+     "light_mode": "#25351F",
+     "dark_mode": "#25351F"
+    },
+    "cus-9": {
+     "light_mode": "#FFF8EE",
+     "dark_mode": "#FFF8EE"
+    },
+    "cus-10": {
+     "light_mode": "#667242",
+     "dark_mode": "#667242"
+    },
+    "cus-11": {
+     "light_mode": "#BE5A37",
+     "dark_mode": "#BE5A37"
+    },
+    "cus-12": {
+     "light_mode": "#E7DCC9",
+     "dark_mode": "#E7DCC9"
+    }
+   },
+   "text_size": {
+    "cus-12": {
+     "default": "heading-2",
+     "pc": "heading-2",
+     "mobile": "heading-1"
+    },
+    "cus-11": {
+     "default": "heading-1",
+     "pc": "heading-1",
+     "mobile": "heading-1"
+    },
+    "cus-13": {
+     "default": "heading-3",
+     "pc": "heading-3",
+     "mobile": "heading-3"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "padding": "0px 0px 0px 0px",
+  "vertical_spacing": "0px",
+  "elements": [
+   {
+    "tag": "interactive_container",
+    "behaviors": [],
+    "width": "fill",
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "16px",
+    "background_style": "cus-0",
+    "corner_radius": "0px",
+    "elements": [
+     {
+      "tag": "markdown",
+      "text_size": "cus-11",
+      "content": "**<font color='cus-4'>学习手记</font>**  <font color='cus-3'>Wellness Planner</font>"
+     },
+     {
+      "tag": "column_set",
+      "flex_mode": "stretch",
+      "horizontal_spacing": "12px",
+      "columns": [
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "16px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "img",
+            "img_key": "img_BIND_REQUIRED_poster_wellness_planner",
+            "alt": {
+             "tag": "plain_text",
+             "content": "Wellness Planner 海报 · 市场营销 · 第 3 章 · 目标市场",
+             "text_align": "left"
+            },
+            "preview": true,
+            "transparent": false,
+            "scale_type": "crop_top",
+            "size": "77:29",
+            "corner_radius": "16px",
+            "margin": "0px 0px 0px 0px",
+            "element_id": "study_poster"
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "8px 0px 8px 0px",
+            "vertical_spacing": "0px",
+            "corner_radius": "0px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "cus-12",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>今天学得怎么样？</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "cus-12",
+              "text_align": "left",
+              "content": "<font color='cus-3'>还有 4 道错题，</font>\n<font color='cus-3'>值得再看一遍。</font>"
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "12px",
+            "background_style": "cus-2",
+            "corner_radius": "16px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "center",
+              "content": "<font color='cus-3'>共 21 题</font>"
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "<font color='cus-4'>✓  答对 17 题</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "40px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "right",
+                  "content": "**<font color='cus-10'>81%</font>**"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "<font color='cus-4'>×  需要复习 4 题</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "40px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "right",
+                  "content": "**<font color='cus-11'>19%</font>**"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "today"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "16px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "cus-13",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>最近练习</font>**"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "56px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>单科得分</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "stretch",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "12px 12px 12px 12px",
+              "vertical_spacing": "8px",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>市场营销</font>**"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>9 / 10</font>"
+               },
+               {
+                "tag": "chart",
+                "height": "7px",
+                "preview": false,
+                "chart_spec": {
+                 "background": "#F6EFE0",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "linearProgress",
+                 "direction": "horizontal",
+                 "cornerRadius": 3.5,
+                 "bandWidth": 7,
+                 "min": 0,
+                 "max": 10,
+                 "data": {
+                  "values": [
+                   {
+                    "name": "市场营销",
+                    "score": 9
+                   }
+                  ]
+                 },
+                 "xField": "score",
+                 "yField": "name",
+                 "axes": [
+                  {
+                   "orient": "left",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "bottom",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 10,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#667242"
+                 ],
+                 "track": {
+                  "style": {
+                   "fill": "#E7DCC9",
+                   "cornerRadius": 3.5
+                  }
+                 },
+                 "progress": {
+                  "style": {
+                   "cornerRadius": 3.5,
+                   "fill": "#667242"
+                  }
+                 }
+                }
+               }
+              ],
+              "background_style": "cus-2"
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "12px 12px 12px 12px",
+              "vertical_spacing": "8px",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>统计学</font>**"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>2 / 10</font>"
+               },
+               {
+                "tag": "chart",
+                "height": "7px",
+                "preview": false,
+                "chart_spec": {
+                 "background": "#F6EFE0",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "linearProgress",
+                 "direction": "horizontal",
+                 "cornerRadius": 3.5,
+                 "bandWidth": 7,
+                 "min": 0,
+                 "max": 10,
+                 "data": {
+                  "values": [
+                   {
+                    "name": "统计学",
+                    "score": 2
+                   }
+                  ]
+                 },
+                 "xField": "score",
+                 "yField": "name",
+                 "axes": [
+                  {
+                   "orient": "left",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "bottom",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 10,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#BE5A37"
+                 ],
+                 "track": {
+                  "style": {
+                   "fill": "#E7DCC9",
+                   "cornerRadius": 3.5
+                  }
+                 },
+                 "progress": {
+                  "style": {
+                   "cornerRadius": 3.5,
+                   "fill": "#BE5A37"
+                  }
+                 }
+                }
+               }
+              ],
+              "background_style": "cus-2"
+             }
+            ]
+           }
+          ],
+          "element_id": "recent"
+         }
+        ]
+       },
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "12px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "cus-13",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>新增笔记</font>**<text_tag color='neutral'>2</text_tag>",
+                "text_lines": 1
+               },
+               {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "direction": "vertical",
+                "padding": "12px 12px 12px 12px",
+                "vertical_spacing": "4px",
+                "background_style": "cus-5",
+                "corner_radius": "16px",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>课堂笔记</font>"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>市场细分与定位</font>**",
+                  "text_lines": 1
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>5 月 14 日</font>",
+                  "margin": "16px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "12px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-4'>图文布局</font>",
+                "margin": "4px 0px 4px 0px"
+               },
+               {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "direction": "vertical",
+                "padding": "12px 12px 12px 12px",
+                "vertical_spacing": "4px",
+                "background_style": "cus-6",
+                "corner_radius": "16px",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>课堂笔记</font>"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>理解假设检验</font>**",
+                  "text_lines": 1
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>5 月 15 日</font>",
+                  "margin": "16px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_size": "cus-13",
+            "text_align": "left",
+            "content": "**<font color='cus-4'>待复习科目</font>**",
+            "margin": "0px 0px -2px 0px"
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "48px",
+                  "padding": "4px 0px 4px 4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "img",
+                    "img_key": "img_BIND_REQUIRED_icon_wellness_planner_megaphone",
+                    "alt": {
+                     "tag": "plain_text",
+                     "content": "市场营销 · 扩音器",
+                     "text_align": "left"
+                    },
+                    "preview": false,
+                    "transparent": false,
+                    "scale_type": "crop_top",
+                    "size": "1:1",
+                    "corner_radius": "11px",
+                    "margin": "-1px 1px -1px -1px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "94px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>市场营销</font>**",
+                    "text_lines": 1
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>2 篇笔记</font>",
+                    "text_lines": 1,
+                    "margin": "-2px 0px 0px 0px"
+                   }
+                  ]
+                 }
+                ],
+                "background_style": "cus-2",
+                "element_id": "subject_0"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "48px",
+                  "padding": "4px 0px 4px 4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "img",
+                    "img_key": "img_BIND_REQUIRED_icon_wellness_planner_stats",
+                    "alt": {
+                     "tag": "plain_text",
+                     "content": "统计学 · 柱状图",
+                     "text_align": "left"
+                    },
+                    "preview": false,
+                    "transparent": false,
+                    "scale_type": "crop_top",
+                    "size": "1:1",
+                    "corner_radius": "11px",
+                    "margin": "-1px 1px -1px -1px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "94px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>统计学</font>**",
+                    "text_lines": 1
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>3 篇笔记</font>",
+                    "text_lines": 1,
+                    "margin": "-2px 0px 0px 0px"
+                   }
+                  ]
+                 }
+                ],
+                "background_style": "cus-2",
+                "element_id": "subject_1"
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "notes"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "12px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "41px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "12px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "center",
+                    "content": "<font color='cus-3'>5 月</font>",
+                    "margin": "16px 0px 0px 0px"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "heading-1",
+                    "text_align": "center",
+                    "content": "**<font color='cus-4'>16</font>**",
+                    "margin": "-6px 0px 5px 0px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "1px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [],
+                  "background_style": "cus-12",
+                  "element_id": "calendar_rule"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "1px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "normal",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>统计学 · 期中复习</font>**",
+                    "text_lines": 1,
+                    "margin": "17px 0px 0px 0px"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>14:00 – 15:30 图书馆</font>",
+                    "margin": "0px 0px 11px 0px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "44px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "right",
+                    "content": "<text_tag color='orange'>日程 ↗</text_tag>"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "calendar"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "16px",
+          "elements": [
+           {
+            "tag": "collapsible_panel",
+            "element_id": "week",
+            "expanded": true,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-1",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-7",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>本周复习计划</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>本周复习计划</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "checker",
+                  "name": "notes_done",
+                  "checked": true,
+                  "overall_checkable": true,
+                  "checked_style": {
+                   "show_strikethrough": true,
+                   "opacity": 0.6
+                  },
+                  "text": {
+                   "tag": "plain_text",
+                   "content": "整理课堂笔记",
+                   "text_color": "cus-4"
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "48px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "right",
+                  "content": "<font color='cus-3'>15 分钟</font>"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "checker",
+                  "name": "retry",
+                  "checked": false,
+                  "overall_checkable": true,
+                  "checked_style": {
+                   "show_strikethrough": true,
+                   "opacity": 0.6
+                  },
+                  "text": {
+                   "tag": "plain_text",
+                   "content": "重做 4 道错题",
+                   "text_color": "cus-4"
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "48px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "right",
+                  "content": "<font color='cus-3'>20 分钟</font>"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "16px",
+          "elements": [
+           {
+            "tag": "collapsible_panel",
+            "element_id": "variants",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-1",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-1",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>查看折叠面板的变体</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>收起折叠说明</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>本周计划默认展开，保留常用任务。展开「核对答案」查看题目和解析。测验按钮仅作样式演示。</font>"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>测验</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>06</font>**"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>口试</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>01</font>**"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>已提交</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>04</font>**"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>待完成</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>12</font>**"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "collapsible_panel",
+            "element_id": "dates",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-7",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-5",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>查看复习日程</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>查看复习日程</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "<font color='cus-4'>5 月 16 日  14:00 – 15:30</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>在图书馆复习统计学，带上 3 篇课堂笔记。</font>"
+             }
+            ]
+           }
+          ],
+          "element_id": "summary"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "24px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "img",
+                "img_key": "img_BIND_REQUIRED_icon_wellness_planner_progress",
+                "alt": {
+                 "tag": "plain_text",
+                 "content": "课程进度环",
+                 "text_align": "left"
+                },
+                "preview": false,
+                "transparent": false,
+                "scale_type": "crop_top",
+                "size": "1:1",
+                "corner_radius": "8px",
+                "margin": "0px 0px 0px 0px"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "<font color='cus-4'>课程完成度</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "4px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "heading-0",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>68%</font>**"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>17 / 25 节</font>"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "4px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "chart",
+                "height": "75px",
+                "preview": true,
+                "chart_spec": {
+                 "background": "#FFFAF2",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "bar",
+                 "data": {
+                  "values": [
+                   {
+                    "day": "周一",
+                    "minutes": 18,
+                    "level": "普通"
+                   },
+                   {
+                    "day": "周二",
+                    "minutes": 24,
+                    "level": "普通"
+                   },
+                   {
+                    "day": "周三",
+                    "minutes": 21,
+                    "level": "普通"
+                   },
+                   {
+                    "day": "周四",
+                    "minutes": 34,
+                    "level": "普通"
+                   },
+                   {
+                    "day": "周五",
+                    "minutes": 28,
+                    "level": "普通"
+                   },
+                   {
+                    "day": "周六",
+                    "minutes": 46,
+                    "level": "峰值"
+                   },
+                   {
+                    "day": "周日",
+                    "minutes": 38,
+                    "level": "普通"
+                   }
+                  ]
+                 },
+                 "xField": "day",
+                 "yField": "minutes",
+                 "axes": [
+                  {
+                   "orient": "bottom",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0.15,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "left",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 46,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#E7DCC9",
+                  "#E8BA34"
+                 ],
+                 "bar": {
+                  "style": {
+                   "cornerRadius": [
+                    5,
+                    5,
+                    2,
+                    2
+                   ]
+                  }
+                 },
+                 "seriesField": "level",
+                 "stack": true
+                }
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>每日时长</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "<font color='cus-3'>↗ 较上周 +12 个百分点</font>"
+           }
+          ],
+          "element_id": "progress"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "cus-13",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>随堂测验</font>**"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "40px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>练习</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-2",
+            "corner_radius": "16px",
+            "elements": [
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_spacing": "4px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>读懂一张图表</font>**"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>选图与数据复核</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "54px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "img",
+                  "img_key": "img_BIND_REQUIRED_icon_wellness_planner_quiz",
+                  "alt": {
+                   "tag": "plain_text",
+                   "content": "测验答题纸与铅笔",
+                   "text_align": "left"
+                  },
+                  "preview": false,
+                  "transparent": false,
+                  "scale_type": "crop_top",
+                  "size": "1:1",
+                  "corner_radius": "12px",
+                  "margin": "0px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "collapsible_panel",
+            "element_id": "answers",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-2",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-1",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>核对答案</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>核对答案</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>1　如何突出午间峰值？</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>A　带标注的折线图</font>\n<font color='cus-3'>B　用时占比饼图</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "<font color='cus-4'>1 A　折线图能标出峰值时刻。</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>2　如何让双列在手机上竖排？</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>A　固定横向</font>\n<font color='cus-3'>B　响应式分栏 stretch</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "<font color='cus-4'>2 B　双栏在手机上依次排列。</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>3　完成 17 / 25 节的进度是多少？</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>A　68%　　B　81%</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "<font color='cus-4'>3 A　17 除以 25 得到 68%。</font>"
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "8px 12px 8px 12px",
+            "vertical_spacing": "0px",
+            "background_style": "cus-8",
+            "corner_radius": "12px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "center",
+              "content": "**<font color='cus-9'>开始测验　1 / 3</font>**"
+             }
+            ],
+            "horizontal_align": "center",
+            "vertical_align": "center",
+            "element_id": "quiz_cta"
+           }
+          ],
+          "element_id": "quiz"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "markdown",
+      "text_size": "notation",
+      "text_align": "left",
+      "content": "<font color='cus-3'>学习手记　·　模拟数据，仅作组件演示</font>"
+     }
+    ]
+   }
+  ]
+ }
+}

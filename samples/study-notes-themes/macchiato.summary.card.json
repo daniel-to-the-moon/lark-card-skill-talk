@@ -1,0 +1,578 @@
+{
+ "schema": "2.0",
+ "config": {
+  "compact_width": false,
+  "update_multi": true,
+  "summary": {
+   "content": "学习手记 · 本周学习小结 · Macchiato"
+  },
+  "style": {
+   "color": {
+    "cus-0": {
+     "light_mode": "#EDE7DD",
+     "dark_mode": "#EDE7DD"
+    },
+    "cus-1": {
+     "light_mode": "#F5F1EA",
+     "dark_mode": "#F5F1EA"
+    },
+    "cus-2": {
+     "light_mode": "#E5DECF",
+     "dark_mode": "#E5DECF"
+    },
+    "cus-3": {
+     "light_mode": "#6E6558",
+     "dark_mode": "#6E6558"
+    },
+    "cus-4": {
+     "light_mode": "#25211B",
+     "dark_mode": "#25211B"
+    },
+    "cus-5": {
+     "light_mode": "#E2D6C2",
+     "dark_mode": "#E2D6C2"
+    },
+    "cus-6": {
+     "light_mode": "#D8CDBC",
+     "dark_mode": "#D8CDBC"
+    },
+    "cus-7": {
+     "light_mode": "#DACCB4",
+     "dark_mode": "#DACCB4"
+    },
+    "cus-8": {
+     "light_mode": "#25211B",
+     "dark_mode": "#25211B"
+    },
+    "cus-9": {
+     "light_mode": "#EDE7DD",
+     "dark_mode": "#EDE7DD"
+    },
+    "cus-10": {
+     "light_mode": "#5C6446",
+     "dark_mode": "#5C6446"
+    },
+    "cus-11": {
+     "light_mode": "#96523A",
+     "dark_mode": "#96523A"
+    },
+    "cus-12": {
+     "light_mode": "#D6CEC0",
+     "dark_mode": "#D6CEC0"
+    }
+   },
+   "text_size": {
+    "cus-12": {
+     "default": "heading-2",
+     "pc": "heading-2",
+     "mobile": "heading-1"
+    },
+    "cus-11": {
+     "default": "heading-1",
+     "pc": "heading-1",
+     "mobile": "heading-1"
+    },
+    "cus-13": {
+     "default": "heading-3",
+     "pc": "heading-3",
+     "mobile": "heading-3"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "padding": "0px 0px 0px 0px",
+  "vertical_spacing": "0px",
+  "elements": [
+   {
+    "tag": "interactive_container",
+    "behaviors": [],
+    "width": "fill",
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "0px",
+    "background_style": "cus-0",
+    "corner_radius": "0px",
+    "elements": [
+     {
+      "tag": "interactive_container",
+      "behaviors": [],
+      "width": "fill",
+      "direction": "vertical",
+      "padding": "12px 12px 12px 12px",
+      "vertical_spacing": "12px",
+      "background_style": "cus-1",
+      "corner_radius": "24px",
+      "elements": [
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "4px",
+        "background_style": "cus-1",
+        "corner_radius": "0px",
+        "elements": [
+         {
+          "tag": "markdown",
+          "text_size": "notation",
+          "text_align": "left",
+          "content": "<font color='cus-3'>学习手记   /   Macchiato</font>"
+         },
+         {
+          "tag": "markdown",
+          "text_size": "cus-12",
+          "text_align": "left",
+          "content": "**<font color='cus-4'>本周学习小结</font>**"
+         }
+        ]
+       },
+       {
+        "tag": "img",
+        "img_key": "img_BIND_REQUIRED_poster_macchiato",
+        "alt": {
+         "tag": "plain_text",
+         "content": "Macchiato 海报 · 市场营销 · 第 3 章 · 目标市场",
+         "text_align": "left"
+        },
+        "preview": true,
+        "transparent": false,
+        "scale_type": "crop_top",
+        "size": "77:29",
+        "corner_radius": "12px",
+        "margin": "0px 0px 0px 0px",
+        "element_id": "sn_poster"
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-7",
+        "corner_radius": "12px",
+        "elements": [
+         {
+          "tag": "markdown",
+          "text_size": "normal",
+          "text_align": "left",
+          "content": "<font color='cus-4'>本周累计学习 </font>**<font color='cus-4'>209 分钟</font>**<font color='cus-4'>，周六最多 </font>**<font color='cus-4'>46 分钟</font>**<font color='cus-4'>；课程已完成 </font>**<font color='cus-4'>17/25 节</font>**<font color='cus-4'>，还剩 </font>**<font color='cus-4'>8 节</font>**<font color='cus-4'>。</font>"
+         }
+        ],
+        "element_id": "sn_notice"
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "0px",
+        "background_style": "cus-2",
+        "corner_radius": "12px",
+        "elements": [
+         {
+          "tag": "column_set",
+          "columns": [
+           {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "4px",
+            "padding": "0px 0px 0px 0px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>已学</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "cus-13",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>17 节</font>**"
+             }
+            ]
+           },
+           {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "4px",
+            "padding": "0px 0px 0px 0px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>待学</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "cus-13",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>8 节</font>**"
+             }
+            ]
+           },
+           {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_spacing": "4px",
+            "padding": "0px 0px 0px 0px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>课程共</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "cus-13",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>25 节</font>**"
+             }
+            ]
+           }
+          ],
+          "horizontal_spacing": "12px",
+          "flex_mode": "stretch",
+          "element_id": "sn_metrics"
+         }
+        ]
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-2",
+        "corner_radius": "12px",
+        "elements": [
+         {
+          "tag": "markdown",
+          "text_size": "cus-13",
+          "text_align": "left",
+          "content": "**<font color='cus-4'>课程完成度</font>**"
+         },
+         {
+          "tag": "chart",
+          "height": "191px",
+          "preview": true,
+          "chart_spec": {
+           "background": "#E5DECF",
+           "animation": false,
+           "media": [],
+           "padding": {
+            "left": 8,
+            "right": 12,
+            "top": 16,
+            "bottom": 7
+           },
+           "legends": {
+            "visible": false
+           },
+           "color": [
+            "#25211B",
+            "#DAD1C2"
+           ],
+           "type": "pie",
+           "categoryField": "item",
+           "valueField": "n",
+           "outerRadius": 0.92,
+           "innerRadius": 0.75,
+           "data": {
+            "values": [
+             {
+              "item": "已学",
+              "n": 17
+             },
+             {
+              "item": "待学",
+              "n": 8
+             }
+            ]
+           },
+           "padAngle": 2,
+           "cornerRadius": 5,
+           "pie": {
+            "style": {
+             "lineWidth": 0
+            }
+           },
+           "indicator": {
+            "visible": true,
+            "title": {
+             "visible": true,
+             "style": {
+              "text": "68%",
+              "fontSize": 28,
+              "fontWeight": 600,
+              "fill": "#25211B"
+             }
+            },
+            "content": [
+             {
+              "visible": true,
+              "style": {
+               "text": "已完成",
+               "fontSize": 11,
+               "fill": "#6E6558"
+              }
+             }
+            ]
+           },
+           "label": {
+            "visible": false
+           }
+          }
+         },
+         {
+          "tag": "markdown",
+          "text_size": "normal",
+          "text_align": "center",
+          "content": "<font color='cus-3'>已学 17 节  ·  还剩 8 节</font>"
+         }
+        ],
+        "element_id": "sn_progress"
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-2",
+        "corner_radius": "12px",
+        "elements": [
+         {
+          "tag": "markdown",
+          "text_size": "cus-13",
+          "text_align": "left",
+          "content": "**<font color='cus-4'>本周学习 209 分钟</font>**"
+         },
+         {
+          "tag": "markdown",
+          "text_size": "notation",
+          "text_align": "left",
+          "content": "<font color='cus-3'>周六 最高 · 46 分钟</font>"
+         },
+         {
+          "tag": "chart",
+          "height": "191px",
+          "preview": true,
+          "chart_spec": {
+           "background": "#E5DECF",
+           "animation": false,
+           "media": [],
+           "padding": {
+            "left": 8,
+            "right": 12,
+            "top": 16,
+            "bottom": 7
+           },
+           "legends": {
+            "visible": false
+           },
+           "color": [
+            "#25211B",
+            "#B09670"
+           ],
+           "type": "line",
+           "data": {
+            "values": [
+             {
+              "day": "一",
+              "v": 18
+             },
+             {
+              "day": "二",
+              "v": 24
+             },
+             {
+              "day": "三",
+              "v": 21
+             },
+             {
+              "day": "四",
+              "v": 34
+             },
+             {
+              "day": "五",
+              "v": 28
+             },
+             {
+              "day": "六",
+              "v": 46
+             },
+             {
+              "day": "日",
+              "v": 38
+             }
+            ]
+           },
+           "xField": "day",
+           "yField": "v",
+           "axes": [
+            {
+             "orient": "bottom",
+             "type": "band",
+             "tick": {
+              "visible": false
+             },
+             "domainLine": {
+              "visible": false
+             },
+             "grid": {
+              "visible": false
+             },
+             "label": {
+              "visible": true,
+              "autoRotate": false,
+              "space": 6,
+              "style": {
+               "fontSize": 11,
+               "fill": "#6E6558"
+              }
+             }
+            },
+            {
+             "orient": "left",
+             "type": "linear",
+             "tick": {
+              "visible": false
+             },
+             "domainLine": {
+              "visible": false
+             },
+             "grid": {
+              "visible": true,
+              "style": {
+               "stroke": "rgba(37,33,27,0.14)",
+               "lineDash": [
+                3,
+                3
+               ]
+              }
+             },
+             "label": {
+              "visible": true,
+              "autoRotate": false,
+              "space": 6,
+              "style": {
+               "fontSize": 11,
+               "fill": "#6E6558"
+              }
+             },
+             "min": 0,
+             "max": 60
+            }
+           ],
+           "line": {
+            "style": {
+             "stroke": "#25211B",
+             "lineWidth": 2.5,
+             "curveType": "monotoneX"
+            }
+           },
+           "point": {
+            "visible": true,
+            "style": {
+             "fill": "#25211B",
+             "stroke": "#25211B",
+             "lineWidth": 0,
+             "size": 6
+            }
+           },
+           "markPoint": {
+            "coordinate": {
+             "day": "六",
+             "v": 46
+            },
+            "targetSymbol": {
+             "visible": true,
+             "size": 10,
+             "style": {
+              "size": 11,
+              "fill": "#B09670",
+              "lineWidth": 1.5,
+              "stroke": "#25211B"
+             }
+            },
+            "itemLine": {
+             "type": "type-s",
+             "startSymbol": {
+              "visible": false
+             },
+             "endSymbol": {
+              "visible": false
+             },
+             "line": {
+              "style": {
+               "stroke": "#B09670",
+               "lineWidth": 1.4
+              }
+             }
+            },
+            "itemContent": {
+             "type": "text",
+             "position": "middle",
+             "offsetX": -38,
+             "offsetY": 0,
+             "autoRotate": false,
+             "confine": true,
+             "text": {
+              "text": "46",
+              "style": {
+               "fill": "#25211B",
+               "fontSize": 12,
+               "fontWeight": 650,
+               "textAlign": "right",
+               "textBaseline": "middle"
+              },
+              "labelBackground": {
+               "visible": true,
+               "padding": {
+                "left": 5,
+                "right": 5,
+                "top": 2,
+                "bottom": 2
+               },
+               "style": {
+                "fill": "#B09670",
+                "cornerRadius": 4
+               }
+              }
+             }
+            }
+           },
+           "label": {
+            "visible": false
+           }
+          }
+         },
+         {
+          "tag": "markdown",
+          "text_size": "notation",
+          "text_align": "left",
+          "content": "<font color='cus-3'>周一至周日  ·  单位为分钟</font>"
+         }
+        ],
+        "element_id": "sn_trend"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
