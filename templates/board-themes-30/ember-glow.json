@@ -1,0 +1,1974 @@
+{
+ "schema": "2.0",
+ "config": {
+  "width_mode": "fill",
+  "compact_width": false,
+  "update_multi": true,
+  "summary": {
+   "content": "Study board · 17 correct today, 4 to review. Course 68%, 209 / 300 min reviewed this week. · Ember Glow"
+  },
+  "style": {
+   "color": {
+    "cus-0": {
+     "light_mode": "#FBF7F1",
+     "dark_mode": "#FBF7F1"
+    },
+    "cus-1": {
+     "light_mode": "#FFFFFF",
+     "dark_mode": "#FFFFFF"
+    },
+    "cus-2": {
+     "light_mode": "#FBF1E3",
+     "dark_mode": "#FBF1E3"
+    },
+    "cus-3": {
+     "light_mode": "#85745F",
+     "dark_mode": "#85745F"
+    },
+    "cus-4": {
+     "light_mode": "#2B2118",
+     "dark_mode": "#2B2118"
+    },
+    "cus-5": {
+     "light_mode": "#FCDCA2",
+     "dark_mode": "#FCDCA2"
+    },
+    "cus-6": {
+     "light_mode": "#FBE3D6",
+     "dark_mode": "#FBE3D6"
+    },
+    "cus-7": {
+     "light_mode": "#FCE3B5",
+     "dark_mode": "#FCE3B5"
+    },
+    "cus-8": {
+     "light_mode": "#2B2118",
+     "dark_mode": "#2B2118"
+    },
+    "cus-9": {
+     "light_mode": "#FFF6E8",
+     "dark_mode": "#FFF6E8"
+    },
+    "cus-10": {
+     "light_mode": "#56803A",
+     "dark_mode": "#56803A"
+    },
+    "cus-11": {
+     "light_mode": "#CC5520",
+     "dark_mode": "#CC5520"
+    },
+    "cus-12": {
+     "light_mode": "#F1E4D2",
+     "dark_mode": "#F1E4D2"
+    },
+    "cus-13": {
+     "light_mode": "#2B2118",
+     "dark_mode": "#2B2118"
+    },
+    "cus-14": {
+     "light_mode": "#85745F",
+     "dark_mode": "#85745F"
+    },
+    "cus-15": {
+     "light_mode": "#F09A3E",
+     "dark_mode": "#F09A3E"
+    }
+   },
+   "text_size": {
+    "cus-12": {
+     "default": "heading-2",
+     "pc": "heading-2",
+     "mobile": "heading-1"
+    },
+    "cus-11": {
+     "default": "heading-1",
+     "pc": "heading-1",
+     "mobile": "heading-1"
+    },
+    "cus-13": {
+     "default": "heading-3",
+     "pc": "heading-3",
+     "mobile": "heading-3"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "padding": "0px 0px 0px 0px",
+  "vertical_spacing": "0px",
+  "elements": [
+   {
+    "tag": "interactive_container",
+    "behaviors": [],
+    "width": "fill",
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "16px",
+    "background_style": "cus-0",
+    "corner_radius": "0px",
+    "elements": [
+     {
+      "tag": "column_set",
+      "flex_mode": "stretch",
+      "horizontal_spacing": "12px",
+      "columns": [
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "16px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "img",
+            "img_key": "POSTER_ember-glow",
+            "alt": {
+             "tag": "plain_text",
+             "content": "Ember Glow cover · abstract pattern",
+             "text_align": "left"
+            },
+            "preview": true,
+            "transparent": false,
+            "scale_type": "crop_top",
+            "size": "77:29",
+            "corner_radius": "20px",
+            "margin": "0px 0px 0px 0px",
+            "element_id": "study_poster"
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "8px 0px 8px 0px",
+            "vertical_spacing": "0px",
+            "corner_radius": "0px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "cus-12",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>How did today go?</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "cus-12",
+              "text_align": "left",
+              "content": "<font color='cus-3'>4 mistakes left,</font>\n<font color='cus-3'>worth another look.</font>"
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "12px",
+            "background_style": "cus-2",
+            "corner_radius": "20px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "center",
+              "content": "<font color='cus-3'>21 questions</font>"
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "<font color='cus-4'>✓  17 correct</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "40px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "right",
+                  "content": "**<font color='cus-10'>81%</font>**"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "<font color='cus-4'>×  4 to review</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "40px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "right",
+                  "content": "**<font color='cus-11'>19%</font>**"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "today"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "16px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "cus-13",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Recent practice</font>**"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "56px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>Scores</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "stretch",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "12px 12px 12px 12px",
+              "vertical_spacing": "8px",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Marketing</font>**"
+               },
+               {
+                "tag": "person",
+                "element_id": "recent_person_0",
+                "user_id": "BIND_REQUIRED_member_2",
+                "show_avatar": true,
+                "show_name": false,
+                "size": "small",
+                "style": "normal"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>9 / 10</font>"
+               },
+               {
+                "tag": "chart",
+                "height": "7px",
+                "preview": false,
+                "chart_spec": {
+                 "background": "#FBF1E3",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "linearProgress",
+                 "direction": "horizontal",
+                 "cornerRadius": 3.5,
+                 "bandWidth": 7,
+                 "min": 0,
+                 "max": 10,
+                 "data": {
+                  "values": [
+                   {
+                    "name": "Marketing",
+                    "score": 9
+                   }
+                  ]
+                 },
+                 "xField": "score",
+                 "yField": "name",
+                 "axes": [
+                  {
+                   "orient": "left",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "bottom",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 10,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#F09A3E"
+                 ],
+                 "track": {
+                  "style": {
+                   "fill": "#F1E4D2",
+                   "cornerRadius": 3.5
+                  }
+                 },
+                 "progress": {
+                  "style": {
+                   "cornerRadius": 3.5,
+                   "fill": "#F09A3E"
+                  }
+                 }
+                }
+               }
+              ],
+              "background_style": "cus-2"
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "12px 12px 12px 12px",
+              "vertical_spacing": "8px",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Statistics</font>**"
+               },
+               {
+                "tag": "person",
+                "element_id": "recent_person_1",
+                "user_id": "BIND_REQUIRED_member_3",
+                "show_avatar": true,
+                "show_name": false,
+                "size": "small",
+                "style": "normal"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>2 / 10</font>"
+               },
+               {
+                "tag": "chart",
+                "height": "7px",
+                "preview": false,
+                "chart_spec": {
+                 "background": "#FBF1E3",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "linearProgress",
+                 "direction": "horizontal",
+                 "cornerRadius": 3.5,
+                 "bandWidth": 7,
+                 "min": 0,
+                 "max": 10,
+                 "data": {
+                  "values": [
+                   {
+                    "name": "Statistics",
+                    "score": 2
+                   }
+                  ]
+                 },
+                 "xField": "score",
+                 "yField": "name",
+                 "axes": [
+                  {
+                   "orient": "left",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "bottom",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 10,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#CC5520"
+                 ],
+                 "track": {
+                  "style": {
+                   "fill": "#F1E4D2",
+                   "cornerRadius": 3.5
+                  }
+                 },
+                 "progress": {
+                  "style": {
+                   "cornerRadius": 3.5,
+                   "fill": "#CC5520"
+                  }
+                 }
+                }
+               }
+              ],
+              "background_style": "cus-2"
+             }
+            ]
+           }
+          ],
+          "element_id": "recent"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "element_id": "subjects",
+          "elements": [
+           {
+            "tag": "markdown",
+            "text_size": "cus-13",
+            "text_align": "left",
+            "content": "**<font color='cus-4'>By subject</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "| Subject | This week | Mistakes |\n| :--- | :--- | :--- |\n| <font color='cus-4'>Statistics</font> | <font color='cus-4'>94 min</font> | <font color='cus-4'>3</font> |\n| <font color='cus-4'>Marketing</font> | <font color='cus-4'>73 min</font> | <font color='cus-4'>1</font> |"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "12px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "auto",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-13",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>New notes</font>**",
+                    "text_lines": 1
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "auto",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "element_id": "notes_badge",
+                    "text_size": "heading",
+                    "text_align": "left",
+                    "content": "<font color='cus-11'>❷</font>"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "direction": "vertical",
+                "padding": "12px 12px 12px 12px",
+                "vertical_spacing": "4px",
+                "background_style": "cus-5",
+                "corner_radius": "20px",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>Class notes</font>"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>Segmentation & positioning</font>**",
+                  "text_lines": 1
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>May 14</font>",
+                  "margin": "16px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "12px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-4'>Image + text</font>",
+                "margin": "4px 0px 4px 0px"
+               },
+               {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "direction": "vertical",
+                "padding": "12px 12px 12px 12px",
+                "vertical_spacing": "4px",
+                "background_style": "cus-6",
+                "corner_radius": "20px",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>Class notes</font>"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>Hypothesis testing</font>**",
+                  "text_lines": 1
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>May 15</font>",
+                  "margin": "16px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_size": "cus-13",
+            "text_align": "left",
+            "content": "**<font color='cus-4'>To review</font>**",
+            "margin": "0px 0px -2px 0px"
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "48px",
+                  "padding": "4px 0px 4px 4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "img",
+                    "img_key": "ICON_ember-glow_megaphone",
+                    "alt": {
+                     "tag": "plain_text",
+                     "content": "Abstract pattern",
+                     "text_align": "left"
+                    },
+                    "preview": false,
+                    "transparent": false,
+                    "scale_type": "crop_top",
+                    "size": "1:1",
+                    "corner_radius": "13px",
+                    "margin": "-1px 1px -1px -1px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "94px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>Marketing</font>**",
+                    "text_lines": 1
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>2 notes</font>",
+                    "text_lines": 1,
+                    "margin": "-2px 0px 0px 0px"
+                   }
+                  ]
+                 }
+                ],
+                "background_style": "cus-2",
+                "element_id": "subject_0"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "48px",
+                  "padding": "4px 0px 4px 4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "img",
+                    "img_key": "ICON_ember-glow_stats",
+                    "alt": {
+                     "tag": "plain_text",
+                     "content": "Abstract pattern",
+                     "text_align": "left"
+                    },
+                    "preview": false,
+                    "transparent": false,
+                    "scale_type": "crop_top",
+                    "size": "1:1",
+                    "corner_radius": "13px",
+                    "margin": "-1px 1px -1px -1px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "94px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>Statistics</font>**",
+                    "text_lines": 1
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>3 notes</font>",
+                    "text_lines": 1,
+                    "margin": "-2px 0px 0px 0px"
+                   }
+                  ]
+                 }
+                ],
+                "background_style": "cus-2",
+                "element_id": "subject_1"
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "notes"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "12px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "41px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "12px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "center",
+                    "content": "<font color='cus-3'>May</font>",
+                    "margin": "16px 0px 0px 0px"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "heading-1",
+                    "text_align": "center",
+                    "content": "**<font color='cus-4'>16</font>**",
+                    "margin": "-6px 0px 5px 0px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "1px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [],
+                  "background_style": "cus-12",
+                  "element_id": "calendar_rule"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "1px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "normal",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>Statistics · Midterm review</font>**",
+                    "text_lines": 1,
+                    "margin": "17px 0px 0px 0px"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>14:00 – 15:30 Library</font>",
+                    "margin": "0px 0px 11px 0px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "44px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "right",
+                    "content": "<text_tag color='orange'>Event ↗</text_tag>"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "element_id": "calendar"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "20px",
+          "elements": [
+           {
+            "tag": "collapsible_panel",
+            "element_id": "week",
+            "expanded": true,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-1",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-7",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>This week’s plan</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>This week’s plan</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "checker",
+                  "name": "notes_done",
+                  "checked": true,
+                  "overall_checkable": true,
+                  "checked_style": {
+                   "show_strikethrough": true,
+                   "opacity": 0.6
+                  },
+                  "text": {
+                   "tag": "plain_text",
+                   "content": "Tidy class notes",
+                   "text_color": "cus-4"
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "48px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "right",
+                  "content": "<font color='cus-3'>15 min</font>"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "checker",
+                  "name": "retry",
+                  "checked": false,
+                  "overall_checkable": true,
+                  "checked_style": {
+                   "show_strikethrough": true,
+                   "opacity": 0.6
+                  },
+                  "text": {
+                   "tag": "plain_text",
+                   "content": "Redo 4 mistakes",
+                   "text_color": "cus-4"
+                  }
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "48px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "right",
+                  "content": "<font color='cus-3'>20 min</font>"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "0px",
+          "background_style": "cus-1",
+          "corner_radius": "20px",
+          "elements": [
+           {
+            "tag": "collapsible_panel",
+            "element_id": "variants",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-1",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-1",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>Collapsible panel variants</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>Hide notes</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "notation",
+              "text_align": "left",
+              "content": "<font color='cus-3'>This week’s plan opens by default. Expand “Check answers” for the questions and explanations. The quiz button is for display only.</font>"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "4px",
+          "background_style": "cus-7",
+          "corner_radius": "28px",
+          "element_id": "quote",
+          "elements": [
+           {
+            "tag": "markdown",
+            "text_size": "cus-11",
+            "text_align": "left",
+            "content": "**<font color='cus-8'>“</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_size": "cus-12",
+            "text_align": "left",
+            "content": "**<font color='cus-4'>Fix one mistake now, save one point on the exam.</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "<font color='cus-3'>Study Notes · Line of the day</font>"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "tag": "column",
+        "width": "weighted",
+        "weight": 1,
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-8",
+          "corner_radius": "28px",
+          "element_id": "goal",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "<font color='cus-9'>Weekly review goal</font>"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "auto",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "person_list",
+                "element_id": "goal_people",
+                "persons": [
+                 {
+                  "id": "BIND_REQUIRED_member_1"
+                 },
+                 {
+                  "id": "BIND_REQUIRED_member_2"
+                 },
+                 {
+                  "id": "BIND_REQUIRED_member_3"
+                 }
+                ],
+                "show_avatar": true,
+                "show_name": false,
+                "size": "extra_small",
+                "style": "normal"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_size": "heading-0",
+            "text_align": "left",
+            "content": "**<font color='cus-9'>70%</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "<font color='cus-9'>209 / 300 min 91 min to go</font>"
+           },
+           {
+            "tag": "chart",
+            "height": "6px",
+            "preview": false,
+            "chart_spec": {
+             "background": "#2B2118",
+             "animation": false,
+             "media": [],
+             "padding": 0,
+             "legends": {
+              "visible": false
+             },
+             "label": {
+              "visible": false
+             },
+             "type": "linearProgress",
+             "direction": "horizontal",
+             "cornerRadius": 3,
+             "bandWidth": 6,
+             "min": 0,
+             "max": 300,
+             "data": {
+              "values": [
+               {
+                "name": "This week",
+                "minutes": 209
+               }
+              ]
+             },
+             "xField": "minutes",
+             "yField": "name",
+             "axes": [
+              {
+               "orient": "left",
+               "type": "band",
+               "visible": false,
+               "bandPaddingInner": 0,
+               "bandPaddingOuter": 0
+              },
+              {
+               "orient": "bottom",
+               "type": "linear",
+               "min": 0,
+               "max": 300,
+               "nice": false,
+               "visible": false
+              }
+             ],
+             "color": [
+              "#FFF6E8"
+             ],
+             "track": {
+              "style": {
+               "fill": "#665D52",
+               "cornerRadius": 3
+              }
+             },
+             "progress": {
+              "style": {
+               "cornerRadius": 3,
+               "fill": "#FFF6E8"
+              }
+             }
+            }
+           }
+          ]
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>Quiz</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>06</font>**"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>Oral</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>01</font>**"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>Done</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>04</font>**"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_spacing": "4px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-3'>To do</font>"
+                   },
+                   {
+                    "tag": "markdown",
+                    "text_size": "cus-11",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>12</font>**"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "collapsible_panel",
+            "element_id": "dates",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-7",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-5",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>View schedule</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>View schedule</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "<font color='cus-4'>May 16  14:00 – 15:30</font>\n<font color='cus-3'>Review Statistics at the library and bring 3 class notes.</font>"
+             }
+            ]
+           }
+          ],
+          "element_id": "summary"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "12px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "24px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "img",
+                    "img_key": "ICON_ember-glow_progress",
+                    "alt": {
+                     "tag": "plain_text",
+                     "content": "Abstract pattern",
+                     "text_align": "left"
+                    },
+                    "preview": false,
+                    "transparent": false,
+                    "scale_type": "crop_top",
+                    "size": "1:1",
+                    "corner_radius": "10px",
+                    "margin": "0px 0px 0px 0px"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "weighted",
+                  "weight": 1,
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "normal",
+                    "text_align": "left",
+                    "content": "<font color='cus-4'>Course progress</font>"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ],
+              "weight": 1
+             },
+             {
+              "tag": "column",
+              "width": "72px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "person_list",
+                "element_id": "progress_people",
+                "persons": [
+                 {
+                  "id": "BIND_REQUIRED_member_1"
+                 },
+                 {
+                  "id": "BIND_REQUIRED_member_2"
+                 },
+                 {
+                  "id": "BIND_REQUIRED_member_3"
+                 }
+                ],
+                "show_avatar": true,
+                "show_name": false,
+                "size": "extra_small",
+                "style": "normal"
+               }
+              ],
+              "horizontal_align": "right"
+             }
+            ]
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "4px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "heading-0",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>68%</font>**"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>17 / 25 lessons</font>"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "4px",
+              "vertical_align": "bottom",
+              "elements": [
+               {
+                "tag": "chart",
+                "height": "75px",
+                "preview": true,
+                "chart_spec": {
+                 "background": "#FFFFFF",
+                 "animation": false,
+                 "media": [],
+                 "padding": 0,
+                 "legends": {
+                  "visible": false
+                 },
+                 "label": {
+                  "visible": false
+                 },
+                 "type": "bar",
+                 "data": {
+                  "values": [
+                   {
+                    "day": "Mon",
+                    "minutes": 18,
+                    "level": "Normal"
+                   },
+                   {
+                    "day": "Tue",
+                    "minutes": 24,
+                    "level": "Normal"
+                   },
+                   {
+                    "day": "Wed",
+                    "minutes": 21,
+                    "level": "Normal"
+                   },
+                   {
+                    "day": "Thu",
+                    "minutes": 34,
+                    "level": "Normal"
+                   },
+                   {
+                    "day": "Fri",
+                    "minutes": 28,
+                    "level": "Normal"
+                   },
+                   {
+                    "day": "Sat",
+                    "minutes": 46,
+                    "level": "Peak"
+                   },
+                   {
+                    "day": "Sun",
+                    "minutes": 38,
+                    "level": "Normal"
+                   }
+                  ]
+                 },
+                 "xField": "day",
+                 "yField": "minutes",
+                 "axes": [
+                  {
+                   "orient": "bottom",
+                   "type": "band",
+                   "visible": false,
+                   "bandPaddingInner": 0.15,
+                   "bandPaddingOuter": 0
+                  },
+                  {
+                   "orient": "left",
+                   "type": "linear",
+                   "min": 0,
+                   "max": 46,
+                   "nice": false,
+                   "visible": false
+                  }
+                 ],
+                 "color": [
+                  "#F1E4D2",
+                  "#F6B65D"
+                 ],
+                 "bar": {
+                  "style": {
+                   "cornerRadius": [
+                    5,
+                    5,
+                    2,
+                    2
+                   ]
+                  }
+                 },
+                 "seriesField": "level",
+                 "stack": true
+                }
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>Daily time</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "<font color='cus-3'>↗ +12 pts vs last week</font>"
+           }
+          ],
+          "element_id": "progress"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "12px 12px 12px 12px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-1",
+          "corner_radius": "28px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "cus-13",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Quick quiz</font>**"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "40px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "right",
+                "content": "<font color='cus-3'>Practice</font>"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-2",
+            "corner_radius": "20px",
+            "elements": [
+             {
+              "tag": "column_set",
+              "flex_mode": "none",
+              "horizontal_spacing": "8px",
+              "columns": [
+               {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_spacing": "4px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "markdown",
+                  "text_size": "normal",
+                  "text_align": "left",
+                  "content": "**<font color='cus-4'>Read a chart</font>**"
+                 },
+                 {
+                  "tag": "markdown",
+                  "text_size": "notation",
+                  "text_align": "left",
+                  "content": "<font color='cus-3'>Pick a chart, check the data</font>"
+                 }
+                ]
+               },
+               {
+                "tag": "column",
+                "width": "54px",
+                "padding": "0px 0px 0px 0px",
+                "vertical_align": "center",
+                "elements": [
+                 {
+                  "tag": "img",
+                  "img_key": "ICON_ember-glow_quiz",
+                  "alt": {
+                   "tag": "plain_text",
+                   "content": "Abstract pattern",
+                   "text_align": "left"
+                  },
+                  "preview": false,
+                  "transparent": false,
+                  "scale_type": "crop_top",
+                  "size": "1:1",
+                  "corner_radius": "14px",
+                  "margin": "0px 0px 0px 0px"
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "collapsible_panel",
+            "element_id": "answers",
+            "expanded": false,
+            "direction": "vertical",
+            "vertical_spacing": "8px",
+            "border": {
+             "color": "cus-2",
+             "corner_radius": "8px"
+            },
+            "padding": "12px 12px 12px 12px",
+            "header": {
+             "position": "top",
+             "width": "fill",
+             "vertical_align": "center",
+             "background_color": "cus-1",
+             "padding": "8px 12px 8px 12px",
+             "title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>Check answers</font>**"
+             },
+             "expanded_title": {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>Check answers</font>**"
+             },
+             "icon": {
+              "tag": "standard_icon",
+              "token": "down_outlined",
+              "color": "grey"
+             },
+             "icon_position": "right",
+             "icon_expanded_angle": -180
+            },
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>1 How do you highlight the midday peak?</font>**\n<font color='cus-3'>A Annotated line chart</font>\n<font color='cus-3'>B Pie chart of time share</font>\n<font color='cus-4'>1 A A line chart can mark the peak time.</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>2 How do two columns stack on mobile?</font>**\n<font color='cus-3'>A Fixed side by side</font>\n<font color='cus-3'>B Responsive columns (stretch)</font>\n<font color='cus-4'>2 B The two columns stack in order on mobile.</font>"
+             },
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "left",
+              "content": "**<font color='cus-4'>3 Progress after 17 of 25 lessons?</font>**\n<font color='cus-3'>A 68%  B 81%</font>\n<font color='cus-4'>3 A 17 ÷ 25 = 68%.</font>"
+             }
+            ]
+           },
+           {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "8px 12px 8px 12px",
+            "vertical_spacing": "0px",
+            "background_style": "cus-8",
+            "corner_radius": "14px",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_size": "normal",
+              "text_align": "center",
+              "content": "**<font color='cus-9'>Start quiz 1 / 3</font>**"
+             }
+            ],
+            "horizontal_align": "center",
+            "vertical_align": "center",
+            "element_id": "quiz_cta"
+           }
+          ],
+          "element_id": "quiz"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "tag": "markdown",
+      "text_size": "notation",
+      "text_align": "left",
+      "content": "<font color='cus-14'>Sample data, for component demo only</font>"
+     }
+    ]
+   }
+  ]
+ }
+}
