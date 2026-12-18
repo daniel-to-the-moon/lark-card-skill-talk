@@ -14,7 +14,7 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排和待补素材 |
+| [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排、常见问题和素材状态 |
 | [docs/audience-review.md](docs/audience-review.md) | **听众视角复盘**：听众最关心的 8 件事，讲稿答了没有、补了什么、还要维护者确认什么 |
 | [docs/outline.md](docs/outline.md) | 40 分钟功能宣讲大纲：三个问题、每页安排、结论与证据 |
 | [docs/rehearsal.md](docs/rehearsal.md) | 16 页逐页讲稿 |
@@ -27,6 +27,7 @@
 | [evidence/2026-12-15/](evidence/2026-12-15/) | 实验生成的全部卡片和日志；用 [tools/check-experiment-2026-12-15.py](tools/check-experiment-2026-12-15.py) 复跑 |
 | [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
 | [docs/topics.md](docs/topics.md) | 九个议题的实践依据、分歧与备讲建议 |
+| [docs/inspiration.md](docs/inspiration.md) | **灵感图**：dashboard、modern-minimal、custom-visual 三套主题的公开设计参考，每条写借鉴点、飞书能做到几成和对应提示词；只放链接不放原图 |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
 | [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
 | [docs/handbook.md](docs/handbook.md) | **卡片 Skill 使用宣讲手册**：「学习手记」模板拆解、能生成的卡片类型、组件与可自定义属性、24 种布局、稳定输出的方法与检查清单 |
