@@ -41,6 +41,7 @@
 | [templates/study-notes-card/](templates/study-notes-card/) | 最新「学习手记」Skill 模板：图文、折叠、指标、图表及音视频计划 |
 | [docs/media-components.md](docs/media-components.md) | 音视频、封面图片的真实素材绑定与生成方式 |
 | [docs/icon-library.md](docs/icon-library.md) | **怎样维护一个手绘图标库**：从参考图采集图标、按形状查重、按意思稳定召回、放进卡片能过校验，以及版权规则和实测记录 |
+| [docs/study-notes-themes.md](docs/study-notes-themes.md) | **「学习手记」六种主题**：海报和图标同一画风、颜色 token 对照、12 张卡的飞书电脑端截图；看板（「组件看板」）带人员头像和圆形数字角标；卡片 JSON 和画图脚本在 [samples/study-notes-themes/](samples/study-notes-themes/) |
 
 ## 参与讨论的规则
 
@@ -61,8 +62,9 @@
 - [x] 模板加上记忆和门禁，跑 20 轮迭代和空记忆对照（2026-12-16，模拟团队）
 - [x] 休眠规则第二版，重跑受影响的 4 轮（2026-12-16）
 - [x] 记忆效果的飞书真机验证（2026-12-16，电脑端；暗色只测了图表、手机没测，见 docs/evidence-runs/2026-12-16-real-device.md）
-- [x] ~~录屏 01、03、02~~：2026-12-16 决定跳过，现场用离线演示代替
-- [x] 对照实验 T1 的飞书截图已补；手机浅色和探针卡手机截图 2026-12-16 决定跳过，讲时说明没测
+- [x] 「学习手记」六种主题样例，海报和图标同一画风（2026-12-17，电脑端浅色；暗色和手机没测，见 docs/study-notes-themes.md）
+- [ ] 录屏 01（发布消息 → 折叠复盘）和 03（图库换图）；02 备用
+- [ ] 对照实验卡片和模板的飞书真实截图（电脑、手机、暗色）
 - [ ] 用演讲设备做一次计时排练
 - [ ] 讲者定稿
 
