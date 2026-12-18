@@ -31,9 +31,15 @@
 | 12 | 锁模板 3 次 vs 脚本 5 次 | [取证 §3](evidence-runs/2026-12-15.md#3-模板一致性锁模板让模型改-vs-脚本生成) | ✅ | 可复核 |
 | 13 | 模板现场练习两组命令 | [templates/study-notes-card/references/practice.md](../templates/study-notes-card/references/practice.md) | ✅ 只需 Node 18 以上 | 可复核 |
 | 14 | 维护清单、能保证 / 不能保证 | [功能宣讲稿 §3.3–3.4](feature-talk.md#33-维护模板的日常) | ✅ | 按文档 |
-| 14 | 30 套主题总览图：一套结构、30 套配色 | [images/board-themes/overview-30.jpg](images/board-themes/overview-30.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 离线预览，图标用自绘版本；飞书截图待补（电脑浅色只看过两处，暗色、手机没测） | 维护者报告 |
-| 14 | 两套主题放大图：看清三个新模块 | [images/board-themes/detail-cobalt-night.png](images/board-themes/detail-cobalt-night.png) | ✅ 离线预览 | 维护者报告 |
-| 14 | 三轮迭代取舍、迭代流程、调用步骤 | [功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 生成脚本未进仓库 | 维护者报告 |
+| 14 | 30 套主题总览图（第 4 轮）：一套结构、30 套配色、抽象封面、各自圆角 | [images/board-themes/overview-30-v4.jpg](images/board-themes/overview-30-v4.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 离线预览 | 可复核 |
+| 14 | 飞书电脑端浅色截图：6 套主题合成一张，按圆角从小到大 | [feishu-pc-6-themes.jpg](images/board-themes/feishu-pc-6-themes.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 人员已遮；其余 24 套只看了离线预览；手机修正后没测，暗色模式没测 | 维护者报告（真机截图） |
+| 14 | 组件优化案例：参考图拆成元素 → 对应飞书组件 → 截图找问题 → 修正前后对照（6 处组件 + 整卡对齐） | [case-components-before-after.png](images/board-themes/case-components-before-after.png)、[case-layout-before-after.jpg](images/board-themes/case-layout-before-after.jpg)；讲法见[功能宣讲稿 §3.8](feature-talk.md#38-案例积累素材优化组件) | ✅ 电脑端截图，人员已遮；参考图和用户手机照片不进仓库 | 维护者报告（真机截图） |
+| 14 | 截图里的新发现：深色主题的人员姓名看不清 | [功能宣讲稿 §3.8](feature-talk.md#38-案例积累素材优化组件) | ⚠️ Velvet Night 截图确认，另 3 套按颜色算；模板没改 | 维护者报告 |
+| 14 | 圆角语言对比：Swiss Lime 全直角 vs Butter Mission 大圆角 | [images/board-themes/detail-swiss-butter.png](images/board-themes/detail-swiss-butter.png) | ✅ 离线预览 | 可复核 |
+| 14 | 30 套封面和图标位配图一览 | [images/board-themes/covers-30.jpg](images/board-themes/covers-30.jpg) | ✅ 原图在模板目录 `art/` 里 | 可复核 |
+| 14 | 第 3 轮的总览图和放大图（手绘图标版换成自绘图标，中文内容） | [overview-30.jpg](images/board-themes/overview-30.jpg)、[detail-cobalt-night.png](images/board-themes/detail-cobalt-night.png) | ✅ 离线预览，留作对比 | 维护者报告 |
+| 14 | 30 套模板 JSON、配图、颜色 token 和圆角表 | [templates/board-themes-30](../templates/board-themes-30/README.md) | ✅ 图片和人员是占位符；生成脚本未进仓库 | 可复核 |
+| 14 | 四轮迭代取舍、迭代流程、调用步骤 | [功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ | 维护者报告 |
 | 14 | 飞书真机才暴露的限制表（11310、200450、表头、窄栏表格、环形图） | [功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 都是实发结果；窄栏表格第 3 列要横向滑动，用户选择保留 | 维护者报告 |
 | 15 | 越用越好 | 见下方[第 15 页](#第-15-页skill-越用越好) | ✅ | 可复核（模拟团队）加真机截图 |
 | 16 | 会后资料 | [提示词手册](prompt-guide.md)、[组件手册](ui-catalog.md)、[宣讲手册](handbook.md) | ✅ | — |

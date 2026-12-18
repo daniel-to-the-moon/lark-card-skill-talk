@@ -1,0 +1,1137 @@
+{
+ "token_legend": {
+  "c0": "画布",
+  "c1": "卡面",
+  "c2": "内层小格",
+  "c3": "次要字",
+  "c4": "主字",
+  "c5": "笔记格一/面板",
+  "c6": "笔记格二",
+  "c7": "高亮条/折叠标题",
+  "c8": "按钮底",
+  "c9": "按钮字",
+  "c10": "答对",
+  "c11": "需复习/角标",
+  "c12": "非峰值柱",
+  "c13": "画布上的标题字",
+  "c14": "画布上的次要字",
+  "s": "图表主色",
+  "t": "轨道色",
+  "p": "峰值/高亮",
+  "pt": "峰值标签字"
+ },
+ "order": [
+  "night-bento",
+  "cobalt-syllabus",
+  "midnight-deck",
+  "lilac-glass",
+  "ember-glow",
+  "olive-grove",
+  "tomato-ink",
+  "evergreen-points",
+  "peach-skin",
+  "deep-wallet",
+  "folder-pop",
+  "candy-tiles",
+  "swiss-lime",
+  "sage-bento",
+  "mint-leaf",
+  "sky-pastel",
+  "ticket-stack",
+  "sunset-mesh",
+  "quiet-violet",
+  "kraft-resume",
+  "clay-teal",
+  "oolong",
+  "pink-studio",
+  "gym-night",
+  "velvet-night",
+  "boarding-pass",
+  "butter-mission",
+  "bauhaus-toy",
+  "ribbon-pastel",
+  "long-read"
+ ],
+ "themes": [
+  {
+   "id": "night-bento",
+   "name": "Night Bento",
+   "radius": {
+    "module": 20,
+    "item": 14,
+    "small": 10,
+    "tiny": 6
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#0C0C0F",
+    "c1": "#17171C",
+    "c2": "#212128",
+    "c3": "#A3A4AE",
+    "c4": "#F4F4F6",
+    "c5": "#2B2A44",
+    "c6": "#3A2F24",
+    "c7": "#2E2C4A",
+    "c8": "#F6EB94",
+    "c9": "#121212",
+    "c10": "#9BE3B4",
+    "c11": "#FF8A65",
+    "c12": "#34343E",
+    "c13": "#F4F4F6",
+    "c14": "#A3A4AE",
+    "s": "#7CCDF5",
+    "t": "#34343E",
+    "p": "#F6EB94",
+    "pt": "#121212"
+   }
+  },
+  {
+   "id": "cobalt-syllabus",
+   "name": "Cobalt Syllabus",
+   "radius": {
+    "module": 24,
+    "item": 16,
+    "small": 12,
+    "tiny": 8
+   },
+   "cover": {
+    "fill": "c0",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#2A53DD",
+    "c1": "#FFFFFF",
+    "c2": "#EEF2FD",
+    "c3": "#5B6785",
+    "c4": "#101A3D",
+    "c5": "#DCE4FF",
+    "c6": "#FFF3C4",
+    "c7": "#DCE4FF",
+    "c8": "#2A53DD",
+    "c9": "#FFFFFF",
+    "c10": "#1E8A5A",
+    "c11": "#D9473A",
+    "c12": "#D5DDF6",
+    "c13": "#FFFFFF",
+    "c14": "#D3DEFF",
+    "s": "#2A53DD",
+    "t": "#D5DDF6",
+    "p": "#FFC83D",
+    "pt": "#101A3D"
+   }
+  },
+  {
+   "id": "midnight-deck",
+   "name": "Midnight Deck",
+   "radius": {
+    "module": 22,
+    "item": 14,
+    "small": 10,
+    "tiny": 8
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#1D274A",
+    "c1": "#F7EDE7",
+    "c2": "#EFE3DA",
+    "c3": "#6B6577",
+    "c4": "#1D274A",
+    "c5": "#DCD7FA",
+    "c6": "#CFEFE0",
+    "c7": "#DCD7FA",
+    "c8": "#1D274A",
+    "c9": "#F7EDE7",
+    "c10": "#2E7D5B",
+    "c11": "#C85A33",
+    "c12": "#E3D7CE",
+    "c13": "#F7EDE7",
+    "c14": "#B4BBD8",
+    "s": "#8F86E0",
+    "t": "#E3D7CE",
+    "p": "#F29B65",
+    "pt": "#1D274A"
+   }
+  },
+  {
+   "id": "lilac-glass",
+   "name": "Lilac Glass",
+   "radius": {
+    "module": 32,
+    "item": 24,
+    "small": 18,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#EDE8FE",
+    "c1": "#FBFAFF",
+    "c2": "#F2EFFD",
+    "c3": "#6F6890",
+    "c4": "#2A2540",
+    "c5": "#E2DAFC",
+    "c6": "#FBE3EC",
+    "c7": "#E2DAFC",
+    "c8": "#6D5DD3",
+    "c9": "#FFFFFF",
+    "c10": "#2A8F6C",
+    "c11": "#C9466C",
+    "c12": "#E1DCF3",
+    "c13": "#2A2540",
+    "c14": "#6F6890",
+    "s": "#8C7AE6",
+    "t": "#E1DCF3",
+    "p": "#F2A7C3",
+    "pt": "#2A2540"
+   }
+  },
+  {
+   "id": "ember-glow",
+   "name": "Ember Glow",
+   "radius": {
+    "module": 28,
+    "item": 20,
+    "small": 14,
+    "tiny": 10
+   },
+   "cover": {
+    "fill": "s",
+    "line": "c11"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#FBF7F1",
+    "c1": "#FFFFFF",
+    "c2": "#FBF1E3",
+    "c3": "#85745F",
+    "c4": "#2B2118",
+    "c5": "#FCDCA2",
+    "c6": "#FBE3D6",
+    "c7": "#FCE3B5",
+    "c8": "#2B2118",
+    "c9": "#FFF6E8",
+    "c10": "#56803A",
+    "c11": "#CC5520",
+    "c12": "#F1E4D2",
+    "c13": "#2B2118",
+    "c14": "#85745F",
+    "s": "#F09A3E",
+    "t": "#F1E4D2",
+    "p": "#F6B65D",
+    "pt": "#2B2118"
+   }
+  },
+  {
+   "id": "olive-grove",
+   "name": "Olive Grove",
+   "radius": {
+    "module": 6,
+    "item": 4,
+    "small": 2,
+    "tiny": 2
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#F6F3E8",
+    "c1": "#FDFBF4",
+    "c2": "#EFEEDB",
+    "c3": "#666748",
+    "c4": "#2E301C",
+    "c5": "#D6D797",
+    "c6": "#E9E3C8",
+    "c7": "#DCDDA4",
+    "c8": "#5E603A",
+    "c9": "#FAF7F0",
+    "c10": "#52702A",
+    "c11": "#B04F28",
+    "c12": "#DEDCC4",
+    "c13": "#2E301C",
+    "c14": "#666748",
+    "s": "#939467",
+    "t": "#DEDCC4",
+    "p": "#C9CB6A",
+    "pt": "#2E301C"
+   }
+  },
+  {
+   "id": "tomato-ink",
+   "name": "Tomato Ink",
+   "radius": {
+    "module": 10,
+    "item": 6,
+    "small": 4,
+    "tiny": 4
+   },
+   "cover": {
+    "fill": "p",
+    "line": null
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#F3F1E7",
+    "c1": "#FFFDF6",
+    "c2": "#EFEBDF",
+    "c3": "#67635B",
+    "c4": "#1F1D1C",
+    "c5": "#F6C9B6",
+    "c6": "#E5DCCE",
+    "c7": "#F3D1C2",
+    "c8": "#1F1D1C",
+    "c9": "#F3F1E7",
+    "c10": "#46723A",
+    "c11": "#C2401C",
+    "c12": "#E2DDD0",
+    "c13": "#1F1D1C",
+    "c14": "#67635B",
+    "s": "#1F1D1C",
+    "t": "#E2DDD0",
+    "p": "#E0552B",
+    "pt": "#FFFFFF"
+   }
+  },
+  {
+   "id": "evergreen-points",
+   "name": "Evergreen Points",
+   "radius": {
+    "module": 28,
+    "item": 20,
+    "small": 16,
+    "tiny": 10
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#0B3B24",
+    "c1": "#F8FAF6",
+    "c2": "#EDF4E6",
+    "c3": "#56705F",
+    "c4": "#0B2A1B",
+    "c5": "#DCEBB0",
+    "c6": "#F6E7C1",
+    "c7": "#DCEBB0",
+    "c8": "#0B3B24",
+    "c9": "#E6F5B8",
+    "c10": "#2A8049",
+    "c11": "#C85C26",
+    "c12": "#DCE6D4",
+    "c13": "#F3F8EE",
+    "c14": "#B5CDBB",
+    "s": "#3D8B5C",
+    "t": "#DCE6D4",
+    "p": "#C6E06A",
+    "pt": "#0B2A1B"
+   }
+  },
+  {
+   "id": "peach-skin",
+   "name": "Peach Skin",
+   "radius": {
+    "module": 36,
+    "item": 28,
+    "small": 20,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "p",
+    "line": "c11"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#FBE5DD",
+    "c1": "#FFF8F5",
+    "c2": "#FCEDE6",
+    "c3": "#84574C",
+    "c4": "#3A1713",
+    "c5": "#F4C7B0",
+    "c6": "#F9DCD0",
+    "c7": "#F6D0BE",
+    "c8": "#3A1713",
+    "c9": "#FFF1EA",
+    "c10": "#477650",
+    "c11": "#B8462F",
+    "c12": "#F1DCD2",
+    "c13": "#3A1713",
+    "c14": "#84574C",
+    "s": "#D1856B",
+    "t": "#F1DCD2",
+    "p": "#ECB18D",
+    "pt": "#3A1713"
+   }
+  },
+  {
+   "id": "deep-wallet",
+   "name": "Deep Wallet",
+   "radius": {
+    "module": 28,
+    "item": 20,
+    "small": 14,
+    "tiny": 10
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#0A1233",
+    "c1": "#121C46",
+    "c2": "#1A2658",
+    "c3": "#A3ADD0",
+    "c4": "#F2F5FF",
+    "c5": "#22359A",
+    "c6": "#1C4E7A",
+    "c7": "#22359A",
+    "c8": "#2F67CC",
+    "c9": "#FFFFFF",
+    "c10": "#6EE0A8",
+    "c11": "#FF8A7A",
+    "c12": "#2A3770",
+    "c13": "#F2F5FF",
+    "c14": "#95A0C4",
+    "s": "#3779E0",
+    "t": "#2A3770",
+    "p": "#7FB2FF",
+    "pt": "#0A1233"
+   }
+  },
+  {
+   "id": "folder-pop",
+   "name": "Folder Pop",
+   "radius": {
+    "module": 16,
+    "item": 12,
+    "small": 8,
+    "tiny": 6
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#F3F3F3",
+    "c1": "#FFFFFF",
+    "c2": "#F5F5F7",
+    "c3": "#66666E",
+    "c4": "#1B1B1F",
+    "c5": "#FFD9C7",
+    "c6": "#EADCFB",
+    "c7": "#FFE1A8",
+    "c8": "#FA723D",
+    "c9": "#1B1B1F",
+    "c10": "#2A9363",
+    "c11": "#D93A50",
+    "c12": "#E6E6EA",
+    "c13": "#1B1B1F",
+    "c14": "#66666E",
+    "s": "#B06AD1",
+    "t": "#E6E6EA",
+    "p": "#FA723D",
+    "pt": "#1B1B1F"
+   }
+  },
+  {
+   "id": "candy-tiles",
+   "name": "Candy Tiles",
+   "radius": {
+    "module": 28,
+    "item": 20,
+    "small": 16,
+    "tiny": 10
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#F6F6F6",
+    "c1": "#FFFFFF",
+    "c2": "#F4F4F8",
+    "c3": "#656979",
+    "c4": "#222433",
+    "c5": "#C9F0EE",
+    "c6": "#FFF0C2",
+    "c7": "#E2DEFA",
+    "c8": "#6B5CC9",
+    "c9": "#FFFFFF",
+    "c10": "#1B8F82",
+    "c11": "#D63A6E",
+    "c12": "#E6E6EE",
+    "c13": "#222433",
+    "c14": "#656979",
+    "s": "#5ACCC9",
+    "t": "#E6E6EE",
+    "p": "#F4BE30",
+    "pt": "#222433"
+   }
+  },
+  {
+   "id": "swiss-lime",
+   "name": "Swiss Lime",
+   "radius": {
+    "module": 0,
+    "item": 0,
+    "small": 0,
+    "tiny": 0
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#F4F4F2",
+    "c1": "#FFFFFF",
+    "c2": "#F1F1EF",
+    "c3": "#5E5E5A",
+    "c4": "#0E0E0E",
+    "c5": "#E8F49E",
+    "c6": "#EDEDEA",
+    "c7": "#CBE417",
+    "c8": "#0E0E0E",
+    "c9": "#CBE417",
+    "c10": "#367F28",
+    "c11": "#D23A24",
+    "c12": "#E2E2DE",
+    "c13": "#0E0E0E",
+    "c14": "#5E5E5A",
+    "s": "#0E0E0E",
+    "t": "#E2E2DE",
+    "p": "#CBE417",
+    "pt": "#0E0E0E"
+   }
+  },
+  {
+   "id": "sage-bento",
+   "name": "Sage Bento",
+   "radius": {
+    "module": 20,
+    "item": 14,
+    "small": 10,
+    "tiny": 6
+   },
+   "cover": {
+    "fill": "c0",
+    "line": "p"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#B2BCAE",
+    "c1": "#F2F4F1",
+    "c2": "#E6EAE2",
+    "c3": "#59614F",
+    "c4": "#1B1C14",
+    "c5": "#E0F768",
+    "c6": "#DCE0D0",
+    "c7": "#E0F768",
+    "c8": "#1B1C14",
+    "c9": "#E0F768",
+    "c10": "#47702A",
+    "c11": "#B94A28",
+    "c12": "#D3D9CC",
+    "c13": "#1B1C14",
+    "c14": "#3F453A",
+    "s": "#1B1C14",
+    "t": "#D3D9CC",
+    "p": "#E0F768",
+    "pt": "#1B1C14"
+   }
+  },
+  {
+   "id": "mint-leaf",
+   "name": "Mint Leaf",
+   "radius": {
+    "module": 32,
+    "item": 24,
+    "small": 16,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#EEF5F0",
+    "c1": "#FFFFFF",
+    "c2": "#EEF6F0",
+    "c3": "#55705E",
+    "c4": "#14301F",
+    "c5": "#CDEBD6",
+    "c6": "#E6F2D9",
+    "c7": "#CDEBD6",
+    "c8": "#207F55",
+    "c9": "#FFFFFF",
+    "c10": "#1E7A51",
+    "c11": "#C84E33",
+    "c12": "#DCEAE0",
+    "c13": "#14301F",
+    "c14": "#55705E",
+    "s": "#60B468",
+    "t": "#DCEAE0",
+    "p": "#A4DCB7",
+    "pt": "#14301F"
+   }
+  },
+  {
+   "id": "sky-pastel",
+   "name": "Sky Pastel",
+   "radius": {
+    "module": 32,
+    "item": 24,
+    "small": 18,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#EEF4FB",
+    "c1": "#FFFFFF",
+    "c2": "#F1F6FC",
+    "c3": "#63728E",
+    "c4": "#1D2B44",
+    "c5": "#D4F3FD",
+    "c6": "#E9E4F6",
+    "c7": "#D4F3FD",
+    "c8": "#2F6FDB",
+    "c9": "#FFFFFF",
+    "c10": "#1B8064",
+    "c11": "#D2504F",
+    "c12": "#DCE6F2",
+    "c13": "#1D2B44",
+    "c14": "#63728E",
+    "s": "#62B3E3",
+    "t": "#DCE6F2",
+    "p": "#79CEDC",
+    "pt": "#1D2B44"
+   }
+  },
+  {
+   "id": "ticket-stack",
+   "name": "Ticket Stack",
+   "radius": {
+    "module": 12,
+    "item": 8,
+    "small": 6,
+    "tiny": 4
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#F4F2EE",
+    "c1": "#FFFFFF",
+    "c2": "#F2EFEA",
+    "c3": "#625E58",
+    "c4": "#1A1A1A",
+    "c5": "#E5EFA9",
+    "c6": "#F7D3E4",
+    "c7": "#E5EFA9",
+    "c8": "#C9381F",
+    "c9": "#FFFFFF",
+    "c10": "#2C8455",
+    "c11": "#C9381F",
+    "c12": "#E5E1DA",
+    "c13": "#1A1A1A",
+    "c14": "#625E58",
+    "s": "#E2462D",
+    "t": "#E5E1DA",
+    "p": "#9BB7F0",
+    "pt": "#1A1A1A"
+   }
+  },
+  {
+   "id": "sunset-mesh",
+   "name": "Sunset Mesh",
+   "radius": {
+    "module": 32,
+    "item": 24,
+    "small": 16,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#FDF3EE",
+    "c1": "#FFFFFF",
+    "c2": "#FBF1F2",
+    "c3": "#776479",
+    "c4": "#2A1B2E",
+    "c5": "#FAD3DD",
+    "c6": "#D9E3FB",
+    "c7": "#FCD7C4",
+    "c8": "#2A1B2E",
+    "c9": "#FFFFFF",
+    "c10": "#2F8463",
+    "c11": "#D2482F",
+    "c12": "#F1E2E6",
+    "c13": "#2A1B2E",
+    "c14": "#776479",
+    "s": "#F46B91",
+    "t": "#F1E2E6",
+    "p": "#73A1EF",
+    "pt": "#1E2A4A"
+   }
+  },
+  {
+   "id": "quiet-violet",
+   "name": "Quiet Violet",
+   "radius": {
+    "module": 12,
+    "item": 8,
+    "small": 6,
+    "tiny": 4
+   },
+   "cover": {
+    "fill": "c6",
+    "line": "p"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#F1F1F2",
+    "c1": "#FCFCFC",
+    "c2": "#F4F4F5",
+    "c3": "#84848A",
+    "c4": "#141416",
+    "c5": "#ECECEE",
+    "c6": "#EEEDFC",
+    "c7": "#ECECEE",
+    "c8": "#141416",
+    "c9": "#FCFCFC",
+    "c10": "#141416",
+    "c11": "#6A5EF0",
+    "c12": "#E2E2E5",
+    "c13": "#141416",
+    "c14": "#84848A",
+    "s": "#141416",
+    "t": "#E6E6E9",
+    "p": "#6A5EF0",
+    "pt": "#FFFFFF"
+   }
+  },
+  {
+   "id": "kraft-resume",
+   "name": "Kraft Resume",
+   "radius": {
+    "module": 2,
+    "item": 2,
+    "small": 2,
+    "tiny": 2
+   },
+   "cover": {
+    "fill": "p",
+    "line": null
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#CBC4B2",
+    "c1": "#F9F8F5",
+    "c2": "#EFECE4",
+    "c3": "#675F53",
+    "c4": "#2A2620",
+    "c5": "#E3DCC8",
+    "c6": "#E7E0E4",
+    "c7": "#DED6C2",
+    "c8": "#2A2620",
+    "c9": "#F9F8F5",
+    "c10": "#4F6A3D",
+    "c11": "#9E4C33",
+    "c12": "#E2DDD1",
+    "c13": "#2A2620",
+    "c14": "#4E483D",
+    "s": "#6D665A",
+    "t": "#E2DDD1",
+    "p": "#B9A37A",
+    "pt": "#2A2620"
+   }
+  },
+  {
+   "id": "clay-teal",
+   "name": "Clay & Teal",
+   "radius": {
+    "module": 8,
+    "item": 6,
+    "small": 4,
+    "tiny": 2
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#E9E4E0",
+    "c1": "#FAF7F5",
+    "c2": "#F1EBE7",
+    "c3": "#675D56",
+    "c4": "#26201C",
+    "c5": "#E2BBA6",
+    "c6": "#CFE3E2",
+    "c7": "#E8C9B8",
+    "c8": "#2B5C61",
+    "c9": "#FFFFFF",
+    "c10": "#2B5C61",
+    "c11": "#AB4A31",
+    "c12": "#E4DCD6",
+    "c13": "#26201C",
+    "c14": "#675D56",
+    "s": "#2B5C61",
+    "t": "#E4DCD6",
+    "p": "#DD5D39",
+    "pt": "#FFFFFF"
+   }
+  },
+  {
+   "id": "oolong",
+   "name": "Oolong",
+   "radius": {
+    "module": 6,
+    "item": 4,
+    "small": 4,
+    "tiny": 2
+   },
+   "cover": {
+    "fill": "p",
+    "line": null
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#EFEAE3",
+    "c1": "#FBF8F4",
+    "c2": "#F2ECE4",
+    "c3": "#736455",
+    "c4": "#2C221A",
+    "c5": "#D9CBB8",
+    "c6": "#E8DDD0",
+    "c7": "#D9CBB8",
+    "c8": "#544134",
+    "c9": "#FBF8F4",
+    "c10": "#5A6E40",
+    "c11": "#9A4E2A",
+    "c12": "#E3D9CD",
+    "c13": "#2C221A",
+    "c14": "#736455",
+    "s": "#907864",
+    "t": "#E3D9CD",
+    "p": "#C2A37A",
+    "pt": "#2C221A"
+   }
+  },
+  {
+   "id": "pink-studio",
+   "name": "Pink Studio",
+   "radius": {
+    "module": 8,
+    "item": 6,
+    "small": 4,
+    "tiny": 4
+   },
+   "cover": {
+    "fill": "c7",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#FDF3F8",
+    "c1": "#FFFFFF",
+    "c2": "#FCEEF5",
+    "c3": "#6A6072",
+    "c4": "#1E2A3A",
+    "c5": "#FFE0C2",
+    "c6": "#D6EAF5",
+    "c7": "#F9D5E6",
+    "c8": "#226C94",
+    "c9": "#FFFFFF",
+    "c10": "#2A8562",
+    "c11": "#D35A1E",
+    "c12": "#F2E4EC",
+    "c13": "#1E2A3A",
+    "c14": "#6A6072",
+    "s": "#226C94",
+    "t": "#F2E4EC",
+    "p": "#EC8B34",
+    "pt": "#1E2A3A"
+   }
+  },
+  {
+   "id": "gym-night",
+   "name": "Gym Night",
+   "radius": {
+    "module": 16,
+    "item": 12,
+    "small": 8,
+    "tiny": 6
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#090A0C",
+    "c1": "#111518",
+    "c2": "#1A2024",
+    "c3": "#9FB0AD",
+    "c4": "#F2F5F4",
+    "c5": "#1F3B33",
+    "c6": "#2D3F45",
+    "c7": "#1F3B33",
+    "c8": "#94BBB8",
+    "c9": "#090A0C",
+    "c10": "#8FD9A8",
+    "c11": "#FF8360",
+    "c12": "#263036",
+    "c13": "#F2F5F4",
+    "c14": "#8FA3A0",
+    "s": "#56977E",
+    "t": "#263036",
+    "p": "#94BBB8",
+    "pt": "#090A0C"
+   }
+  },
+  {
+   "id": "velvet-night",
+   "name": "Velvet Night",
+   "radius": {
+    "module": 20,
+    "item": 16,
+    "small": 12,
+    "tiny": 8
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#140F1A",
+    "c1": "#1D1626",
+    "c2": "#281E34",
+    "c3": "#B3A3C4",
+    "c4": "#F4EEFA",
+    "c5": "#3A2452",
+    "c6": "#4A2440",
+    "c7": "#3A2452",
+    "c8": "#C9A7F5",
+    "c9": "#140F1A",
+    "c10": "#8EE3B0",
+    "c11": "#FF7AA8",
+    "c12": "#33283F",
+    "c13": "#F4EEFA",
+    "c14": "#A898B8",
+    "s": "#9B6BDD",
+    "t": "#33283F",
+    "p": "#E2B5FF",
+    "pt": "#140F1A"
+   }
+  },
+  {
+   "id": "boarding-pass",
+   "name": "Boarding Pass",
+   "radius": {
+    "module": 14,
+    "item": 10,
+    "small": 6,
+    "tiny": 4
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "mixed",
+   "tokens": {
+    "c0": "#EDF0F5",
+    "c1": "#FFFFFF",
+    "c2": "#F3F5F8",
+    "c3": "#5E6671",
+    "c4": "#121314",
+    "c5": "#DDE3FF",
+    "c6": "#E3F5EA",
+    "c7": "#DDE3FF",
+    "c8": "#121314",
+    "c9": "#FFFFFF",
+    "c10": "#218C4F",
+    "c11": "#D63C42",
+    "c12": "#E1E5EC",
+    "c13": "#121314",
+    "c14": "#5E6671",
+    "s": "#7A72E6",
+    "t": "#E1E5EC",
+    "p": "#36C46F",
+    "pt": "#121314"
+   }
+  },
+  {
+   "id": "butter-mission",
+   "name": "Butter Mission",
+   "radius": {
+    "module": 40,
+    "item": 28,
+    "small": 20,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "s",
+    "line": "p"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#FFF6DA",
+    "c1": "#FFFFFF",
+    "c2": "#FFF8E6",
+    "c3": "#6F6448",
+    "c4": "#2A2416",
+    "c5": "#FFE58A",
+    "c6": "#FFE0D1",
+    "c7": "#FFE58A",
+    "c8": "#2A2416",
+    "c9": "#FFE58A",
+    "c10": "#357F44",
+    "c11": "#CC4A31",
+    "c12": "#F4EAC8",
+    "c13": "#2A2416",
+    "c14": "#6F6448",
+    "s": "#F2B91B",
+    "t": "#F4EAC8",
+    "p": "#3D7BF2",
+    "pt": "#FFFFFF"
+   }
+  },
+  {
+   "id": "bauhaus-toy",
+   "name": "Bauhaus Toy",
+   "radius": {
+    "module": 0,
+    "item": 0,
+    "small": 0,
+    "tiny": 0
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#E9ECF2",
+    "c1": "#FFFFFF",
+    "c2": "#F0F3F8",
+    "c3": "#56607C",
+    "c4": "#1C2440",
+    "c5": "#C9D8F0",
+    "c6": "#F4EFC2",
+    "c7": "#F4EFC2",
+    "c8": "#3D63B8",
+    "c9": "#FFFFFF",
+    "c10": "#2A7D5A",
+    "c11": "#C94E31",
+    "c12": "#DCE2EE",
+    "c13": "#1C2440",
+    "c14": "#56607C",
+    "s": "#799DCC",
+    "t": "#DCE2EE",
+    "p": "#E6D25A",
+    "pt": "#1C2440"
+   }
+  },
+  {
+   "id": "ribbon-pastel",
+   "name": "Ribbon Pastel",
+   "radius": {
+    "module": 36,
+    "item": 28,
+    "small": 20,
+    "tiny": 12
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "round",
+   "tokens": {
+    "c0": "#F1F0F5",
+    "c1": "#FFFFFF",
+    "c2": "#F5F4FA",
+    "c3": "#66647E",
+    "c4": "#24223A",
+    "c5": "#FAD6D4",
+    "c6": "#D6F1D0",
+    "c7": "#DDE9FE",
+    "c8": "#5B54C8",
+    "c9": "#FFFFFF",
+    "c10": "#378A45",
+    "c11": "#C95852",
+    "c12": "#E6E4F0",
+    "c13": "#24223A",
+    "c14": "#66647E",
+    "s": "#A39EE6",
+    "t": "#E6E4F0",
+    "p": "#98C7FD",
+    "pt": "#24223A"
+   }
+  },
+  {
+   "id": "long-read",
+   "name": "Long Read",
+   "radius": {
+    "module": 2,
+    "item": 0,
+    "small": 0,
+    "tiny": 0
+   },
+   "cover": {
+    "fill": "p",
+    "line": "s"
+   },
+   "pattern": "sharp",
+   "tokens": {
+    "c0": "#1A1A1A",
+    "c1": "#F2EFEA",
+    "c2": "#E8E3DB",
+    "c3": "#655F58",
+    "c4": "#1A1A1A",
+    "c5": "#F2C6B4",
+    "c6": "#D6D4F5",
+    "c7": "#F2C6B4",
+    "c8": "#1A1A1A",
+    "c9": "#F2EFEA",
+    "c10": "#3A7646",
+    "c11": "#A84C2B",
+    "c12": "#DDD7CE",
+    "c13": "#F2EFEA",
+    "c14": "#ABA59E",
+    "s": "#4640DB",
+    "t": "#DDD7CE",
+    "p": "#D27C5E",
+    "pt": "#1A1A1A"
+   }
+  }
+ ]
+}
