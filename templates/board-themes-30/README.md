@@ -27,11 +27,11 @@
 | 占位符 | 在卡片里的位置 | 换成什么 |
 | :--- | :--- | :--- |
 | `POSTER_<主题>` | 左栏顶部的封面 | `art/<主题>.png` 上传后的图片 key |
-| `ICON_<主题>_megaphone` | To review 的第一个科目（Marketing） | `art/<主题>-icon-megaphone.png` 的图片 key |
-| `ICON_<主题>_stats` | To review 的第二个科目（Statistics） | `art/<主题>-icon-stats.png` 的图片 key |
-| `ICON_<主题>_progress` | Course progress 标题前的 24px 小图 | `art/<主题>-icon-progress.png` 的图片 key |
-| `ICON_<主题>_quiz` | Quick quiz 题目卡右侧 | `art/<主题>-icon-quiz.png` 的图片 key |
-| `BIND_REQUIRED_member_1` 到 `_3` | Recent practice、Weekly review goal、Course progress 里的头像 | 真实用户 ID，从群成员里取 |
+| `ICON_<主题>_megaphone` | To review 第一行（Marketing）的 52×52 缩略图 | `art/<主题>-icon-megaphone.png` 的图片 key |
+| `ICON_<主题>_stats` | To review 第二行（Statistics）的 52×52 缩略图 | `art/<主题>-icon-stats.png` 的图片 key |
+| `ICON_<主题>_progress` | Course progress 标题文字的前缀图标（`div.icon` 的 `custom_icon`） | `art/<主题>-icon-progress.png` 的图片 key |
+| `ICON_<主题>_quiz` | Quick quiz 题目卡右侧的 54×54 配图 | `art/<主题>-icon-quiz.png` 的图片 key |
+| `BIND_REQUIRED_member_1` 到 `_3` | Recent practice 卡片左上角的人员（头像加姓名），Weekly review goal、Course progress 右上角的头像 | 真实用户 ID，从群成员里取 |
 
 图片 key 只对上传它的那个机器人应用有效，换机器人要重新上传。
 
@@ -84,10 +84,11 @@
 
 ## 已知限制
 
-- 整卡 197 个组件、交互容器嵌套 3 层，离飞书上限（200 个、3 层）很近。加模块前先删或合并别的。
+- 整卡 182 个组件、交互容器嵌套 3 层。飞书上限是 200 个、3 层，加模块前先数一下。
+- 48px 以下的图片要放进带边框的底座（Skill 校验规则），底座不能单独占一列，卡片也没有多余的嵌套层。所以图标位要么大于 48px（缩略图），要么放进文字的前缀图标（`custom_icon`）。不要用 1:1 比例写小图尺寸，手机上会被拉高。
 - 电脑端左栏的 3 列 Markdown 表格只露出 2 列，第 3 列要横向滑动。
 - 每套主题浅色、暗色用同一组颜色。
-- 这一版（抽象封面、英文内容、各主题圆角）在飞书里**没看过截图**；暗色和手机**没测**。30 张都发送成功，英文版也原地更新成功。
+- 飞书电脑端浅色截了 3 套主题（Cobalt Syllabus、Long Read、Butter Mission），截图在 [docs/images/board-themes](../../docs/images/board-themes/)。手机端修正后**没测**，暗色**没测**。
 
 ## 来源
 

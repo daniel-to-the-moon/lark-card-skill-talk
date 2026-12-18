@@ -321,19 +321,19 @@
               "vertical_spacing": "8px",
               "elements": [
                {
-                "tag": "markdown",
-                "text_size": "normal",
-                "text_align": "left",
-                "content": "**<font color='cus-4'>Marketing</font>**"
-               },
-               {
                 "tag": "person",
                 "element_id": "recent_person_0",
                 "user_id": "BIND_REQUIRED_member_2",
                 "show_avatar": true,
-                "show_name": false,
+                "show_name": true,
                 "size": "small",
                 "style": "normal"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Marketing</font>**"
                },
                {
                 "tag": "markdown",
@@ -417,19 +417,19 @@
               "vertical_spacing": "8px",
               "elements": [
                {
-                "tag": "markdown",
-                "text_size": "normal",
-                "text_align": "left",
-                "content": "**<font color='cus-4'>Statistics</font>**"
-               },
-               {
                 "tag": "person",
                 "element_id": "recent_person_1",
                 "user_id": "BIND_REQUIRED_member_3",
                 "show_avatar": true,
-                "show_name": false,
+                "show_name": true,
                 "size": "small",
                 "style": "normal"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Statistics</font>**"
                },
                {
                 "tag": "markdown",
@@ -535,7 +535,8 @@
            }
           ]
          }
-        ]
+        ],
+        "vertical_align": "center"
        },
        {
         "tag": "column",
@@ -625,7 +626,7 @@
                   "text_size": "normal",
                   "text_align": "left",
                   "content": "**<font color='cus-4'>Segmentation & positioning</font>**",
-                  "text_lines": 1
+                  "text_lines": 2
                  },
                  {
                   "tag": "markdown",
@@ -674,7 +675,7 @@
                   "text_size": "normal",
                   "text_align": "left",
                   "content": "**<font color='cus-4'>Hypothesis testing</font>**",
-                  "text_lines": 1
+                  "text_lines": 2
                  },
                  {
                   "tag": "markdown",
@@ -703,133 +704,108 @@
             "columns": [
              {
               "tag": "column",
-              "width": "weighted",
-              "weight": 1,
-              "padding": "0px 0px 0px 0px",
+              "width": "56px",
+              "padding": "4px 0px 4px 4px",
+              "vertical_align": "center",
               "elements": [
                {
-                "tag": "column_set",
-                "flex_mode": "none",
-                "horizontal_spacing": "8px",
-                "columns": [
-                 {
-                  "tag": "column",
-                  "width": "48px",
-                  "padding": "4px 0px 4px 4px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "img",
-                    "img_key": "ICON_olive-grove_megaphone",
-                    "alt": {
-                     "tag": "plain_text",
-                     "content": "Abstract pattern",
-                     "text_align": "left"
-                    },
-                    "preview": false,
-                    "transparent": false,
-                    "scale_type": "crop_top",
-                    "size": "1:1",
-                    "corner_radius": "1px",
-                    "margin": "-1px 1px -1px -1px"
-                   }
-                  ]
-                 },
-                 {
-                  "tag": "column",
-                  "width": "94px",
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_spacing": "0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "left",
-                    "content": "**<font color='cus-4'>Marketing</font>**",
-                    "text_lines": 1
-                   },
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "left",
-                    "content": "<font color='cus-3'>2 notes</font>",
-                    "text_lines": 1,
-                    "margin": "-2px 0px 0px 0px"
-                   }
-                  ]
-                 }
-                ],
-                "background_style": "cus-2",
-                "element_id": "subject_0"
+                "tag": "img",
+                "img_key": "ICON_olive-grove_megaphone",
+                "alt": {
+                 "tag": "plain_text",
+                 "content": "Abstract pattern",
+                 "text_align": "left"
+                },
+                "preview": false,
+                "transparent": false,
+                "scale_type": "crop_center",
+                "size": "52px 52px",
+                "corner_radius": "1px"
                }
               ]
              },
              {
               "tag": "column",
-              "width": "weighted",
-              "weight": 1,
+              "width": "94px",
               "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "0px",
+              "vertical_align": "center",
               "elements": [
                {
-                "tag": "column_set",
-                "flex_mode": "none",
-                "horizontal_spacing": "8px",
-                "columns": [
-                 {
-                  "tag": "column",
-                  "width": "48px",
-                  "padding": "4px 0px 4px 4px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "img",
-                    "img_key": "ICON_olive-grove_stats",
-                    "alt": {
-                     "tag": "plain_text",
-                     "content": "Abstract pattern",
-                     "text_align": "left"
-                    },
-                    "preview": false,
-                    "transparent": false,
-                    "scale_type": "crop_top",
-                    "size": "1:1",
-                    "corner_radius": "1px",
-                    "margin": "-1px 1px -1px -1px"
-                   }
-                  ]
-                 },
-                 {
-                  "tag": "column",
-                  "width": "94px",
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_spacing": "0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "left",
-                    "content": "**<font color='cus-4'>Statistics</font>**",
-                    "text_lines": 1
-                   },
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "left",
-                    "content": "<font color='cus-3'>3 notes</font>",
-                    "text_lines": 1,
-                    "margin": "-2px 0px 0px 0px"
-                   }
-                  ]
-                 }
-                ],
-                "background_style": "cus-2",
-                "element_id": "subject_1"
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Marketing</font>**",
+                "text_lines": 1
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>2 notes</font>",
+                "text_lines": 1,
+                "margin": "-2px 0px 0px 0px"
                }
               ]
              }
-            ]
+            ],
+            "background_style": "cus-2",
+            "element_id": "subject_0"
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "56px",
+              "padding": "4px 0px 4px 4px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "img",
+                "img_key": "ICON_olive-grove_stats",
+                "alt": {
+                 "tag": "plain_text",
+                 "content": "Abstract pattern",
+                 "text_align": "left"
+                },
+                "preview": false,
+                "transparent": false,
+                "scale_type": "crop_center",
+                "size": "52px 52px",
+                "corner_radius": "1px"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "94px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Statistics</font>**",
+                "text_lines": 1
+               },
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-3'>3 notes</font>",
+                "text_lines": 1,
+                "margin": "-2px 0px 0px 0px"
+               }
+              ]
+             }
+            ],
+            "background_style": "cus-2",
+            "element_id": "subject_1"
            }
           ],
           "element_id": "notes"
@@ -851,106 +827,41 @@
             "columns": [
              {
               "tag": "column",
-              "width": "41px",
+              "width": "48px",
               "padding": "0px 0px 0px 0px",
               "vertical_align": "center",
+              "vertical_spacing": "0px",
               "elements": [
                {
-                "tag": "column_set",
-                "flex_mode": "none",
-                "horizontal_spacing": "12px",
-                "columns": [
-                 {
-                  "tag": "column",
-                  "width": "weighted",
-                  "weight": 1,
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_spacing": "0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "center",
-                    "content": "<font color='cus-3'>May</font>",
-                    "margin": "16px 0px 0px 0px"
-                   },
-                   {
-                    "tag": "markdown",
-                    "text_size": "heading-1",
-                    "text_align": "center",
-                    "content": "**<font color='cus-4'>16</font>**",
-                    "margin": "-6px 0px 5px 0px"
-                   }
-                  ]
-                 },
-                 {
-                  "tag": "column",
-                  "width": "1px",
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_align": "center",
-                  "elements": [],
-                  "background_style": "cus-12",
-                  "element_id": "calendar_rule"
-                 }
-                ]
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "center",
+                "content": "<font color='cus-3'>May</font>"
+               },
+               {
+                "tag": "markdown",
+                "text_size": "heading-1",
+                "text_align": "center",
+                "content": "**<font color='cus-4'>16</font>**",
+                "margin": "-4px 0px 0px 0px"
                }
               ]
              },
              {
               "tag": "column",
               "width": "weighted",
-              "weight": 1,
               "padding": "0px 0px 0px 0px",
               "vertical_align": "center",
+              "vertical_spacing": "0px",
               "elements": [
                {
-                "tag": "column_set",
-                "flex_mode": "none",
-                "horizontal_spacing": "8px",
-                "columns": [
-                 {
-                  "tag": "column",
-                  "width": "weighted",
-                  "weight": 1,
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_spacing": "1px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "normal",
-                    "text_align": "left",
-                    "content": "**<font color='cus-4'>Statistics · Midterm review</font>**",
-                    "text_lines": 1,
-                    "margin": "17px 0px 0px 0px"
-                   },
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "left",
-                    "content": "<font color='cus-3'>14:00 – 15:30 Library</font>",
-                    "margin": "0px 0px 11px 0px"
-                   }
-                  ]
-                 },
-                 {
-                  "tag": "column",
-                  "width": "44px",
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "notation",
-                    "text_align": "right",
-                    "content": "<text_tag color='orange'>Event ↗</text_tag>"
-                   }
-                  ]
-                 }
-                ]
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "> **<font color='cus-4'>Statistics midterm</font>** <text_tag color='orange'>Event ↗</text_tag>\n> <font color='cus-3'>14:00 – 15:30 Library</font>"
                }
-              ]
+              ],
+              "weight": 1
              }
             ]
            }
@@ -1188,7 +1099,8 @@
            }
           ]
          }
-        ]
+        ],
+        "vertical_align": "center"
        },
        {
         "tag": "column",
@@ -1542,49 +1454,17 @@
               "vertical_align": "center",
               "elements": [
                {
-                "tag": "column_set",
-                "flex_mode": "none",
-                "horizontal_spacing": "8px",
-                "columns": [
-                 {
-                  "tag": "column",
-                  "width": "24px",
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "img",
-                    "img_key": "ICON_olive-grove_progress",
-                    "alt": {
-                     "tag": "plain_text",
-                     "content": "Abstract pattern",
-                     "text_align": "left"
-                    },
-                    "preview": false,
-                    "transparent": false,
-                    "scale_type": "crop_top",
-                    "size": "1:1",
-                    "corner_radius": "2px",
-                    "margin": "0px 0px 0px 0px"
-                   }
-                  ]
-                 },
-                 {
-                  "tag": "column",
-                  "width": "weighted",
-                  "weight": 1,
-                  "padding": "0px 0px 0px 0px",
-                  "vertical_align": "center",
-                  "elements": [
-                   {
-                    "tag": "markdown",
-                    "text_size": "normal",
-                    "text_align": "left",
-                    "content": "<font color='cus-4'>Course progress</font>"
-                   }
-                  ]
-                 }
-                ]
+                "tag": "div",
+                "icon": {
+                 "tag": "custom_icon",
+                 "img_key": "ICON_olive-grove_progress"
+                },
+                "text": {
+                 "tag": "lark_md",
+                 "content": "<font color='cus-4'>Course progress</font>",
+                 "text_size": "normal",
+                 "text_align": "left"
+                }
                }
               ],
               "weight": 1
@@ -1797,7 +1677,7 @@
              },
              {
               "tag": "column",
-              "width": "40px",
+              "width": "56px",
               "padding": "0px 0px 0px 0px",
               "vertical_align": "center",
               "elements": [
@@ -1864,10 +1744,9 @@
                   },
                   "preview": false,
                   "transparent": false,
-                  "scale_type": "crop_top",
-                  "size": "1:1",
-                  "corner_radius": "2px",
-                  "margin": "0px 0px 0px 0px"
+                  "scale_type": "crop_center",
+                  "size": "54px 54px",
+                  "corner_radius": "2px"
                  }
                 ]
                }
@@ -1957,7 +1836,8 @@
           ],
           "element_id": "quiz"
          }
-        ]
+        ],
+        "vertical_align": "center"
        }
       ]
      },
