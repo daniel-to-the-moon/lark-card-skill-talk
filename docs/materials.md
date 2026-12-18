@@ -30,6 +30,10 @@
 | 12 | 锁模板 3 次 vs 脚本 5 次 | [取证 §3](evidence-runs/2026-12-15.md#3-模板一致性锁模板让模型改-vs-脚本生成) | ✅ | 可复核 |
 | 13 | 模板现场练习两组命令 | [templates/study-notes-card/references/practice.md](../templates/study-notes-card/references/practice.md) | ✅ 只需 Node 18 以上 | 可复核 |
 | 14 | 维护清单、能保证 / 不能保证 | [功能宣讲稿 §3.3–3.4](feature-talk.md#33-维护模板的日常) | ✅ | 按文档 |
+| 14 | 30 套主题总览图：一套结构、30 套配色 | [images/board-themes/overview-30.jpg](images/board-themes/overview-30.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 离线预览，图标用自绘版本；飞书截图待补（电脑浅色只看过两处，暗色、手机没测） | 维护者报告 |
+| 14 | 两套主题放大图：看清三个新模块 | [images/board-themes/detail-cobalt-night.png](images/board-themes/detail-cobalt-night.png) | ✅ 离线预览 | 维护者报告 |
+| 14 | 三轮迭代取舍、迭代流程、调用步骤 | [功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 生成脚本未进仓库 | 维护者报告 |
+| 14 | 飞书真机才暴露的限制表（11310、200450、表头、窄栏表格、环形图） | [功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 都是实发结果；窄栏表格第 3 列要横向滑动，用户选择保留 | 维护者报告 |
 | 15 | 越用越好 | 见下方[第 15 页](#第-15-页skill-越用越好) | ✅ | 可复核（模拟团队）加真机截图 |
 | 16 | 会后资料 | [提示词手册](prompt-guide.md)、[组件手册](ui-catalog.md)、[宣讲手册](handbook.md) | ✅ | — |
 
