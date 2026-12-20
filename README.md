@@ -4,9 +4,9 @@
 
 **名字**　Skill 统一叫 `create-lark-card`。分发包文件名、哈希和 2026-12-16 以前的取证记录里写的是 `create-theme-card`，指的是同一个 Skill 的分发包，记录保持原样不改。
 
-[![30 套主题宣传片：自动播放的无声预览，点击打开 1080p 有声版](templates/board-themes-30/promo-video/preview.webp)](templates/board-themes-30/promo-video/board-themes-30-promo.mp4)
+[![30 套主题宣传片：自动播放的无声预览，点击下载 1080p 有声版](templates/board-themes-30/promo-video/preview.webp)](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)
 
-*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。上面是自动循环的无声预览，点击打开 1080p 有声版（26 MB）。离线预览，不是飞书截图，数据是模拟的。*
+*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。上面是自动循环的无声预览，点击下载 1080p 有声版（26 MB，超过 GitHub 在线播放的大小）。离线预览，不是飞书截图，数据是模拟的。*
 
 **从这里开始**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
 
