@@ -2,7 +2,7 @@
 
 一堂 40 分钟实操课，另留 15 分钟现场改稿。让助手从指定消息、两列数据和一套图片库取材，分别做出**折叠复盘、月活趋势、图文公告**。每次生成首稿后，试着只改一处。
 
-**从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md)
+**从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [怎样教会 Agent 按设计师偏好做卡（6 分钟模块）](docs/agent-design-preferences.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。页面使用演示数据，无需飞书账号。
 
@@ -13,7 +13,8 @@
 | 文件 | 内容 |
 | :--- | :--- |
 | [docs/outline.md](docs/outline.md) | 三次实操、组件能力对照与现场练习 |
-| [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
+| [docs/agent-design-preferences.md](docs/agent-design-preferences.md) | 设计审美三层、6 分钟演示、较弱模型对照实验与官方事实边界 |
+| [docs/evidence.md](docs/evidence.md) | 论据清单：OpenAI 与 Anthropic 的 Skill、Agent 和评测方法；开源设计 Skill；飞书开放平台卡片语法 |
 | [docs/topics.md](docs/topics.md) | 九个议题的实践依据、分歧与备讲建议 |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
 | [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |

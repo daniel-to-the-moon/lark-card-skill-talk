@@ -1,7 +1,7 @@
 # 论据清单
 
 每条论据写明来源和可信度。**官方** = 来自 Anthropic 或飞书开放平台原文；**第三方** = 社区目录或文章，引用时注明。
-核对日期：2026-12-12。
+核对日期：2026-12-20。
 
 ## A. Anthropic 官方的 Skill 设计方法
 
@@ -100,3 +100,43 @@
 **[E15] 飞书 8.0 与“豆包工作伙伴”发布（媒体报道）**
 <https://news.qq.com/rain/a/20260915A088AC00>
 - 报道称飞书 8.0 为适配 Agent 做了系统性重构，并同步发布团队智能体“豆包工作伙伴”。
+
+## F. 设计偏好、较弱模型与评测边界（官方）
+
+**[E16] OpenAI｜A practical guide to building agents**
+<https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/>
+- 指南指出清晰指令可减少歧义；建议先用能力最强的模型建立基线，再通过评测逐步替换更小的模型，观察它们在哪些任务上仍达到可接受结果。
+- 对本分享的支持：固定任务先测强模型，再测弱模型，不把“加了 Skill”当成能力相等的证明。
+
+**[E17] OpenAI｜Testing Agent Skills Systematically with Evals**
+<https://developers.openai.com/blog/eval-skills>
+- 官方把 Skill 评测写成“提示词 → 运行轨迹与产物 → 少量检查 → 可比较的分数”，并区分结果、过程、风格、效率等目标。
+- 对本分享的支持：保留 JSON、操作轨迹和渲染截图；结构门禁与人工审美量表分开报告。
+
+**[E18] OpenAI｜Evaluate agent workflows**
+<https://developers.openai.com/api/docs/guides/agent-evals>
+- 官方建议选择代表性输入并加入已观察到的失败；为最终响应和关键中间动作定义检查；改动前后重跑同一批记录并比较轨迹。
+- 对本分享的支持：用相同任务比较 Skill 开关与模型版本，保留失败案例作为回归。
+
+**[E19] Anthropic｜Building effective AI agents**
+<https://www.anthropic.com/research/building-effective-agents>
+- Anthropic 区分预设代码路径的 workflow 与由模型动态决定过程的 agent；对定义清楚的任务，workflow 更可预测，并建议从最简单可行方案开始。
+- 对本分享的支持：把卡片生成流程中的固定步骤交给工作流，开放式视觉判断留给 AI 提案和设计师评审。
+- 边界：这篇文章不是飞书卡片视觉实验。
+
+**[E20] Anthropic｜Claude Code Skills**
+<https://code.claude.com/docs/en/skills>
+- 官方说明“Seeing a skill trigger tells you Claude found it, not that it did what you intended.”建议在新会话中用相同提示分别运行 Skill 开启和关闭版本，分开检查触发与输出是否符合预期。
+- 对本分享的支持：同一任务做 Skill 开关对照，不能只凭 Skill 被调用就宣称设计偏好传递成功。
+
+**[E21] Anthropic｜Demystifying evals for AI agents**
+<https://www.anthropic.com/research/demystifying-evals-for-ai-agents>
+- 官方定义 task、trial、grader、trace 等评测概念；因同一任务的输出会波动，建议多次运行以取得更稳定的结果。
+- 对本分享的支持：保存多次独立运行和轨迹，不把单次生成当稳定结论。
+
+**[E22] Anthropic｜Improving frontend design through Skills**
+<https://claude.com/resources/articles/improving-frontend-design-through-skills>
+- Anthropic 展示以具体设计维度、主题示例和按需加载的 Skill 引导 Claude 前端产出，说明偏好示例可以成为复用上下文。
+- 边界：这是 Anthropic 对 Claude 前端设计的官方实践说明，不是跨模型、跨产品或飞书卡片的独立对照实验，也不能证明弱模型与强模型视觉质量相同。
+
+> **本分享结论边界：**上述官方材料支持清晰指令、工作流、Skill 复用和评测迭代；没有证明 Skill 会自动赋予审美，也没有证明较弱模型必然达到较强模型相同的视觉质量。后者要用固定任务、同一渲染条件和独立评审数据验证。
