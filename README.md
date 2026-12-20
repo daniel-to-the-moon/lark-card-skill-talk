@@ -46,6 +46,7 @@
 | [docs/media-components.md](docs/media-components.md) | 音视频、封面图片的真实素材绑定与生成方式 |
 | [docs/icon-library.md](docs/icon-library.md) | **怎样维护一个手绘图标库**：从参考图采集图标、按形状查重、按意思稳定召回、放进卡片能过校验，以及版权规则和实测记录 |
 | [docs/study-notes-themes.md](docs/study-notes-themes.md) | **「学习手记」六种主题**：海报和图标同一画风、颜色 token 对照、12 张卡的飞书电脑端截图；看板（「组件看板」）带人员头像和圆形数字角标；卡片 JSON 和画图脚本在 [samples/study-notes-themes/](samples/study-notes-themes/) |
+| [docs/talk-aesthetic-20min.md](docs/talk-aesthetic-20min.md) · [docs/qa-aesthetic-evaluation.md](docs/qa-aesthetic-evaluation.md) | **20 分钟审美分享稿与问答**：按 issue #40 三个维度写的独立新稿，以及仓库分享材料问题和美观度评测挑战问题的逐条回答；电脑端浅色截图在 [docs/images/aesthetic-2026-12-20/](docs/images/aesthetic-2026-12-20/) |
 
 ## 参与讨论的规则
 
