@@ -1,0 +1,351 @@
+{
+  "schema": "2.0",
+  "config": {
+    "compact_width": false,
+    "width_mode": "fill",
+    "summary": {
+      "content": "学习复盘示例：课程完成 68%，含四周趋势与本周任务"
+    },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        },
+        "warm_canvas": {
+          "light_mode": "rgba(244, 241, 236, 1)",
+          "dark_mode": "rgba(35, 33, 40, 1)"
+        },
+        "surface": {
+          "light_mode": "rgba(255, 255, 255, 1)",
+          "dark_mode": "rgba(46, 43, 52, 1)"
+        },
+        "cream_surface": {
+          "light_mode": "rgba(255, 249, 229, 1)",
+          "dark_mode": "rgba(75, 67, 45, 1)"
+        },
+        "lavender_surface": {
+          "light_mode": "rgba(246, 242, 255, 1)",
+          "dark_mode": "rgba(62, 56, 79, 1)"
+        },
+        "surface_border": {
+          "light_mode": "rgba(226, 221, 215, 1)",
+          "dark_mode": "rgba(84, 79, 91, 1)"
+        },
+        "accent_purple": {
+          "light_mode": "rgba(105, 82, 168, 1)",
+          "dark_mode": "rgba(190, 167, 255, 1)"
+        },
+        "accent_cream": {
+          "light_mode": "rgba(122, 88, 18, 1)",
+          "dark_mode": "rgba(255, 213, 116, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**学习复盘 · Weekly Review**",
+          "text_align": "left"
+        },
+        "text_size": "heading",
+        "icon": {
+          "tag": "standard_icon",
+          "token": "education_outlined",
+          "color": "purple"
+        },
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='grey'>示例数据 · 用于 AI Card Skill presentation，不代表真实生产结果</font>",
+        "text_align": "left",
+        "text_size": "notation",
+        "margin": "4px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "background_style": "warm_canvas",
+        "direction": "vertical",
+        "horizontal_align": "left",
+        "vertical_spacing": "0px",
+        "padding": "0px 0px 20px 0px",
+        "margin": "20px 0px 0px 0px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "<font color='section_muted'>当前观察</font>",
+            "text_align": "left",
+            "text_size": "normal",
+            "margin": "0px 20px 0px 20px"
+          },
+          {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "background_style": "cream_surface",
+            "border_color": "surface_border",
+            "corner_radius": "8px",
+            "has_border": true,
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "margin": "8px 20px 0px 20px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**本周课程完成度为 68%**，已完成 17 of 25 lessons。",
+                "text_align": "left",
+                "text_size": "normal"
+              }
+            ]
+          },
+          {
+            "tag": "markdown",
+            "content": "<font color='section_muted'>核心指标</font>",
+            "text_align": "left",
+            "text_size": "normal",
+            "margin": "20px 20px 0px 20px"
+          },
+          {
+            "tag": "column_set",
+            "flex_mode": "stretch",
+            "horizontal_spacing": "8px",
+            "margin": "8px 20px 0px 20px",
+            "columns": [
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "background_style": "surface",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "8px",
+                "elements": [
+                  {
+                    "tag": "markdown",
+                    "content": "课程完成",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "**<font color='accent_purple'>68%</font>**",
+                    "text_align": "left",
+                    "text_size": "heading"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "17 of 25 lessons",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  }
+                ]
+              },
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "background_style": "surface",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "8px",
+                "elements": [
+                  {
+                    "tag": "markdown",
+                    "content": "笔记收集",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "**12**",
+                    "text_align": "left",
+                    "text_size": "heading"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "Notes collected",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  }
+                ]
+              },
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "background_style": "surface",
+                "padding": "12px 12px 12px 12px",
+                "direction": "vertical",
+                "vertical_spacing": "8px",
+                "elements": [
+                  {
+                    "tag": "markdown",
+                    "content": "待复习问题",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "**<font color='accent_cream'>4</font>**",
+                    "text_align": "left",
+                    "text_size": "heading"
+                  },
+                  {
+                    "tag": "markdown",
+                    "content": "Questions to review",
+                    "text_align": "left",
+                    "text_size": "notation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "markdown",
+            "content": "<font color='section_muted'>每周完成趋势</font>",
+            "text_align": "left",
+            "text_size": "normal",
+            "margin": "20px 20px 0px 20px"
+          },
+          {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "background_style": "surface",
+            "border_color": "surface_border",
+            "corner_radius": "8px",
+            "has_border": true,
+            "direction": "vertical",
+            "padding": "12px 12px 12px 12px",
+            "margin": "8px 20px 0px 20px",
+            "elements": [
+              {
+                "tag": "chart",
+                "color_theme": "primary",
+                "aspect_ratio": "2:1",
+                "height": "auto",
+                "chart_spec": {
+                  "type": "line",
+                  "background": "#F8F5FC",
+                  "color": ["#8B6FD3"],
+                  "data": {
+                    "values": [
+                      { "week": "Week 1", "completion": 31 },
+                      { "week": "Week 2", "completion": 45 },
+                      { "week": "Week 3", "completion": 56 },
+                      { "week": "Week 4", "completion": 68 }
+                    ]
+                  },
+                  "xField": "week",
+                  "yField": "completion",
+                  "line": {
+                    "style": {
+                      "lineWidth": 3
+                    }
+                  },
+                  "point": {
+                    "visible": true,
+                    "style": {
+                      "fill": "#8B6FD3",
+                      "stroke": "#FFFFFF",
+                      "lineWidth": 2
+                    }
+                  },
+                  "label": {
+                    "visible": true,
+                    "style": {
+                      "fill": "#2A2630",
+                      "fontSize": 12
+                    }
+                  },
+                  "axes": [
+                    {
+                      "orient": "bottom",
+                      "label": {
+                        "style": {
+                          "fill": "#6C6873"
+                        }
+                      },
+                      "domainLine": {
+                        "style": {
+                          "stroke": "#D9D3E3"
+                        }
+                      }
+                    },
+                    {
+                      "orient": "left",
+                      "title": {
+                        "visible": true,
+                        "text": "完成度 (%)",
+                        "style": {
+                          "fill": "#6C6873"
+                        }
+                      },
+                      "label": {
+                        "style": {
+                          "fill": "#6C6873"
+                        }
+                      },
+                      "grid": {
+                        "style": {
+                          "stroke": "#E5E0EB",
+                          "lineDash": [3, 3]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "tag": "collapsible_panel",
+            "expanded": true,
+            "background_color": "grey-50",
+            "border": {
+              "corner_radius": "8px"
+            },
+            "padding": "0px 16px 12px 16px",
+            "margin": "20px 20px 0px 20px",
+            "header": {
+              "title": {
+                "tag": "plain_text",
+                "content": "本周任务",
+                "text_align": "left"
+              },
+              "expanded_title": {
+                "tag": "plain_text",
+                "content": "收起本周任务",
+                "text_align": "left"
+              },
+              "icon": {
+                "tag": "standard_icon",
+                "token": "down_outlined",
+                "color": "grey"
+              },
+              "icon_position": "right",
+              "icon_expanded_angle": -180,
+              "padding": "8px 16px 8px 16px"
+            },
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**整理本周课堂笔记**  <font color='green'>done</font>  · 15 分钟\n**重做 4 道错题**  <font color='orange'>not done</font>  · 20 分钟",
+                "text_align": "left",
+                "text_size": "normal",
+                "margin": "8px 0px 0px 0px"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

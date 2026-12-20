@@ -1,0 +1,135 @@
+{
+  "schema": "2.0",
+  "config": {
+    "style": {
+      "text_size": {
+        "normal_v2": "normal",
+        "heading_v2": "heading",
+        "notation_v2": "notation"
+      }
+    }
+  },
+  "header": {
+    "title": {
+      "tag": "plain_text",
+      "content": "学习复盘 · Weekly Review"
+    },
+    "subtitle": {
+      "tag": "plain_text",
+      "content": "内部演示数据 · 非生产结果"
+    },
+    "template": "yellow"
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "background_style": "grey",
+    "elements": [
+      {
+        "tag": "markdown",
+        "content": "本周学习进度与待复习事项"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "none",
+        "horizontal_spacing": "small",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 2,
+            "background_style": "default",
+            "padding": "10px 10px 10px 10px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**68%**\n课程完成\n17 / 25 节"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "10px 10px 10px 10px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**12**\n笔记收集"
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "background_style": "default",
+            "padding": "10px 10px 10px 10px",
+            "elements": [
+              {
+                "tag": "markdown",
+                "content": "**4**\n待复习问题"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "**每周完成趋势**"
+      },
+      {
+        "tag": "chart",
+        "chart_spec": {
+          "type": "line",
+          "data": {
+            "values": [
+              {
+                "week": "Week 1",
+                "completion": 31
+              },
+              {
+                "week": "Week 2",
+                "completion": 45
+              },
+              {
+                "week": "Week 3",
+                "completion": 56
+              },
+              {
+                "week": "Week 4",
+                "completion": 68
+              }
+            ]
+          },
+          "xField": "week",
+          "yField": "completion"
+        }
+      },
+      {
+        "tag": "collapsible_panel",
+        "expanded": true,
+        "header": {
+          "title": {
+            "tag": "plain_text",
+            "content": "本周任务"
+          },
+          "vertical_align": "center",
+          "icon": {
+            "tag": "standard_icon",
+            "token": "down-small-ccm_outlined"
+          },
+          "icon_position": "right",
+          "icon_expanded_angle": 180
+        },
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "✅ 整理本周课堂笔记 · 已完成 · 15 分钟\n\n⬜ 重做 4 道错题 · 未完成 · 20 分钟"
+          }
+        ]
+      }
+    ]
+  }
+}

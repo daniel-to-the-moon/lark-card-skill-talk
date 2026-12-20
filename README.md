@@ -2,7 +2,7 @@
 
 一堂 40 分钟实操课，另留 15 分钟现场改稿。让助手从指定消息、两列数据和一套图片库取材，分别做出**折叠复盘、月活趋势、图文公告**。每次生成首稿后，试着只改一处。
 
-**从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [怎样教会 Agent 按设计师偏好做卡（6 分钟模块）](docs/agent-design-preferences.md)
+**从这里开始**　[三段视频作业与可复制提示词](docs/recording.md) · [40 分钟大纲](docs/outline.md) · [15 页讲稿](docs/rehearsal.md) · [怎样教会 Agent 按设计师偏好做卡（6 分钟模块）](docs/agent-design-preferences.md) · [Card Skill 开关实跑记录](evidence/runs/2026-12-20-card-skill-pilot/results.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。页面使用演示数据，无需飞书账号。
 

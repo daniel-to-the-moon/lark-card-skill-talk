@@ -1,0 +1,250 @@
+{
+  "schema": "redacted-codex-trace-summary-v1",
+  "event_count": 41,
+  "events": [
+    {
+      "event": "thread.started"
+    },
+    {
+      "event": "turn.started"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "error"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-routed-skill-reference",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "other-command",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "other-command",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "read-installed-skill-entry",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "other-command",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "other-command",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.started",
+      "item_type": "file_change",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "file_change",
+      "status": "completed"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "run-card-validator",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "run-card-validator",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "run-card-validator",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "run-card-validator",
+      "status": "completed",
+      "exit_code": 0
+    }
+  ]
+}

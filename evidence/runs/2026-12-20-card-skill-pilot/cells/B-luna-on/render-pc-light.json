@@ -1,0 +1,11 @@
+{
+  "schema_version": "create-theme-card/redacted-render-summary-v1",
+  "renderer": "@lark/card-preview@0.0.6",
+  "device": "pc",
+  "theme": "light",
+  "exit_code": 1,
+  "artifact_created": false,
+  "stdout": "",
+  "stderr": "- Reading User DSL input...\n- Converting User DSL to Card Entity...\nCard preview failed.\nfetch failed\n",
+  "error": "No PNG produced."
+}

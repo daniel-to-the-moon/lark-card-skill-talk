@@ -1,0 +1,84 @@
+{
+  "schema": "redacted-codex-trace-summary-v1",
+  "event_count": 15,
+  "events": [
+    {
+      "event": "thread.started"
+    },
+    {
+      "event": "turn.started"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "error"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "inspect-isolated-run-directory",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "inspect-isolated-run-directory",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.started",
+      "item_type": "file_change",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "file_change",
+      "status": "completed"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "item.started",
+      "item_type": "file_change",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "file_change",
+      "status": "completed"
+    },
+    {
+      "event": "item.started",
+      "item_type": "command_execution",
+      "command": "inspect-or-write-card-artifact",
+      "status": "in_progress"
+    },
+    {
+      "event": "item.completed",
+      "item_type": "command_execution",
+      "command": "inspect-or-write-card-artifact",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "event": "item.completed",
+      "item_type": "agent_message"
+    },
+    {
+      "event": "turn.completed",
+      "usage": {
+        "input_tokens": 111986,
+        "cached_input_tokens": 85904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4876,
+        "reasoning_output_tokens": 2782
+      }
+    }
+  ]
+}

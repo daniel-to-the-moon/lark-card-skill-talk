@@ -1,0 +1,41 @@
+{
+  "schema": "card-skill-pilot-content-check-v1",
+  "results": [
+    {
+      "file": "evidence/runs/2026-12-20-card-skill-pilot/cells/A-luna-off/card.json",
+      "checks": {
+        "demo_data_labeled": true,
+        "completion_68_percent": true,
+        "lessons_17_of_25": true,
+        "notes_12": true,
+        "questions_4": true,
+        "task_notes_text": true,
+        "task_questions_text": true,
+        "task_durations": true,
+        "exact_four_point_chart": true,
+        "has_collapsible_panel": true,
+        "has_summary": false
+      },
+      "pass_count": 10,
+      "check_count": 11
+    },
+    {
+      "file": "evidence/runs/2026-12-20-card-skill-pilot/cells/B-luna-on/card.json",
+      "checks": {
+        "demo_data_labeled": true,
+        "completion_68_percent": true,
+        "lessons_17_of_25": true,
+        "notes_12": true,
+        "questions_4": true,
+        "task_notes_text": true,
+        "task_questions_text": true,
+        "task_durations": true,
+        "exact_four_point_chart": true,
+        "has_collapsible_panel": true,
+        "has_summary": true
+      },
+      "pass_count": 11,
+      "check_count": 11
+    }
+  ]
+}
