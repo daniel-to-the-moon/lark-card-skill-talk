@@ -23,7 +23,7 @@
 
 | 项目 | 结果 |
 | :--- | :--- |
-| 校验器 | 仅统计包内 `validate_card.ts`。通过 2 次，校验失败 0 次。原始输出在 [`cobalt-syllabus/validate.log`](cobalt-syllabus/validate.log)。该结论只适用于本候选包 |
+| 校验器 | 仅统计包内 `validate_card.ts`，失败 0 次。分开计数：原模板预检通过 1 次，不计入交付卡片；生成后的卡片通过 2 次，分别是第一次卡片和最终卡片。交付卡片的原始输出在 [`cobalt-syllabus/validate.log`](cobalt-syllabus/validate.log)。原模板预检通过写在轨迹第 10 步，当时没有写入 `validate.log`。该结论只适用于本候选包 |
 | 预览失败 | 官方预览失败 1 次：`@lark/card-preview@0.0.6` 公共 npm 404。第一次离线预览失败 1 次：Markdown 标签被原样画出。第二次离线预览成功，但仍不是飞书截图 |
 | 真机验证 | 未执行。飞书电脑端、手机端、暗色都没测 |
 | 第一次卡片与最终卡片 | 不同。第一次见 [`cobalt-syllabus/card.first.json`](cobalt-syllabus/card.first.json)，最终见 [`cobalt-syllabus/card.json`](cobalt-syllabus/card.json) |

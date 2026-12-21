@@ -1,3 +1,5 @@
+说明：本文件只保存交付卡片的校验原始输出。原模板预检在 2026-12-21T13:20:39Z 通过，当时没有把原始输出写入本文件；该次通过不计入下面两次交付校验。
+
 ===== VALIDATE RUN 1 =====
 time: 2026-12-21T13:21:29Z
 command: npm exec --yes --package=tsx -- tsx .skills/create-theme-card/scripts/validate_card.ts card.json
