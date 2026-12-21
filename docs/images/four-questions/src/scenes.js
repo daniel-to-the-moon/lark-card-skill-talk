@@ -1,4 +1,4 @@
-/* 五张动图的画面。每一帧都是时间 t 的纯函数，画在 1200×675 的画布上。 */
+/* 七张动图的画面。每一帧都是时间 t 的纯函数，画在 1200×675 的画布上。 */
 'use strict';
 const FW=1200,FH=675,CJK='"Noto Sans CJK SC","Nimbus Sans",sans-serif',MONO='"DejaVu Sans Mono","Noto Sans CJK SC",monospace';
 const BG='#0B0C10',INK='#F5F5F2',DIM='#8D8F99',LIME='#CBE417',RED='#FF6B57',BLUE='#7CCDF5',LINE='#2A2C35';
@@ -147,7 +147,33 @@ function s6(t){base();const X0=170,XL=560,Y0=196,LH=94,rs=1-seg(t,12.1,12.4);
     ctx.restore();});
   const q=seg(t,9.9,10.3)*rs;T(t<9.9?'步骤取自 night-bento 轨迹，只表示先后，不表示时长':'最后是人看飞书截图时发现的',50,628,t<9.9?20:32,t<9.9?DIM:RED,{w:t<9.9?500:700,a:t<9.9?1:q});
 }
-const SCENES={'q1-theme':[s1,11.2],'q2-chart-styles':[s2,11.2],'q3-aesthetic-review':[s3,11.8],'q4-how-to-use':[t=>s4((t+9.2)%11),11],'q5-taste':[s5,10.6],'q6-agent-traces':[t=>s6((t+7.2)%12.6),12.6]};
+/* 7 哪些文件决定外观：同一份数据，七类文件依次起作用。示意卡，配色和规则取自仓库 */
+const LAY=[['写什么','content.md','结论提前，删掉没依据的目标',1.0],['怎么排','SKILL.md','分两栏，标题最大，间距统一',2.5],['穿什么','themes.json','套上颜色和圆角',4.0],['怎么画','chart.md','一行数字变成柱状图',5.3],['配什么图','make_cover.mjs','按同一组数字画封面',6.6],['你的偏好','notes.md','记得你喜欢奶黄色',7.9],['查一遍','validate_card.ts','不画任何东西，只决定能不能交',9.2]];
+function s7(t){base();const D7=12.6,rs=1-seg(t,12.1,12.45),k=LAY.map(l=>io(seg(t,l[3]+.25,l[3]+.95))*rs),[a,b,c,d,e,f]=k,act=LAY.findIndex((l,i)=>t>=l[3]&&t<(i<6?LAY[i+1][3]:11.2));
+  H(['数据没变，','卡片怎么变好看了？'],50,88,42,t,-1,8.9);H(['前六类决定长什么样，','最后一类只负责拦。'],50,88,42,t,9.15,12.1);
+  LAY.forEach((l,i)=>{const y=186+i*64,on=i===act,dn=k[i]>.5;rr(50,y,570,56,12,on?'#262833':'#13141A');if(on)rr(50,y,6,56,3,i===6?BLUE:LIME);
+    T(l[0],74,y+37,24,on||dn?INK:DIM);T(on?l[2]:l[1],602,y+36,on?20:19,on?(i===6?BLUE:LIME):DIM,on?{w:500,al:'right'}:{f:MONO,w:400,al:'right'});});
+  const X=706,Y=40,W=440,HH=596,ink=mixc('#33343A','#0E0E0E',c),sub=mixc('#33343A','#5E5E5A',b),pn=mixc('#FFFFFF','#FFFFFF',c),fill=mixc('#CBE417','#F5DC69',f),mute=mixc('#8EA015','#C9AE3A',f),r=lerp(0,16,c),L=(p,q,z)=>lerp(p,q,z);
+  rr(X,Y,W,HH,lerp(6,24,c),mixc('#FFFFFF','#F4F4F2',c));ctx.save();ctx.translate(X,Y);
+  // 结论：先出现在最前，再放大
+  T('比上周多学 40 分钟',24,L(44,56,b),L(19,32,b),ink,{a:a,w:b>.5?700:500});
+  // 重复的说法和编造的目标被删掉
+  const go=1-a;if(go>0){[['学习时长 240 分钟',44],['本周共学习 240 分钟',84],['学习目标 240 / 240',124]].forEach(([s,y],i)=>{T(s,24,y,19,'#33343A',{a:go,w:500});if(i&&a>0){ctx.save();ctx.globalAlpha=Math.min(1,go*2);ctx.fillStyle=RED;ctx.fillRect(22,y-8,210*Math.min(1,a*2.5),3);ctx.restore();}});}
+  const cvh=e*140,py=L(66,104,b)+cvh+e*14;
+  if(e>0){ctx.save();ctx.globalAlpha=Math.min(1,e*2);ctx.beginPath();ctx.roundRect(16,104,W-32,cvh,r);ctx.clip();ctx.fillStyle=fill;ctx.fillRect(16,104,W-32,cvh);const st=(W-82)/7;WK.forEach((v,i)=>{const q=out(c01(e*1.6-i*.08)),h=Math.max(4,v/61*104*q);rr(41+st*(i+.5)-13,104+cvh-16-h,26,h,5,i===4?'#0E0E0E':mute);});ctx.restore();}
+  // 两块数据：竖排文字变成两栏
+  [['学习时长','240 分钟','上周 200 分钟'],['课程进度','72%','25 节完成 18 节']].forEach((m,i)=>{const x=L(16,i?W/2+5:16,b),y=L(py+i*96+(1-a)*78,py,b),w=L(W-32,W/2-21,b);if(b>0){ctx.save();ctx.globalAlpha=b;rr(x,y,w,112,r,pn);if(c<1){ctx.globalAlpha=b*(1-c);ctx.strokeStyle='#D0D1D6';ctx.lineWidth=1.5;ctx.stroke();}ctx.restore();}
+    const ix=x+L(8,16,b);T(m[0],ix,y+L(20,31,b),L(19,17,b),sub,{w:500});T(m[1],ix,y+L(48,72,b),L(19,34,b),ink,{w:b>.5?700:500});T(m[2],ix,y+L(76,98,b),L(19,15,b),sub,{w:500});});
+  // 每天的分钟数：一行字变成图
+  const cy=L(py+(1-a)*78+212,py+124,b),ch=L(150,176,d);if(b>0){ctx.save();ctx.globalAlpha=b;rr(16,cy,W-32,L(84,ch,d),r,pn);if(c<1){ctx.globalAlpha=b*(1-c);ctx.strokeStyle='#D0D1D6';ctx.lineWidth=1.5;ctx.stroke();}ctx.restore();}
+  T('每天学习分钟数',L(24,32,b),cy+L(20,31,b),L(19,17,b),sub,{w:500});T('42、35、50、28、61、0、24',L(24,32,b),cy+L(48,62,b),19,ink,{w:500,a:1-d*2});
+  if(d>0){const st=(W-64)/7;WK.forEach((v,i)=>{const q=out(c01(d*1.6-i*.08)),h=Math.max(3,v/61*92*q);rr(32+st*(i+.5)-14,cy+146-h,28,h,Math.min(6,h/2),i===4?'#0E0E0E':fill);T('一二三四五六日'[i],32+st*(i+.5),cy+167,14,sub,{al:'center',w:500,a:d});});}
+  ctx.restore();
+  // 检查：只扫过，不改画面
+  const p=seg(t,9.3,10.5);if(p>0&&p<1){ctx.fillStyle=BLUE;ctx.fillRect(X-14,Y+HH*p,W+28,4);ctx.save();ctx.globalAlpha=.1;ctx.fillRect(X,Y,W,HH*p);ctx.restore();}
+  const z=out(seg(t,10.5,10.9))*rs;if(z>0){ctx.save();ctx.globalAlpha=z;ctx.translate(X+W-14,Y+14);const s=back(z);ctx.scale(s,s);rr(-26,-26,52,52,26,BLUE);ctx.strokeStyle='#0B0C10';ctx.lineWidth=6;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(-11,1);ctx.lineTo(-3,10);ctx.lineTo(12,-9);ctx.stroke();ctx.restore();}
+}
+const SCENES={'q1-theme':[s1,11.2],'q2-chart-styles':[s2,11.2],'q3-aesthetic-review':[s3,11.8],'q4-how-to-use':[t=>s4((t+9.2)%11),11],'q5-taste':[s5,10.6],'q6-agent-traces':[t=>s6((t+7.2)%12.6),12.6],'q7-rule-files':[t=>s7((t+10.95)%12.6),12.6]};
 const DEL=7; // 每帧 0.07 秒
 async function still(name,times,w){const h=Math.round(w*FH/FW),c=document.createElement('canvas'),n=times.length;c.width=w*3;c.height=h*Math.ceil(n/3);const x=c.getContext('2d');times.forEach((t,i)=>{SCENES[name][0](t);x.drawImage(cv,(i%3)*w,Math.floor(i/3)*h,w,h);});return c.toDataURL('image/jpeg',.9).split(',')[1];}
 async function gif(name){const [f,dur]=SCENES[name],n=Math.round(dur*100/DEL),S=[];

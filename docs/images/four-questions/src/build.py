@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""重新生成六张动图。只需要 Python 3 和 Firefox。
+"""重新生成七张动图。只需要 Python 3 和 Firefox。
   python3 build.py                     全部重画
   python3 build.py q1-theme q5-taste   只重画指定的
   python3 build.py --still q1-theme out.jpg 0 1.5 3   导出几个时刻拼成一张检查图
@@ -17,6 +17,6 @@ try:
     if a and a[0]=="--still":
         for k in range(0,1):open(a[2],"wb").write(base64.b64decode(b.call("still(arguments[0],arguments[1],640)",[a[1],[float(x) for x in a[3:]]])))
     else:
-        for n in a or ["q1-theme","q2-chart-styles","q3-aesthetic-review","q4-how-to-use","q5-taste","q6-agent-traces"]:
+        for n in a or ["q1-theme","q2-chart-styles","q3-aesthetic-review","q4-how-to-use","q5-taste","q6-agent-traces","q7-rule-files"]:
             t=time.time();d=base64.b64decode(b.call("gif(arguments[0])",[n]));open(os.path.join(H,"..",n+".gif"),"wb").write(d);print(n,len(d)//1024,"KB",round(time.time()-t),"s",flush=True)
 finally:b.close();shutil.rmtree(W,ignore_errors=True)
