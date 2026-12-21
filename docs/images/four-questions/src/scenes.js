@@ -124,7 +124,30 @@ function s5(t){base();const cw=182,ch=104,gx=12,gy=12,pick=ix('cobalt-syllabus')
   const y=636;if(t<5||t>9.9){const a=t>9.9?out(seg(t,9.9,10.2)):1-seg(t,4.7,5);T(t<3.4||t>9.9?'20 位设计师评界面，会选同一个吗？':'一致性只有 0.25，满分是 1',FW/2,y,42,t<3.4||t>9.9?INK:LIME,{al:'center',a});if(t<9)T('圆点为示意；数据来自 arXiv 2511.20513',FW/2,663,17,DIM,{al:'center',w:500,a});}
   if(t>=5.6&&t<9.7){H(['好看没有','标准答案。'],56,220,58,t,5.7,9.2);H(['但你可以教会 AI','你的那一份。'],56,420,50,t,6.7,9.2,LIME);}
 }
-const SCENES={'q1-theme':[s1,11.2],'q2-chart-styles':[s2,11.2],'q3-aesthetic-review':[s3,11.8],'q4-how-to-use':[t=>s4((t+9.2)%11),11],'q5-taste':[s5,10.6]};
+/* 6 延伸：四个 AI 的行动轨迹。步骤取自 T10 的 night-bento 记录，间距只表示先后，不表示时长 */
+const RUN=[
+  {n:'Claude',c:'#F2A77C',v:['ok'],fix:'柱子在深底上看不清，换成亮蓝'},
+  {n:'GPT',c:'#9BE3B4',v:['no','no','ok'],fix:null},
+  {n:'Grok',c:'#7CCDF5',v:['ok'],fix:'没有目标，删掉 240/240 满格'},
+  {n:'Muse',c:'#F2A7C3',v:['no','ok'],fix:'图表底色和面板对不上，改成一致'}];
+function s6(t){base();const X0=170,XL=560,Y0=196,LH=94,rs=1-seg(t,12.1,12.4);
+  H(['同一道题，四个 AI 各走各的路'],50,92,46,t,-1,3.9);H(['真正改好内容，是在校验通过之后'],50,92,46,t,4.2,8);H(['可是没有一个换掉封面上的模板名'],50,92,46,t,8.3,12.1);
+  T('写首稿',X0,158,19,DIM,{w:500});T('跑校验',300,158,19,DIM,{w:500});T('通过之后又改了什么',XL+34,158,19,t>4.2&&t<8?LIME:DIM,{w:500});
+  const g=out(seg(t,4.1,4.9))*rs;ctx.fillStyle=mixc('#2A2C35',LIME,g);ctx.fillRect(XL-1,176,3,398);if(g>0){ctx.save();ctx.globalAlpha=g*.07*(1-seg(t,8,8.6)*.6);ctx.fillStyle=LIME;ctx.fillRect(XL+2,176,FW-XL-52,398);ctx.restore();}
+  RUN.forEach((r,i)=>{const y=Y0+i*LH+34,d=i*.12,al=rs;ctx.save();ctx.globalAlpha=al;T(r.n,50,y+9,27,r.c);
+    ctx.fillStyle='#23252F';ctx.fillRect(X0,y-2,XL-X0,4);
+    const steps=[X0+26,...r.v.map((_,k)=>316+k*92)],end=r.v.length-1;let head=X0;const at=k=>.5+d+k*.75;
+    steps.forEach((x,k)=>{const q=io(seg(t,at(k)-.4,at(k)));if(q>0)head=lerp(k?steps[k-1]:X0,x,q);});const toL=io(seg(t,at(steps.length-1)+.25,at(steps.length-1)+.7));if(toL>0)head=lerp(steps[steps.length-1],XL,toL);
+    ctx.fillStyle=r.c;ctx.fillRect(X0,y-2,head-X0,4);
+    steps.forEach((x,k)=>{const q=seg(t,at(k)-.05,at(k)+.3);if(q<=0)return;const z=back(q),v=k?r.v[k-1]:null;ctx.save();ctx.translate(x,y);ctx.scale(z,z);if(!v){rr(-15,-19,30,38,6,INK);ctx.fillStyle='#9A9CA6';ctx.fillRect(-8,-10,16,3);ctx.fillRect(-8,-3,16,3);ctx.fillRect(-8,4,10,3);}
+      else{rr(-20,-20,40,40,20,v==='ok'?LIME:RED);ctx.strokeStyle='#0B0C10';ctx.lineWidth=5;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();if(v==='ok'){ctx.moveTo(-9,1);ctx.lineTo(-3,8);ctx.lineTo(10,-7);}else{ctx.moveTo(-7,-7);ctx.lineTo(7,7);ctx.moveTo(7,-7);ctx.lineTo(-7,7);}ctx.stroke();}ctx.restore();});
+    const a=4.6+i*.55,k=out(seg(t,a,a+.5));if(k>0){ctx.save();ctx.globalAlpha=al*k;const w=430;if(r.fix){rr(XL+24+(1-k)*40,y-30,w,60,14,'#23252F');rr(XL+24+(1-k)*40,y-30,6,60,3,r.c);T(r.fix,XL+48+(1-k)*40,y+9,24,INK,{w:700});}else T('没有再改，直接交付',XL+48+(1-k)*40,y+9,24,DIM,{w:500});ctx.restore();}
+    const e=out(seg(t,8.5+i*.12,9+i*.12));if(e>0){ctx.save();ctx.globalAlpha=al*e;const X=1026;rr(X,y-30,124,60,8,'#F6EB94');ctx.save();ctx.beginPath();ctx.roundRect(X,y-30,124,60,8);ctx.clip();ctx.strokeStyle='#7CCDF5';ctx.lineWidth=2;for(let j=0;j<6;j++){ctx.beginPath();ctx.arc(X+124,y+30,12+j*10,0,7);ctx.stroke();}ctx.restore();T('Night',X+9,y+2,20,'#111',{f:'"Nimbus Sans",sans-serif'});T('Bento',X+9,y+22,20,'#111',{f:'"Nimbus Sans",sans-serif'});
+      const z=out(seg(t,9.5,9.9));if(z>0){ctx.globalAlpha=al*z;ctx.strokeStyle=RED;ctx.lineWidth=4;const pd=4+(1-z)*16;ctx.beginPath();ctx.roundRect(X-pd,y-30-pd,124+pd*2,60+pd*2,12);ctx.stroke();}ctx.restore();}
+    ctx.restore();});
+  const q=seg(t,9.9,10.3)*rs;T(t<9.9?'步骤取自 night-bento 轨迹，只表示先后，不表示时长':'最后是人看飞书截图时发现的',50,628,t<9.9?20:32,t<9.9?DIM:RED,{w:t<9.9?500:700,a:t<9.9?1:q});
+}
+const SCENES={'q1-theme':[s1,11.2],'q2-chart-styles':[s2,11.2],'q3-aesthetic-review':[s3,11.8],'q4-how-to-use':[t=>s4((t+9.2)%11),11],'q5-taste':[s5,10.6],'q6-agent-traces':[t=>s6((t+7.2)%12.6),12.6]};
 const DEL=7; // 每帧 0.07 秒
 async function still(name,times,w){const h=Math.round(w*FH/FW),c=document.createElement('canvas'),n=times.length;c.width=w*3;c.height=h*Math.ceil(n/3);const x=c.getContext('2d');times.forEach((t,i)=>{SCENES[name][0](t);x.drawImage(cv,(i%3)*w,Math.floor(i/3)*h,w,h);});return c.toDataURL('image/jpeg',.9).split(',')[1];}
 async function gif(name){const [f,dur]=SCENES[name],n=Math.round(dur*100/DEL),S=[];
