@@ -24,7 +24,7 @@
 | `<主题>.json` | 卡片 JSON（飞书卡片 2.0），图片和人员是占位符 |
 | `art/<主题>.png` | 封面，1540×580 |
 | `art/<主题>-icon-<位置>.png` | 图标位配图，256×256 |
-| [make-cover.mjs](make-cover.mjs) | 封面生成器：按卡片数据画封面，或重画 30 套无字封面；只需要 Node |
+| [make-cover.mjs](make-cover.mjs) | 封面生成器：画同风格的主题海报、按卡片数据画封面，或重画 30 套无字封面；只需要 Node |
 | [themes.json](themes.json) | 30 套主题的顺序、名称、19 个颜色值、圆角、封面用色（`fillHex`、`lineHex`）和封面纹样（`motif`） |
 
 ## 占位符
@@ -53,16 +53,18 @@
 
 ### 换成和内容有关的封面
 
-`art/` 里的封面只是无字纹样。生成内容卡时，先看有没有能画的数据，图形要对应卡片里的数字：
+`art/` 里的封面只是无字纹样。生成内容卡时，先看正文有没有图表。正文已经画过的数据，封面不再重复，改用同风格的主题海报；正文没画，才用封面来画。图形都要对应卡片里的数字：
 
 ```bash
+# 主题海报：钟面指向 4 点（240 分钟），旁边是一本书；也可以只写 book
+node make-cover.mjs poster --items clock:4,book --theme swiss-lime --out cover.png
 # 每天的数值：7 根柱子，最高的一根用强调色
 node make-cover.mjs bars --values 42,35,50,28,61,0,24 --theme swiss-lime --out cover.png
 # 完成进度：25 道弧，点亮 18 道
 node make-cover.mjs arcs --done 18 --total 25 --theme night-bento --out cover.png
 ```
 
-没有合适的数据就用 `art/` 的纹样，或不放封面。标题写在卡片正文里，`alt` 写图里画了什么，两处都不写主题名。
+其他主题用 `art/` 的纹样，或不放封面。标题写在卡片正文里，`alt` 写图里画了什么，两处都不写主题名。
 
 `promo-video/` 的成片和更早的截图仍是带主题名的旧封面。
 

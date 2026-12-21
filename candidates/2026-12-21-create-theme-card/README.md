@@ -75,6 +75,6 @@ issue #46 曾把主题模板固定在提交 `6555602`。本包里的 `templates/
 | 项目 | 值 |
 | :--- | :--- |
 | 文件 | [`create-theme-card-iterated-20261221.zip`](create-theme-card-iterated-20261221.zip) |
-| 大小（字节） | `4098181` |
-| SHA-256 | `b4e82e6b96d19118a86951c80ed53ff2cf88c3288b24a71cb0ca9ced8d4e5bee` |
+| 大小（字节） | `4100484` |
+| SHA-256 | `cd9a2b365ccbb466d6c423581e91638a123999c347a1423ed8187e955f9e2064` |
 | 改动说明 | [docs/iterations/2026-12-21-create-theme-card.md](../../docs/iterations/2026-12-21-create-theme-card.md) |
