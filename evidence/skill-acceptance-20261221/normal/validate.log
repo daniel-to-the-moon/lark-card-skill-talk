@@ -1,0 +1,6 @@
+=== 第 1 次校验：card.first.json 2026-12-21 15:36:53
+错误：path=$.body.elements[1].elements[0].content property=content keyword=houseRule/markdownFontEmphasisOrder message=Markdown 加粗标记必须包在 font 标签外层；使用 **<font color='...'>文字</font>**，不要使用 <font>**文字**</font>，避免客户端露出标签或丢失样式
+exit=1
+=== 第 2 次校验：card.json 2026-12-21 15:37:04
+通过：有效的 card 互动卡片 JSON
+exit=0

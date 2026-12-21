@@ -1,0 +1,6 @@
+=== 1: card.first.json
+通过：有效的 card 互动卡片 JSON
+exit=0
+=== 2: card.json
+通过：有效的 card 互动卡片 JSON
+exit=0
