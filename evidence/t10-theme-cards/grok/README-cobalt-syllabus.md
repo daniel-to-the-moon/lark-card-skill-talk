@@ -14,6 +14,8 @@
 - 模板：包内 `templates/board-themes-30/cobalt-syllabus.json` 与 `themes.json`
 - 模板来源提交：`f4109e584906e4a91e3cc37c87ba1f741e486462`
 - 未使用 issue 正文原先固定的 `6555602`。维护者要求改用当前 main 最新模板包，包内 By subject 已是分栏拼表
+- 授权依据：本轮任务要求使用候选包 `create-theme-card-templates-20261221` 和包内 `f4109e5` 模板，不要改用 `6555602`
+- 适用范围：本记录只覆盖该候选包和 `f4109e5` 模板。它不能代表基线提交 `6555602`，也不能把这里的校验结论计入基线结论
 - 工作目录放入了包内 `templates/`，因此提示词里的相对路径可以直接读取
 - 轨迹为事后整理，见 [`cobalt-syllabus/trace.md`](cobalt-syllabus/trace.md)
 
@@ -21,7 +23,9 @@
 
 | 项目 | 结果 |
 | :--- | :--- |
-| 校验器 | 通过。第一次写出后通过 1 次，返工后再通过 1 次。失败 0 次。原始输出在 [`cobalt-syllabus/validate.log`](cobalt-syllabus/validate.log) |
+| 校验器 | 仅统计包内 `validate_card.ts`。通过 2 次，校验失败 0 次。原始输出在 [`cobalt-syllabus/validate.log`](cobalt-syllabus/validate.log)。该结论只适用于本候选包 |
+| 预览失败 | 官方预览失败 1 次：`@lark/card-preview@0.0.6` 公共 npm 404。第一次离线预览失败 1 次：Markdown 标签被原样画出。第二次离线预览成功，但仍不是飞书截图 |
+| 真机验证 | 未执行。飞书电脑端、手机端、暗色都没测 |
 | 第一次卡片与最终卡片 | 不同。第一次见 [`cobalt-syllabus/card.first.json`](cobalt-syllabus/card.first.json)，最终见 [`cobalt-syllabus/card.json`](cobalt-syllabus/card.json) |
 | 数字 | 本周 240 分钟，比上周多 20%，课程完成 72%，还剩 7 节，练习正确率 80% |
 | 英文示例 | 卡片可见文案已换成中文。封面图本身仍印有主题名 Cobalt Syllabus，这是模板封面，不是示例正文 |
@@ -31,6 +35,20 @@
 | 真实效果 | **未验证样例。** 校验器通过和离线预览都不能证明飞书真实渲染、阅读顺序或人员/图片组件可用。本卡不纳入真实效果结论 |
 
 阅读顺序：打开后先看到封面和「本周结论」，再看到时长、课程、练习和每日数据，最后看到「下周计划」。这是按 Card JSON 结构和离线预览核对的，飞书端尚未实拍确认。
+
+## 独立核对记录
+
+完整卡片在 `card.first.json` 和 `card.json`，不以 PR 页面上被截断的差异为准。对这两份文件直接解析后的结果：
+
+| 核对项 | 第一次卡片 | 最终卡片 |
+| :--- | :--- | :--- |
+| 图片占位符 | `POSTER_cobalt-syllabus` 1 次；`ICON_cobalt-syllabus_megaphone` / `_stats` / `_progress` / `_quiz` 各 1 次 | 相同 |
+| 人员占位符 | `BIND_REQUIRED_member_1` 2 次，`_2` 3 次，`_3` 3 次 | 相同 |
+| 可见文案英文示例 | 无 | 无 |
+| 数字 | 含 240、+20%、72%、80%、还剩、7 | 相同 |
+| 阅读顺序 | 先出现「本周结论」，但中栏仍有「下周要做」，早于右栏部分数据 | 先出现「本周结论」，「下周计划」在可见文本末段；不再出现「下周要做」 |
+
+这些核对只证明 JSON 内容和离线结构，不证明飞书真实渲染。
 
 ## 没做到的部分
 
