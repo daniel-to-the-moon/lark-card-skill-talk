@@ -1,0 +1,158 @@
+{
+  "schema": "2.0",
+  "config": {
+    "width_mode": "fill",
+    "compact_width": false,
+    "update_multi": true,
+    "summary": {
+      "content": "学习周报：本周学习240分钟，较上周增加40分钟；课程完成18/25，练习答对16/20。"
+    },
+    "style": {
+      "color": {
+        "cus-0": {"light_mode": "#F4F4F2", "dark_mode": "#F4F4F2"},
+        "cus-1": {"light_mode": "#FFFFFF", "dark_mode": "#FFFFFF"},
+        "cus-2": {"light_mode": "#F1F1EF", "dark_mode": "#F1F1EF"},
+        "cus-3": {"light_mode": "#5E5E5A", "dark_mode": "#5E5E5A"},
+        "cus-4": {"light_mode": "#0E0E0E", "dark_mode": "#0E0E0E"},
+        "cus-5": {"light_mode": "#E8F49E", "dark_mode": "#E8F49E"},
+        "cus-6": {"light_mode": "#EDEDEA", "dark_mode": "#EDEDEA"},
+        "cus-7": {"light_mode": "#CBE417", "dark_mode": "#CBE417"},
+        "cus-8": {"light_mode": "#0E0E0E", "dark_mode": "#0E0E0E"},
+        "cus-9": {"light_mode": "#CBE417", "dark_mode": "#CBE417"},
+        "cus-10": {"light_mode": "#367F28", "dark_mode": "#367F28"},
+        "cus-11": {"light_mode": "#D23A24", "dark_mode": "#D23A24"},
+        "cus-12": {"light_mode": "#E2E2DE", "dark_mode": "#E2E2DE"},
+        "cus-13": {"light_mode": "#0E0E0E", "dark_mode": "#0E0E0E"},
+        "cus-14": {"light_mode": "#5E5E5A", "dark_mode": "#5E5E5A"},
+        "cus-15": {"light_mode": "#0E0E0E", "dark_mode": "#0E0E0E"},
+        "section_muted": {"light_mode": "rgba(143, 149, 158, 1)", "dark_mode": "rgba(168, 173, 181, 1)"}
+      },
+      "text_size": {
+        "cus-12": {"default": "heading-2", "pc": "heading-2", "mobile": "heading-1"},
+        "cus-13": {"default": "heading-3", "pc": "heading-3", "mobile": "heading-3"}
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "0px 0px 0px 0px",
+    "vertical_spacing": "0px",
+    "elements": [
+      {
+        "tag": "div",
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px",
+        "icon": {"tag": "standard_icon", "token": "wiki-book_outlined", "color": "cus-7"},
+        "text": {"tag": "lark_md", "content": "**<font color='cus-4'>学习周报</font>**", "text_align": "left"}
+      },
+      {
+        "tag": "img",
+        "img_key": "POSTER_swiss-lime",
+        "alt": {"tag": "plain_text", "content": "Swiss Lime 封面配图", "text_align": "left"},
+        "preview": true,
+        "transparent": false,
+        "scale_type": "crop_top",
+        "size": "77:29",
+        "corner_radius": "0px",
+        "margin": "12px 20px 0px 20px"
+      },
+      {
+        "tag": "markdown",
+        "text_size": "normal",
+        "text_align": "left",
+        "margin": "12px 20px 0px 20px",
+        "content": "**<font color='cus-4'>本周结论：学习投入上升，课程与练习均有推进。</font>**\n<font color='cus-3'>本周学习 240 分钟，较上周多 40 分钟（+20%）；课程完成 18/25，练习答对 16/20。</font>"
+      },
+      {
+        "tag": "markdown",
+        "text_size": "normal",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "content": "<font color='section_muted'>本周数据</font>"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "8px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-2",
+            "elements": [
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "本周学习"},
+              {"tag": "markdown", "text_size": "heading", "text_align": "left", "content": "**<font color='cus-10'>240 分钟</font>**"},
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "上周 200 分钟，增加 40 分钟（+20%）"}
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-2",
+            "elements": [
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "课程进度"},
+              {"tag": "markdown", "text_size": "heading", "text_align": "left", "content": "**<font color='cus-4'>18 / 25</font>**"},
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "已完成 18 节，共 25 节"}
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "padding": "12px 12px 12px 12px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-2",
+            "elements": [
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "练习正确率"},
+              {"tag": "markdown", "text_size": "heading", "text_align": "left", "content": "**<font color='cus-10'>16 / 20</font>**"},
+              {"tag": "markdown", "text_size": "notation", "text_align": "left", "content": "答对 16 题，正确率 80%"}
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "text_size": "normal",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "content": "<font color='section_muted'>每日学习时长</font>"
+      },
+      {
+        "tag": "markdown",
+        "text_size": "normal",
+        "text_align": "left",
+        "margin": "8px 20px 0px 20px",
+        "content": "周一 42 分钟\n周二 35 分钟\n周三 50 分钟\n周四 28 分钟\n周五 61 分钟\n周六 0 分钟\n周日 24 分钟"
+      },
+      {
+        "tag": "markdown",
+        "text_size": "normal",
+        "text_align": "left",
+        "margin": "20px 20px 0px 20px",
+        "content": "<font color='section_muted'>下周要做</font>"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "horizontal",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-5",
+        "corner_radius": "0px",
+        "margin": "8px 20px 20px 20px",
+        "elements": [
+          {"tag": "img", "img_key": "ICON_swiss-lime_progress", "alt": {"tag": "plain_text", "content": "学习进度配图", "text_align": "left"}, "preview": false, "transparent": false, "scale_type": "crop_center", "size": "52px 52px", "corner_radius": "0px"},
+          {"tag": "markdown", "text_size": "normal", "text_align": "left", "content": "复习错题 4 道\n完成第 19～21 节"}
+        ]
+      }
+    ]
+  }
+}

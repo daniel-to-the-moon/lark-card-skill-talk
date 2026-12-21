@@ -1,0 +1,20 @@
+错误：path=$.body.elements[0].elements[0] property=- keyword=houseRule/plainSectionHeadingMarkdown message=正文小节标题统一使用 section_muted 且不加粗的 markdown；只有 body.elements[0] 的 Header 主标题保留带 standard_icon 的 heading div、原字号与加粗
+错误：path=$.body.elements[1] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
+错误：path=$.body.elements[2].columns[0].elements property=elements keyword=houseRule/columnSurfaceOwnership message=分栏 surface 必须由 column 自身承载：把展示型 interactive_container 的背景与 padding 移到 column，并把其内容提升为 column 的直接 elements；不要用无行为容器形成重复或代理背景、边框、圆角和填充
+错误：path=$.body.elements[2].columns[1].elements property=elements keyword=houseRule/columnSurfaceOwnership message=分栏 surface 必须由 column 自身承载：把展示型 interactive_container 的背景与 padding 移到 column，并把其内容提升为 column 的直接 elements；不要用无行为容器形成重复或代理背景、边框、圆角和填充
+错误：path=$.body.elements[2].columns[2].elements property=elements keyword=houseRule/columnSurfaceOwnership message=分栏 surface 必须由 column 自身承载：把展示型 interactive_container 的背景与 padding 移到 column，并把其内容提升为 column 的直接 elements；不要用无行为容器形成重复或代理背景、边框、圆角和填充
+错误：path=$.body.elements[5] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
+
+错误：path=$.body.elements[4].columns[0].corner_radius property=corner_radius keyword=additionalProperties schemaPath=#/$def/Column/additionalProperties message=不允许出现额外属性 corner_radius
+错误：path=$.body.elements[4].columns[1].corner_radius property=corner_radius keyword=additionalProperties schemaPath=#/$def/Column/additionalProperties message=不允许出现额外属性 corner_radius
+错误：path=$.body.elements[4].columns[2].corner_radius property=corner_radius keyword=additionalProperties schemaPath=#/$def/Column/additionalProperties message=不允许出现额外属性 corner_radius
+
+通过：有效的 card 互动卡片 JSON
+
+--- 外层复核：占位符源、绑定后源、额外编译后检查 ---
+通过：有效的 card 互动卡片 JSON
+通过：有效的 card 互动卡片 JSON
+
+编译后额外对照校验：1
+错误：path=$.body.elements[3] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
+错误：path=$.body.elements[7] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
