@@ -19,4 +19,4 @@
 
 只换日期、数值、标题、折叠状态或强调色时，直接改对应字段。主题模块之外的表单换肤、任意叠放、播放回调和真实评分未实现。不要将“本模板没有”说成“飞书全部不支持”。用户要缺失能力时说明现有替代方案。
 
-Markdown、主题色、分栏拼表、元素上限和交互容器高度的跨端限制见 [markdown-theme-limits.md](../../../docs/markdown-theme-limits.md)。手机浅色全部未验证。
+Markdown、主题色、分栏拼表、元素上限和交互容器高度的跨端限制见 [markdown-theme-limits.md](../../../docs/markdown-theme-limits.md)。手机浅色已有验收卡截图；原生 `table`、`stretch` 竖排和交互容器移动端最小高度仍未验证或仅有仓库记录。

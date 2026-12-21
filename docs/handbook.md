@@ -8,7 +8,7 @@
 > - **按文档**：只读了官方文档，没有实际试过。
 >
 > 手机端和暗色模式只验证了一部分（2026-12-16）：「学习手记」有电脑暗色和手机暗色截图，能力探针卡和对照实验 T1 只有手机暗色实拍照片，手机浅色都没看。
-> Markdown 与主题配色的跨端局限（含 2026-12-21 手机暗色验收）见 [markdown-theme-limits.md](markdown-theme-limits.md)。**手机浅色全部仍未验证。**
+> Markdown 与主题配色的跨端局限（含 2026-12-21 手机暗色和手机浅色验收卡截图）见 [markdown-theme-limits.md](markdown-theme-limits.md)。手机浅色下已看到：白面板、Markdown 表格浅底深字但第三列被裁、标题和列表默认可读、分栏拼表三列完整、`hr` 是浅灰线、空分栏仍是粗条。原生 `table` 的手机浅色仍未验证。
 
 ## 0. 一页速览
 
@@ -297,7 +297,7 @@ Skill 内置 schema 与官方文档也有几处不一致（图表 `3:1` 比例�
 8. 选择类组件带 `behaviors`。
 9. 运行 `validate_card.ts` 通过。
 10. 运行 `compile_card_for_lark_send.mjs`，发送编译后的文件。
-11. 在 PC、手机、暗色三种情况下看过真实效果。对照 [markdown-theme-limits.md](markdown-theme-limits.md)：电脑浅色、电脑暗色、手机浅色、手机暗色；没截到的情况写「未验证」。手机浅色目前全部未验证。
+11. 在 PC、手机、暗色三种情况下看过真实效果。对照 [markdown-theme-limits.md](markdown-theme-limits.md)：电脑浅色、电脑暗色、手机浅色、手机暗色；没截到的情况写「未验证」。手机浅色已有验收卡截图，未拍到的项仍写未验证。
 12. 交互有效期 14 天（JSON 2.0），过期后按钮和选择器不可用。
 13. 整卡带 `tag` 的元素不超过 200。容器内的三列表不要指望 Markdown 表格在电脑暗色和手机暗色下都可读。
 
