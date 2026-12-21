@@ -10,13 +10,13 @@
 
 [![30 套主题宣传片：自动播放的无声预览，点击下载 1080p 有声版](templates/board-themes-30/promo-video/preview.webp)](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)
 
-*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。离线渲染，不是飞书截图，数据是模拟的。*
+*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒*
 
 **[⬇ 下载 1080p 有声成片（MP4，26 MB）](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)**
 
 [![飞书电脑端暗色实拍：组件看板主题卡片滚动浏览，自动播放的无声预览](docs/images/board-themes/feishu-pc-dark-themes-scroll-preview.webp)](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)
 
-*飞书电脑端暗色实拍，55.5 秒，无声，数据是模拟的。*
+*飞书电脑端暗色实拍，55.5 秒*
 
 **[⬇ 下载飞书电脑端暗色录屏（MP4，14 MB）](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)**
 
