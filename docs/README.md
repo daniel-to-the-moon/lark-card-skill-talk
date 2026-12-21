@@ -10,6 +10,7 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
+| [docs/details.md](details.md) | **完整的事实、依据和推演**：首页各章的展开内容 |
 | [docs/sharing.md](sharing.md) | **20 分钟分享文章（最新）**：四个问题、给同类岗位的启发、展望和参考资料；动图和生成脚本在 [docs/images/four-questions/](images/four-questions/) |
 | [docs/feature-talk.md](feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排、常见问题和素材状态 |
 | [docs/audience-review.md](audience-review.md) | **听众视角复盘**：听众最关心的 8 件事，讲稿答了没有、补了什么、还要维护者确认什么 |

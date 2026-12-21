@@ -95,7 +95,7 @@
 
 **前三关过了，也不代表好看。** 它们只能保证没有明显的错。最后那一关没有自动化，封面问题就是在那里被发现的。
 
-发现之后，我们改的不只是那张图，还给 Skill 加了规则和一个画封面的小工具：封面不写字，也不重复正文里已有的图表。人只需要指出一次，下次就有机会在前面拦住。这也是 Anthropic [Skill 编写指南](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)的建议：先找到真实的失败，再写规则，并让 AI「校验、修改、再校验」。
+发现之后，我们改的不只是那张图，还给 Skill 加了规则和一个画封面的小工具：封面不写主题名，也不重复正文里已有的图表。人只需要指出一次，下次就有机会在前面拦住。这也是 Anthropic [Skill 编写指南](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)的建议：先找到真实的失败，再写规则，并让 AI「校验、修改、再校验」。
 
 ## 四、个人怎样用好这个 Skill？
 
