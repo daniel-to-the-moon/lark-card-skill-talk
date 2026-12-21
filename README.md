@@ -1,5 +1,9 @@
 # 怎样让 AI 做出好看的东西：飞书卡片 Skill
 
+**[⬇ 下载完整 Skill 包（ZIP，4.8 MB）](candidates/2026-12-21-create-theme-card/create-theme-card-iterated-20261221.zip?raw=true)**
+
+<sub>包含卡片 Skill、30 套主题和学习手记模板，不含分享稿和讨论证据。解压后按 `PACKAGE.md` 安装，需要 Node 22.18 或以上。当前是候选版。</sub>
+
 我们让 AI 按「Night Bento」主题做一张学习周报卡片。校验全过，数字全对，封面上却写着两个大字：**Night Bento**。那是模板的名字，和内容毫无关系。
 
 机器能查对错，那好不好看、合不合适，该怎么办？
