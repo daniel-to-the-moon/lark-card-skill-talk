@@ -36,6 +36,7 @@
 | [docs/inspiration.md](docs/inspiration.md) | **灵感图**：dashboard、modern-minimal、custom-visual 三套主题的公开设计参考，每条写借鉴点、飞书能做到几成和对应提示词；只放链接不放原图 |
 | [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
 | [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
+| [docs/chart-customization.md](docs/chart-customization.md) | **图表样式总表**：图表每个部分能改什么、用哪个字段、有什么限制；20 项已在飞书电脑端明暗实拍，手机没测 |
 | [docs/handbook.md](docs/handbook.md) | **卡片 Skill 使用宣讲手册**：「学习手记」模板拆解、能生成的卡片类型、组件与可自定义属性、24 种布局、稳定输出的方法与检查清单 |
 | [docs/markdown-theme-limits.md](docs/markdown-theme-limits.md) | **Markdown 与主题配色的跨端局限**：电脑 / 手机 × 浅色 / 暗色；手机浅色已补验收卡截图，原生 table 等项仍未验证 |
 | [docs/restoration-report.md](docs/restoration-report.md) | **还原度实验报告**：50 个 Pinterest 卡片 UI 的两轮还原分数、能做到与做不到的视觉、有效提示词写法 |
