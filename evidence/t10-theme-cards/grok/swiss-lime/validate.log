@@ -1,0 +1,9 @@
+===== 2026-12-21T13:21:34Z 第一次写出的 card.first.json =====
+$ npm exec --yes --package=tsx -- tsx scripts/validate_card.ts card.first.json
+通过：有效的 card 互动卡片 JSON
+exit_code=0
+
+===== 2026-12-21T13:33:31Z 最终 card.json =====
+$ npm exec --yes --package=tsx -- tsx scripts/validate_card.ts card.json
+通过：有效的 card 互动卡片 JSON
+exit_code=0
