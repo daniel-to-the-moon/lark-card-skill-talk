@@ -528,10 +528,208 @@
             "content": "**<font color='cus-4'>By subject</font>**"
            },
            {
-            "tag": "markdown",
-            "text_size": "notation",
-            "text_align": "left",
-            "content": "| Subject | This week | Mistakes |\n| :--- | :--- | :--- |\n| Statistics | 94 min | 3 |\n| Marketing | 73 min | 1 |"
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "background_style": "cus-1",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "80px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "**<font color='cus-4'>Subject</font>**"
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>This week</font>**"
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "**<font color='cus-4'>Mistakes</font>**"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "hr"
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "background_style": "cus-1",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "80px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-4'>Statistics</font>",
+                "text_lines": 2
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-4'>94 min</font>",
+                    "text_lines": 2
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-4'>3</font>",
+                    "text_lines": 2
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "background_style": "cus-1",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "80px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-4'>Marketing</font>",
+                "text_lines": 2
+               }
+              ]
+             },
+             {
+              "tag": "column",
+              "width": "weighted",
+              "weight": 1,
+              "padding": "0px 0px 0px 0px",
+              "elements": [
+               {
+                "tag": "column_set",
+                "flex_mode": "none",
+                "horizontal_spacing": "8px",
+                "columns": [
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-4'>73 min</font>",
+                    "text_lines": 2
+                   }
+                  ]
+                 },
+                 {
+                  "tag": "column",
+                  "width": "64px",
+                  "padding": "0px 0px 0px 0px",
+                  "vertical_align": "center",
+                  "elements": [
+                   {
+                    "tag": "markdown",
+                    "text_size": "notation",
+                    "text_align": "left",
+                    "content": "<font color='cus-4'>1</font>",
+                    "text_lines": 2
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
            }
           ]
          }
@@ -1015,64 +1213,6 @@
           "behaviors": [],
           "width": "fill",
           "direction": "vertical",
-          "padding": "0px 0px 0px 0px",
-          "vertical_spacing": "0px",
-          "background_style": "cus-1",
-          "corner_radius": "0px",
-          "elements": [
-           {
-            "tag": "collapsible_panel",
-            "element_id": "variants",
-            "expanded": false,
-            "direction": "vertical",
-            "vertical_spacing": "8px",
-            "border": {
-             "color": "cus-1",
-             "corner_radius": "8px"
-            },
-            "padding": "12px 12px 12px 12px",
-            "header": {
-             "position": "top",
-             "width": "fill",
-             "vertical_align": "center",
-             "background_color": "cus-1",
-             "padding": "8px 12px 8px 12px",
-             "title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>Collapsible panel variants</font>**"
-             },
-             "expanded_title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>Hide notes</font>**"
-             },
-             "icon": {
-              "tag": "standard_icon",
-              "token": "down_outlined",
-              "color": "grey"
-             },
-             "icon_position": "right",
-             "icon_expanded_angle": -180
-            },
-            "elements": [
-             {
-              "tag": "markdown",
-              "text_size": "notation",
-              "text_align": "left",
-              "content": "<font color='cus-3'>This week’s plan opens by default. Expand “Check answers” for the questions and explanations. The quiz button is for display only.</font>"
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "tag": "interactive_container",
-          "behaviors": [],
-          "width": "fill",
-          "direction": "vertical",
           "padding": "16px 16px 16px 16px",
           "vertical_spacing": "4px",
           "background_style": "cus-7",
@@ -1380,52 +1520,6 @@
                 ]
                }
               ]
-             }
-            ]
-           },
-           {
-            "tag": "collapsible_panel",
-            "element_id": "dates",
-            "expanded": false,
-            "direction": "vertical",
-            "vertical_spacing": "8px",
-            "border": {
-             "color": "cus-7",
-             "corner_radius": "8px"
-            },
-            "padding": "12px 12px 12px 12px",
-            "header": {
-             "position": "top",
-             "width": "fill",
-             "vertical_align": "center",
-             "background_color": "cus-5",
-             "padding": "8px 12px 8px 12px",
-             "title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>View schedule</font>**"
-             },
-             "expanded_title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>View schedule</font>**"
-             },
-             "icon": {
-              "tag": "standard_icon",
-              "token": "down_outlined",
-              "color": "grey"
-             },
-             "icon_position": "right",
-             "icon_expanded_angle": -180
-            },
-            "elements": [
-             {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "<font color='cus-4'>May 16  14:00 – 15:30</font>\n<font color='cus-3'>Review Statistics at the library and bring 3 class notes.</font>"
              }
             ]
            }
@@ -1751,64 +1845,6 @@
                 ]
                }
               ]
-             }
-            ]
-           },
-           {
-            "tag": "collapsible_panel",
-            "element_id": "answers",
-            "expanded": false,
-            "direction": "vertical",
-            "vertical_spacing": "8px",
-            "border": {
-             "color": "cus-2",
-             "corner_radius": "8px"
-            },
-            "padding": "12px 12px 12px 12px",
-            "header": {
-             "position": "top",
-             "width": "fill",
-             "vertical_align": "center",
-             "background_color": "cus-1",
-             "padding": "8px 12px 8px 12px",
-             "title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>Check answers</font>**"
-             },
-             "expanded_title": {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>Check answers</font>**"
-             },
-             "icon": {
-              "tag": "standard_icon",
-              "token": "down_outlined",
-              "color": "grey"
-             },
-             "icon_position": "right",
-             "icon_expanded_angle": -180
-            },
-            "elements": [
-             {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>1 How do you highlight the midday peak?</font>**\n<font color='cus-3'>A Annotated line chart</font>\n<font color='cus-3'>B Pie chart of time share</font>\n<font color='cus-4'>1 A A line chart can mark the peak time.</font>"
-             },
-             {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>2 How do two columns stack on mobile?</font>**\n<font color='cus-3'>A Fixed side by side</font>\n<font color='cus-3'>B Responsive columns (stretch)</font>\n<font color='cus-4'>2 B The two columns stack in order on mobile.</font>"
-             },
-             {
-              "tag": "markdown",
-              "text_size": "normal",
-              "text_align": "left",
-              "content": "**<font color='cus-4'>3 Progress after 17 of 25 lessons?</font>**\n<font color='cus-3'>A 68%  B 81%</font>\n<font color='cus-4'>3 A 17 ÷ 25 = 68%.</font>"
              }
             ]
            },

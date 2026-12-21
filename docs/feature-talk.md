@@ -532,6 +532,7 @@ AI 收到这条提示后，把标题缩成「本周学习小结」，原句完�
 **局限**：
 
 - 第 4 轮修正后的版本在飞书电脑端浅色截了 6 套主题（Bauhaus Toy、Long Read、Velvet Night、Cobalt Syllabus、Ribbon Pastel、Butter Mission），其余 24 套只看了离线预览。手机端用户拍过修正前的照片，修正后**没测**；飞书暗色模式**没测**。
+- 2026-12-21 模板迭代：30 套「By subject」已从 Markdown 表格改成留在原面板里的分栏拼表，见 [templates/board-themes-30](../templates/board-themes-30/README.md) 和 [markdown-theme-limits.md](markdown-theme-limits.md)。上面第 3、4 轮记录保持原样。**手机浅色仍未验证。**
 - 4 套深色主题里，Recent practice 的人员姓名看不清（[§3.8](#38-案例积累素材优化组件)），模板没改。
 - 每套主题的浅色、暗色用同一组颜色，暗色模式下的效果不确定。
 - 「今日一句」的引号改成一级标题后，第 4 轮飞书电脑端截图里已经看到，显示正常。

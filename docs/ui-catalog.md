@@ -66,7 +66,8 @@
 | 指标卡 | “四个指标两两并排” | `column_set` + 每列三层 `markdown` | 〔S〕名称（notation）→ 数值（heading）→ 趋势（notation）；同组统一中性浅底 |
 | 图表 | “用折线图 / 饼图 / 柱状图展示……” | `chart`（VChart） | 〔官〕`aspect_ratio`：1:1 / 2:1 / 4:3 / 16:9；`chart_spec` 不能有 JS；单卡建议最多 5 个；移动端不支持部分 VChart 特性 |
 | 原生表格 | “用表格列出……” | `table` | 〔官〕只能放在卡片最外层，不能放进任何容器；单卡最多 5 个；最多 50 列；每页 1～10 行（默认 5）；列类型 text / lark_md / options / number / persons / date / markdown |
-| 容器内的表格 | “折叠区里放个表格” | `markdown` 里的表格语法 | 〔官〕每个 markdown 最多 4 个表格，每页显示 5 行，不能调列宽；〔S〕必须有表头、一律左对齐；〔测〕原生 `table` 放进折叠面板会被拦截 |
+| 容器内的表格 | “折叠区里放个表格” | `markdown` 里的表格语法 | 〔官〕每个 markdown 最多 4 个表格，每页显示 5 行，不能调列宽；〔S〕必须有表头、一律左对齐；〔测〕原生 `table` 放进折叠面板会被拦截。Markdown 表格底色和默认字色由客户端画，电脑暗色与手机暗色表现不同，见 [markdown-theme-limits.md](markdown-theme-limits.md) |
+| 容器内三列数据 | “窄栏里放三列统计” | 每层最多两列的嵌套 `column_set` | 留在原面板；三列及以上必须 `stretch`，窄屏会竖排。不要用原生 `table` 把表移出面板 |
 
 ## 6. 布局与容器
 
@@ -74,7 +75,7 @@
 | :--- | :--- | :--- | :--- |
 | 分栏 | “两列 / 三列并排” | `column_set` + `column` | 〔S〕`flex_mode`：none / flow / stretch / bisect / trisect；`weight` 1～5；普通内容列一律等宽；三列以上必须 `stretch`（手机堆叠） |
 | 一行四列 | “四个指标排成一行” | — | 〔测〕周报指标改成一行四列被拦截（规则 `workSummarySemanticColumnOwnership`）；〔S〕四步流程要求 2×2，Skill 回归测试里也有“四列文字分栏仍被禁止”一项 |
-| 卡片中的卡片 | “每个任务一个浅灰块” | `interactive_container` | 〔S〕只有真实可点击或承载核心业务内容时使用，不为装饰边框使用 |
+| 卡片中的卡片 | “每个任务一个浅灰块” | `interactive_container` | 〔S〕只有真实可点击或承载核心业务内容时使用，不为装饰边框使用。Skill 校验高度只能 `auto`，不能写像素高度；仓库没有移动端最小高度测量值 |
 | 折叠 | “细节折叠，默认收起” | `collapsible_panel` | 〔S〕箭头、圆角、内边距固定；验收需要的事实不能只放在折叠区 |
 | 间距 | “松一点 / 紧一点” | `margin` / `padding` / `*_spacing` | 〔官〕`margin` -99～99px；〔S〕`padding` 只能取 0/4/8/12/16/20/24/32px，`horizontal_spacing` 只能取 8/12/16/24px |
 

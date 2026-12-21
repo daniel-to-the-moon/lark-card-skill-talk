@@ -160,6 +160,7 @@ lark-cli im +messages-send --as user --chat-id <测试群> --msg-type interactiv
 | 5 | 折叠面板 | 请求里说要逐条核查的，打开卡片时就是展开的 |
 | 6 | 图表 | 折线、环图显示完整，窄窗不溢出 |
 | 7 | 按钮 | 点开是请求里给的链接 |
+| 8 | Markdown / 主题色 | 对照 [markdown-theme-limits.md](markdown-theme-limits.md)。手机浅色没截就写未验证，不要写成已通过 |
 
 ### 2.6 怎么记录
 
