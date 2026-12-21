@@ -30,6 +30,14 @@ def _avcc(desc):
     pps = []
     for _ in range(npps):
         n = struct.unpack('>H', desc[pos:pos + 2])[0]; pps.append(desc[pos + 2:pos + 2 + n]); pos += 2 + n
+    # Firefox's WebCodecs encoder can repeat the NAL header byte (67 67 64 .. / 68 68 ..). Players that
+    # configure the decoder from avcC then find no usable picture and play the sound only.
+    head = bytes([profile, compat, level])
+    if any(s[1:4] != head and s[0] == s[1] and s[2:5] == head for s in sps):
+        sps = [s[1:] if s[0] == s[1] and s[2:5] == head else s for s in sps]
+        pps = [p[1:] if p[0] == p[1] else p for p in pps]
+    if not sps or not pps or any(s[0] & 0x1F != 7 or s[1:4] != head for s in sps) or any(p[0] & 0x1F != 8 for p in pps):
+        raise ValueError('avcC parameter sets do not match the profile/level in its header: ' + desc.hex())
     out = bytes([1, profile, compat, level, 0xFF, 0xE0 | len(sps)])
     for s in sps: out += struct.pack('>H', len(s)) + s
     out += bytes([len(pps)])
