@@ -70,11 +70,11 @@ issue #46 曾把主题模板固定在提交 `6555602`。本包里的 `templates/
 
 ## 同目录的第二份包：create-theme-card-iterated-20261221
 
-在上面这份包的基础上，修改了 Skill 的宽度、图表背景、预览传图和图表规则，模板不变。**待验收。** T10 对照仍使用上面那份包，不要换成这份。
+在上面这份包的基础上，修改了 Skill 的宽度、图表、预览传图、模板取舍、自检和圆角规则，模板不变。**待验收。** T10 对照仍使用上面那份包，不要换成这份。
 
 | 项目 | 值 |
 | :--- | :--- |
 | 文件 | [`create-theme-card-iterated-20261221.zip`](create-theme-card-iterated-20261221.zip) |
-| 大小（字节） | `5151634` |
-| SHA-256 | `9ba4f7beb0f29e50fe456d7c6e35ab9297ce4f81115438ea97e027b09b4a2b4f` |
+| 大小（字节） | `5154103` |
+| SHA-256 | `a8d2344bafc851dd6ab277a73d5567721ca907b9fd0e3a0a6e1db29b74052234` |
 | 改动说明 | [docs/iterations/2026-12-21-create-theme-card.md](../../docs/iterations/2026-12-21-create-theme-card.md) |
