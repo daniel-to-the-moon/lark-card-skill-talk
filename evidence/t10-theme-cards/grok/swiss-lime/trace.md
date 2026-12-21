@@ -83,7 +83,12 @@
 | 19 | 2026-12-21T13:33:55Z | 离线预览最终卡 | HTML 渲染 + Chrome 截图 | `card.json` → `screenshots/offline-preview.png` | 左栏先见「本周结论」；数字可见 240、20%、72%、7、80% | 标明这是离线预览，待飞书实拍 |
 | 20 | 2026-12-21T13:34:08Z | 复核数字、占位符、英文残留和圆角 | Python 扫描 JSON | `card.first.json`、`card.json` | 关键数字齐全；图片占位符保留；可见文案无模板英文示例；模块圆角 0，仅折叠面板按 Skill 保留 8px | 写入交付目录 |
 | 21 | 2026-12-21T13:34:20Z | 整理交付文件 | 复制 JSON、校验日志、截图，并写本轨迹和 README | `evidence/t10-theme-cards/grok/swiss-lime/`、`README-swiss-lime.md` | 交付文件就位 | 开分支提交，不推 main |
+| 22 | 2026-12-21T14:15:02Z | 按审查意见补第一次离线预览 | 用未改动的 `card.first.json` 重跑同一套离线 HTML 渲染和 Chrome 截图 | `card.first.json` → `screenshots/offline-preview-first.png` | 左栏仍是封面在「本周结论」上面。这张图是事后重出，不是 13:32 那张原图入库 | 让阅读顺序改动能被对照核验；飞书实拍仍然没有 |
 
 ## 预览说明
 
-`screenshots/offline-preview.png` 是离线近似预览，不是飞书客户端截图。图上已标明「离线预览（非飞书客户端）· 待飞书实拍」。官方 `@lark/card-preview@0.0.6` 在本环境 404，未能生成官方预览图。
+`screenshots/offline-preview.png` 和 `screenshots/offline-preview-first.png` 都是离线近似预览，不是飞书客户端截图。图上已标明「离线预览（非飞书客户端）· 待飞书实拍」。官方 `@lark/card-preview@0.0.6` 在本环境 404，未能生成官方预览图。
+
+离线渲染方法：读取 Card JSON，把 `POSTER_swiss-lime` 和 `ICON_swiss-lime_*` 映射到包内 `templates/board-themes-30/art/` 对应 PNG，按卡片里的自定义色和分栏结构写成 HTML，再用 Chrome headless 截图。这只能近似看阅读顺序和文案，不能证明飞书实拍、跨端布局或占位符在飞书中可用。
+
+对照：第一次预览左栏顺序是封面 → 本周结论；最终预览左栏顺序是本周结论 → 封面。这两点只在离线预览里核对过。
