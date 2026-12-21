@@ -65,6 +65,9 @@ function s2(t){base();const X=140,Y=170,W=920,HH=306,g=out(seg(t,6.1,7.2)),t0=1.
 }
 /* 示意小卡片：st 里的每一项都是 0→1 的修复进度 */
 const WK=[42,35,50,28,61,0,24];
+// 海报不变，只把主题名换成和卡片有关的字：旧字上移退场，新字从下方进场
+function retitle(x,y,w,h,o){ctx.strokeStyle=o.line;ctx.lineWidth=2.5;[.4,.62,.72,.55,.35,.22,.28].forEach((v,i)=>{const bx=x+w*.62+i*w*.055;ctx.beginPath();ctx.moveTo(bx,y+h);ctx.lineTo(bx,y+h-v*h);ctx.stroke();});
+  [0,1].forEach(i=>{const by=y+h-54+i*37,a=seg(o.fix,i*.08,.45+i*.08),b=seg(o.fix,.4+i*.08,.92+i*.08);ctx.save();ctx.beginPath();ctx.rect(x,by-31,w*.6,39);ctx.clip();if(a<1)T(o.name[i],x+18,by-39*a,34,'#111',{f:'"Nimbus Sans",sans-serif'});if(b>0)T(o.retitle[i],x+18,by+39*(1-b),34,'#111');ctx.restore();});}
 // 同风格海报：主题名退场，原来的细线展开成一本书，黑色钟面指向 4 点（240 分钟）
 function poster(x,y,w,h,o){const k=o.fix,q=io(seg(k,.25,1)),gone=1-seg(k,0,.35),ga=ctx.globalAlpha;ctx.lineCap='butt';
   if(gone>0)o.name.forEach((n,i)=>T(n,x+18,y+h-52+i*35,34,'#111',{f:'"Nimbus Sans",sans-serif',a:gone}));
@@ -75,6 +78,7 @@ function poster(x,y,w,h,o){const k=o.fix,q=io(seg(k,.25,1)),gone=1-seg(k,0,.35),
     for(const [g,l,b] of [[-90,.72,5],[30,.48,7]]){const n=g*Math.PI/180;ctx.lineWidth=b*z;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(n)*R*l,cy+Math.sin(n)*R*l);ctx.stroke();}}
 }
 function cover(x,y,w,h,r,o){ctx.save();ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.clip();ctx.fillStyle=o.fill;ctx.fillRect(x,y,w,h);
+  if(o.retitle){retitle(x,y,w,h,o);ctx.restore();return;}
   if(o.poster){poster(x,y,w,h,o);ctx.restore();return;}
   const k=o.fix;if(k<1&&!o.arcs){ctx.save();ctx.globalAlpha=1-k;ctx.strokeStyle=o.line;ctx.lineWidth=2.5;for(let i=0;i<7;i++){ctx.beginPath();const bx=x+w*.62+i*w*.055;ctx.moveTo(bx,y+h);ctx.lineTo(bx,y+h-[.4,.62,.72,.55,.35,.22,.28][i]*h);ctx.stroke();}T(o.name[0],x+18,y+h-52,34,'#111',{f:'"Nimbus Sans",sans-serif'});T(o.name[1],x+18,y+h-17,34,'#111',{f:'"Nimbus Sans",sans-serif'});ctx.restore();}
   if(k>0){if(o.arcs){const [d,n]=o.arcs;for(let i=0;i<n;i++){const q=out(c01(k*1.8-i/n*.8));if(q<=0)continue;ctx.beginPath();ctx.arc(x+w/2,y+h+4,(18+i*(h*1.25/n))*lerp(.8,1,q),Math.PI,Math.PI*(1+q));ctx.strokeStyle=i<d?o.line:o.mute;ctx.lineWidth=i<d?h*.6/n:h*.22/n;ctx.stroke();}}
@@ -83,7 +87,7 @@ function cover(x,y,w,h,r,o){ctx.save();ctx.beginPath();ctx.roundRect(x,y,w,h,r);
 function mini(x,y,o){const W=430,s=o.st,P=o.pal;ctx.save();ctx.translate(x,y);if(o.z){ctx.scale(o.z,o.z);}
   rr(0,0,W,560,24,P.bg);const A=(k,f)=>{if(k<=0)return;ctx.save();ctx.globalAlpha*=c01(k);ctx.translate(0,(1-out(c01(k)))*26);f();ctx.restore();};
   A(s.head,()=>{ctx.save();ctx.globalAlpha*=1-s.focus;T('学习时长 240 分钟',24,46,23,P.ink,{w:500});T('本周共学习 240 分钟',24,80,18,P.sub,{w:500});ctx.restore();ctx.save();ctx.globalAlpha*=s.focus;T(o.title[0],24,52,30,P.ink);T(o.title[1],24,84,18,P.sub,{w:500});ctx.restore();});
-  A(s.cover,()=>cover(16,104,W-32,150,14,{fill:P.fill,line:P.line,mute:P.mute,fix:s.fix,name:o.name||['Swiss','Lime'],arcs:o.arcs,poster:o.poster}));
+  A(s.cover,()=>cover(16,104,W-32,150,14,{fill:P.fill,line:P.line,mute:P.mute,fix:s.fix,name:o.name||['Swiss','Lime'],arcs:o.arcs,poster:o.poster,retitle:o.retitle}));
   A(s.panels,()=>{const r=lerp(0,16,s.round);[[16,o.m1],[W/2+5,o.m2]].forEach(([px,m])=>{rr(px,266,W/2-21,110,r,P.panel);T(m[0],px+16,297,17,P.sub,{w:500});T(m[1],px+16,337,34,P.ink);T(m[2],px+16,361,14,P.sub,{w:500});});});
   A(s.chart,()=>{const r=lerp(0,16,s.round);rr(16,388,W-32,156,r,P.panel);
     if(s.goal<1){ctx.save();ctx.globalAlpha*=1-s.goal;T('学习目标',32,424,18,P.sub,{w:500});T('240 / 240',W-32,424,18,P.ink,{al:'right'});rr(32,450,W-64,20,10,P.line);T('100% 已达成',32,508,22,P.ink);ctx.restore();}
@@ -94,7 +98,7 @@ const WEEK={title:['比上周多学 40 分钟','周五学得最多，课程完�
 /* 3 审美审判：四关，每关拦下一个真实问题 */
 const GATE=[['脚本','79 条硬规则','圆角写在不支持的容器上',.9],['AI 自评','对照 7 个维度','第一眼没有结论，数字重复',3.0],['内容五问','校验通过后再问','没人给过目标，满格是编的',5.1],['真人看截图','飞书里的最终样子','封面写着模板名，和内容无关',7.2]];
 function s3(t){base();const fx=GATE.map(g=>io(seg(t,g[3]+1.15,g[3]+1.7))),rs=1-seg(t,11.3,11.6),f=fx.map(v=>v*rs);
-  const cx=712,cy=52;mini(cx,cy,Object.assign({poster:1,pal:PL,st:{head:1,cover:1,panels:1,chart:1,round:f[0],focus:f[1],goal:f[2],fix:f[3]}},WEEK));
+  const cx=712,cy=52;mini(cx,cy,Object.assign({retitle:['学习','周报'],pal:PL,st:{head:1,cover:1,panels:1,chart:1,round:f[0],focus:f[1],goal:f[2],fix:f[3]}},WEEK));
   const act=GATE.findIndex((g,i)=>t>=g[3]&&t<g[3]+2.1),end=t>=9.3;
   T(end&&t<11.5?'机器管对错，':'一张卡，',56,104,50,INK);T(end&&t<11.5?'好不好看由人来定。':'要过四关才算好看。',56,168,50,INK);
   const RC=[[8,258,414,294],[8,14,414,84],[8,380,414,172],[8,96,414,166]];
