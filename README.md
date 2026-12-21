@@ -1,8 +1,6 @@
-# 卡片 Skill 功能宣讲：为什么需要、能做什么、怎么做稳
+# 怎样让 AI 做出好看的东西：飞书卡片 Skill 分享
 
-一场 40 分钟的功能宣讲，另留 15 分钟练习。回答三个问题：为什么需要飞书卡片 Skill；它能生成哪些组件和布局、哪些能在对话里改；怎样维护模板让卡片稳定一致。每个结论都附实验或官方文档作证据。
-
-**名字**　Skill 统一叫 `create-lark-card`。分发包文件名、哈希和 2026-12-16 以前的取证记录里写的是 `create-theme-card`，指的是同一个 Skill 的分发包，记录保持原样不改。
+用一张飞书消息卡片，讲清楚怎样让 AI 的产物稳定地好看：哪些交给脚本查，哪些让 AI 自查，哪些只能由人来定。
 
 [![30 套主题宣传片：自动播放的无声预览，点击下载 1080p 有声版](templates/board-themes-30/promo-video/preview.webp)](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)
 
@@ -10,7 +8,24 @@
 
 **[⬇ 下载 1080p 有声成片（MP4，26 MB）](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)**
 
-**从这里开始**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
+## 20 分钟分享：四个问题
+
+**[阅读完整文章 →](docs/sharing.md)**　图文、动图、参考资料和时间安排都在里面，适合做 AI 生成网页、幻灯片、海报或报表的设计师、产品经理和开发者。
+
+| | |
+| :--- | :--- |
+| ![换掉颜色表，卡片随之换主题](docs/images/four-questions/q1-theme.gif) | ![同一份数据试出多种图表样式](docs/images/four-questions/q2-chart-styles.gif) |
+| **为什么能自定义主题？**<br>卡片只记颜色编号，颜色放在另一张表里。换主题就是换表。 | **AI 为什么能挖出更多样式？**<br>试一次的成本变低了。一次改一处，再用真实截图留下有效的。 |
+| ![卡片依次过四道关](docs/images/four-questions/q3-aesthetic-review.gif) | ![说清楚、生成、看截图、写回去](docs/images/four-questions/q4-how-to-use.gif) |
+| **「审美审判」怎么工作？**<br>四道关：脚本、AI 自评、内容五问、真人看截图。它不打分。 | **个人怎么用好它？**<br>说清给谁看、第一眼看什么、有什么数据、什么风格，再把满意的意见写回去。 |
+
+文章最后还有给同类岗位的建议，以及结合近期 AI 进展的展望。
+
+## 更多材料
+
+**名字**　Skill 统一叫 `create-lark-card`。分发包文件名、哈希和 2026-12-16 以前的取证记录里写的是 `create-theme-card`，指的是同一个 Skill 的分发包，记录保持原样不改。
+
+**40 分钟功能宣讲**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
 
@@ -20,6 +35,7 @@
 
 | 文件 | 内容 |
 | :--- | :--- |
+| [docs/sharing.md](docs/sharing.md) | **20 分钟分享文章（最新）**：四个问题、给同类岗位的启发、展望和参考资料；动图和生成脚本在 [docs/images/four-questions/](docs/images/four-questions/) |
 | [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排、常见问题和素材状态 |
 | [docs/audience-review.md](docs/audience-review.md) | **听众视角复盘**：听众最关心的 8 件事，讲稿答了没有、补了什么、还要维护者确认什么 |
 | [docs/outline.md](docs/outline.md) | 40 分钟功能宣讲大纲：三个问题、每页安排、结论与证据 |
@@ -72,6 +88,7 @@
 - [x] 休眠规则第二版，重跑受影响的 4 轮（2026-12-16）
 - [x] 记忆效果的飞书真机验证（2026-12-16，电脑端；暗色只测了图表、手机没测，见 docs/evidence-runs/2026-12-16-real-device.md）
 - [x] 「学习手记」六种主题样例，海报和图标同一画风（2026-12-17，电脑端浅色；暗色和手机没测，见 docs/study-notes-themes.md）
+- [x] 20 分钟分享文章，配 5 张动图（2026-12-21，待维护者审阅）
 - [ ] 录屏 01（发布消息 → 折叠复盘）和 03（图库换图）；02 备用
 - [ ] 对照实验卡片和模板的飞书真实截图（电脑、手机、暗色）
 - [ ] 用演讲设备做一次计时排练

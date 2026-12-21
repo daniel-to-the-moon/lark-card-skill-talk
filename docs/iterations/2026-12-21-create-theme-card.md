@@ -7,8 +7,8 @@
 | 项目 | 值 |
 | :--- | :--- |
 | 输入 | `create-theme-card-templates-20261221.zip`（`a0f2f594da18…`） |
-| 候选包 | [`create-theme-card-iterated-20261221.zip`](../../candidates/2026-12-21-create-theme-card/create-theme-card-iterated-20261221.zip)，5154103 字节 |
-| SHA-256 | `a8d2344bafc851dd6ab277a73d5567721ca907b9fd0e3a0a6e1db29b74052234` |
+| 候选包 | [`create-theme-card-iterated-20261221.zip`](../../candidates/2026-12-21-create-theme-card/create-theme-card-iterated-20261221.zip)，4098181 字节 |
+| SHA-256 | `b4e82e6b96d19118a86951c80ed53ff2cf88c3288b24a71cb0ca9ced8d4e5bee` |
 
 ## 改了什么
 
@@ -94,6 +94,17 @@ T10 里因这条圆角规则首次失败的 4 张卡，用新校验器检查首�
 | 没写主题模板放在哪里 | 1 |
 
 这些还没有改，留作下一批。
+
+## 第三批：封面和内容有关（同日）
+
+维护者看到验收卡后指出，封面仍写着主题名，和周报内容无关。原因有两处：模板封面图里本来就画着英文主题名；Skill 没有规定生成内容卡时怎么处理封面。
+
+- 30 张模板封面改成无字纹样，附生成脚本 `make-cover.mjs`。模板 JSON 没有改动。
+- Skill 加上封面规则和 `scripts/make_cover.mjs`：有数据就按数据画，主题名不进封面、标题、`alt` 和正文。
+- 两张主题验收卡换成按数据画的封面，校验通过，已重新私发给维护者并回读成功。真机截图还没有收到。
+- 全部 10 个回归测试通过。新规则还没有用全新会话验收。
+
+上面「全新会话验收」用的是加这条规则之前的包（SHA-256 前 12 位 `a8d2344bafc8`）。
 
 ## 局限
 
