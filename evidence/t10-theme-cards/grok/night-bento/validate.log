@@ -1,0 +1,14 @@
+===== VALIDATE RUN 1 =====
+2026-12-21T13:21:03Z
+command: npm exec --yes --package=tsx -- tsx scripts/validate_card.ts card.json
+target: first written card (later frozen as card.first.json)
+通过：有效的 card 互动卡片 JSON
+exit:0
+
+===== VALIDATE RUN 2 =====
+2026-12-21T13:21:18Z
+command: npm exec --yes --package=tsx -- tsx scripts/validate_card.ts card.json
+reason: removed 240/240 linearProgress that implied an unstated weekly goal
+target: final card.json
+通过：有效的 card 互动卡片 JSON
+exit:0

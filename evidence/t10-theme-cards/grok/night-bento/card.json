@@ -1,0 +1,1041 @@
+{
+  "schema": "2.0",
+  "config": {
+    "width_mode": "fill",
+    "compact_width": false,
+    "update_multi": true,
+    "summary": {
+      "content": "学习周报：本周 240 分钟，比上周多 20%，课程完成 72%，正确率 80%。"
+    },
+    "style": {
+      "color": {
+        "cus-0": { "light_mode": "#0C0C0F", "dark_mode": "#0C0C0F" },
+        "cus-1": { "light_mode": "#17171C", "dark_mode": "#17171C" },
+        "cus-2": { "light_mode": "#212128", "dark_mode": "#212128" },
+        "cus-3": { "light_mode": "#A3A4AE", "dark_mode": "#A3A4AE" },
+        "cus-4": { "light_mode": "#F4F4F6", "dark_mode": "#F4F4F6" },
+        "cus-5": { "light_mode": "#2B2A44", "dark_mode": "#2B2A44" },
+        "cus-6": { "light_mode": "#3A2F24", "dark_mode": "#3A2F24" },
+        "cus-7": { "light_mode": "#2E2C4A", "dark_mode": "#2E2C4A" },
+        "cus-8": { "light_mode": "#F6EB94", "dark_mode": "#F6EB94" },
+        "cus-9": { "light_mode": "#121212", "dark_mode": "#121212" },
+        "cus-10": { "light_mode": "#9BE3B4", "dark_mode": "#9BE3B4" },
+        "cus-11": { "light_mode": "#FF8A65", "dark_mode": "#FF8A65" },
+        "cus-12": { "light_mode": "#34343E", "dark_mode": "#34343E" },
+        "cus-13": { "light_mode": "#F4F4F6", "dark_mode": "#F4F4F6" },
+        "cus-14": { "light_mode": "#A3A4AE", "dark_mode": "#A3A4AE" },
+        "cus-15": { "light_mode": "#7CCDF5", "dark_mode": "#7CCDF5" }
+      },
+      "text_size": {
+        "cus-12": { "default": "heading-2", "pc": "heading-2", "mobile": "heading-1" },
+        "cus-11": { "default": "heading-1", "pc": "heading-1", "mobile": "heading-1" },
+        "cus-13": { "default": "heading-3", "pc": "heading-3", "mobile": "heading-3" }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "padding": "0px 0px 0px 0px",
+    "vertical_spacing": "0px",
+    "elements": [
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "16px",
+        "background_style": "cus-0",
+        "corner_radius": "0px",
+        "elements": [
+          {
+            "tag": "interactive_container",
+            "behaviors": [],
+            "width": "fill",
+            "direction": "vertical",
+            "padding": "16px 16px 16px 16px",
+            "vertical_spacing": "8px",
+            "background_style": "cus-8",
+            "corner_radius": "20px",
+            "element_id": "conclusion",
+            "elements": [
+              {
+                "tag": "markdown",
+                "text_size": "notation",
+                "text_align": "left",
+                "content": "<font color='cus-9'>学习周报</font>"
+              },
+              {
+                "tag": "markdown",
+                "text_size": "cus-12",
+                "text_align": "left",
+                "content": "**<font color='cus-9'>本周学习 240 分钟，比上周多 20%。</font>**"
+              },
+              {
+                "tag": "markdown",
+                "text_size": "normal",
+                "text_align": "left",
+                "content": "<font color='cus-9'>课程完成 72%，还剩 7 节。本周练习正确率 80%。</font>"
+              }
+            ]
+          },
+          {
+            "tag": "column_set",
+            "flex_mode": "stretch",
+            "horizontal_spacing": "12px",
+            "columns": [
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_spacing": "16px",
+                "vertical_align": "top",
+                "elements": [
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "16px",
+                    "background_style": "cus-1",
+                    "corner_radius": "20px",
+                    "element_id": "practice",
+                    "elements": [
+                      {
+                        "tag": "img",
+                        "img_key": "POSTER_night-bento",
+                        "alt": {
+                          "tag": "plain_text",
+                          "content": "夜间便当封面 · 抽象纹样",
+                          "text_align": "left"
+                        },
+                        "preview": true,
+                        "transparent": false,
+                        "scale_type": "crop_top",
+                        "size": "77:29",
+                        "corner_radius": "14px",
+                        "margin": "0px 0px 0px 0px",
+                        "element_id": "study_poster"
+                      },
+                      {
+                        "tag": "markdown",
+                        "text_size": "cus-13",
+                        "text_align": "left",
+                        "content": "**<font color='cus-4'>本周练习</font>**"
+                      },
+                      {
+                        "tag": "interactive_container",
+                        "behaviors": [],
+                        "width": "fill",
+                        "direction": "vertical",
+                        "padding": "12px 12px 12px 12px",
+                        "vertical_spacing": "12px",
+                        "background_style": "cus-2",
+                        "corner_radius": "14px",
+                        "elements": [
+                          {
+                            "tag": "markdown",
+                            "text_size": "notation",
+                            "text_align": "center",
+                            "content": "<font color='cus-3'>20 题</font>"
+                          },
+                          {
+                            "tag": "column_set",
+                            "flex_mode": "none",
+                            "horizontal_spacing": "8px",
+                            "columns": [
+                              {
+                                "tag": "column",
+                                "width": "weighted",
+                                "weight": 1,
+                                "padding": "0px 0px 0px 0px",
+                                "vertical_align": "center",
+                                "elements": [
+                                  {
+                                    "tag": "markdown",
+                                    "text_size": "normal",
+                                    "text_align": "left",
+                                    "content": "<font color='cus-4'>答对 16 题</font>"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "column",
+                                "width": "48px",
+                                "padding": "0px 0px 0px 0px",
+                                "vertical_align": "center",
+                                "elements": [
+                                  {
+                                    "tag": "markdown",
+                                    "text_size": "normal",
+                                    "text_align": "right",
+                                    "content": "**<font color='cus-10'>80%</font>**"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column_set",
+                            "flex_mode": "none",
+                            "horizontal_spacing": "8px",
+                            "columns": [
+                              {
+                                "tag": "column",
+                                "width": "weighted",
+                                "weight": 1,
+                                "padding": "0px 0px 0px 0px",
+                                "vertical_align": "center",
+                                "elements": [
+                                  {
+                                    "tag": "markdown",
+                                    "text_size": "normal",
+                                    "text_align": "left",
+                                    "content": "<font color='cus-4'>未答对 4 题</font>"
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "column",
+                                "width": "48px",
+                                "padding": "0px 0px 0px 0px",
+                                "vertical_align": "center",
+                                "elements": [
+                                  {
+                                    "tag": "markdown",
+                                    "text_size": "normal",
+                                    "text_align": "right",
+                                    "content": "**<font color='cus-11'>20%</font>**"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "8px",
+                    "background_style": "cus-13",
+                    "corner_radius": "20px",
+                    "element_id": "daily_table",
+                    "elements": [
+                      {
+                        "tag": "markdown",
+                        "text_size": "cus-13",
+                        "text_align": "left",
+                        "content": "**<font color='cus-0'>每日学习</font>**"
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "**<font color='cus-0'>日期</font>**"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "**<font color='cus-0'>分钟</font>**"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      { "tag": "hr" },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周一</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>42</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周二</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>35</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周三</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>50</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周四</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>28</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周五</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>61</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周六</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>0</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-13",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "80px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>周日</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-0'>24</font>",
+                                "text_lines": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_spacing": "16px",
+                "vertical_align": "top",
+                "elements": [
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "12px",
+                    "background_style": "cus-1",
+                    "corner_radius": "20px",
+                    "element_id": "progress",
+                    "elements": [
+                      {
+                        "tag": "div",
+                        "icon": {
+                          "tag": "custom_icon",
+                          "img_key": "ICON_night-bento_progress"
+                        },
+                        "text": {
+                          "tag": "lark_md",
+                          "content": "<font color='cus-4'>课程进度</font>",
+                          "text_size": "normal",
+                          "text_align": "left"
+                        }
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "vertical_align": "bottom",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "heading-0",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>72%</font>**"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>18 / 25 节</font>"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>还剩 7 节</font>"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "vertical_align": "bottom",
+                            "elements": [
+                              {
+                                "tag": "chart",
+                                "height": "75px",
+                                "preview": true,
+                                "chart_spec": {
+                                  "background": "#17171C",
+                                  "animation": false,
+                                  "media": [],
+                                  "padding": 0,
+                                  "legends": { "visible": false },
+                                  "label": { "visible": false },
+                                  "type": "bar",
+                                  "data": {
+                                    "values": [
+                                      { "day": "一", "minutes": 42, "level": "平日" },
+                                      { "day": "二", "minutes": 35, "level": "平日" },
+                                      { "day": "三", "minutes": 50, "level": "平日" },
+                                      { "day": "四", "minutes": 28, "level": "平日" },
+                                      { "day": "五", "minutes": 61, "level": "峰值" },
+                                      { "day": "六", "minutes": 0, "level": "平日" },
+                                      { "day": "日", "minutes": 24, "level": "平日" }
+                                    ]
+                                  },
+                                  "xField": "day",
+                                  "yField": "minutes",
+                                  "axes": [
+                                    {
+                                      "orient": "bottom",
+                                      "type": "band",
+                                      "visible": false,
+                                      "bandPaddingInner": 0.15,
+                                      "bandPaddingOuter": 0
+                                    },
+                                    {
+                                      "orient": "left",
+                                      "type": "linear",
+                                      "min": 0,
+                                      "max": 61,
+                                      "nice": false,
+                                      "visible": false
+                                    }
+                                  ],
+                                  "color": ["#34343E", "#F6EB94"],
+                                  "bar": {
+                                    "style": {
+                                      "cornerRadius": [5, 5, 2, 2]
+                                    }
+                                  },
+                                  "seriesField": "level",
+                                  "stack": true
+                                }
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "right",
+                                "content": "<font color='cus-3'>每日时长</font>"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "markdown",
+                        "text_size": "notation",
+                        "text_align": "left",
+                        "content": "<font color='cus-3'>本周 240 分钟，上周 200 分钟</font>"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "16px 16px 16px 16px",
+                    "vertical_spacing": "8px",
+                    "background_style": "cus-1",
+                    "corner_radius": "20px",
+                    "element_id": "minutes",
+                    "elements": [
+                      {
+                        "tag": "markdown",
+                        "text_size": "normal",
+                        "text_align": "left",
+                        "content": "<font color='cus-3'>本周学习时长</font>"
+                      },
+                      {
+                        "tag": "markdown",
+                        "text_size": "heading-0",
+                        "text_align": "left",
+                        "content": "**<font color='cus-4'>240</font>**"
+                      },
+                      {
+                        "tag": "markdown",
+                        "text_size": "notation",
+                        "text_align": "left",
+                        "content": "<font color='cus-3'>分钟 · 上周 200 分钟 · 多 40 分钟 · +20%</font>"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "column",
+                "width": "weighted",
+                "weight": 1,
+                "padding": "0px 0px 0px 0px",
+                "vertical_spacing": "16px",
+                "vertical_align": "top",
+                "elements": [
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "12px",
+                    "background_style": "cus-1",
+                    "corner_radius": "20px",
+                    "element_id": "summary",
+                    "elements": [
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "stretch",
+                        "horizontal_spacing": "8px",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>本周分钟</font>"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "cus-11",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>240</font>**"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>比上周</font>"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "cus-11",
+                                "text_align": "left",
+                                "content": "**<font color='cus-10'>+20%</font>**"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "stretch",
+                        "horizontal_spacing": "8px",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>课程完成</font>"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "cus-11",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>72%</font>**"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>正确率</font>"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "cus-11",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>80%</font>**"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "12px",
+                    "background_style": "cus-1",
+                    "corner_radius": "20px",
+                    "element_id": "next_week",
+                    "elements": [
+                      {
+                        "tag": "markdown",
+                        "text_size": "cus-13",
+                        "text_align": "left",
+                        "content": "**<font color='cus-4'>下周要做</font>**"
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-2",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "56px",
+                            "padding": "4px 0px 4px 4px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "img",
+                                "img_key": "ICON_night-bento_megaphone",
+                                "alt": {
+                                  "tag": "plain_text",
+                                  "content": "抽象纹样配图",
+                                  "text_align": "left"
+                                },
+                                "preview": false,
+                                "transparent": false,
+                                "scale_type": "crop_center",
+                                "size": "52px 52px",
+                                "corner_radius": "10px"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "normal",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>复习错题 4 道</font>**"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>本周练习未答对 4 题</font>"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "background_style": "cus-2",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "56px",
+                            "padding": "4px 0px 4px 4px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "img",
+                                "img_key": "ICON_night-bento_stats",
+                                "alt": {
+                                  "tag": "plain_text",
+                                  "content": "抽象纹样配图",
+                                  "text_align": "left"
+                                },
+                                "preview": false,
+                                "transparent": false,
+                                "scale_type": "crop_center",
+                                "size": "52px 52px",
+                                "corner_radius": "10px"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "normal",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>完成第 19～21 节</font>**"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>课程还剩 7 节</font>"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "interactive_container",
+                    "behaviors": [],
+                    "width": "fill",
+                    "direction": "vertical",
+                    "padding": "12px 12px 12px 12px",
+                    "vertical_spacing": "8px",
+                    "background_style": "cus-2",
+                    "corner_radius": "14px",
+                    "element_id": "quiz_art",
+                    "elements": [
+                      {
+                        "tag": "column_set",
+                        "flex_mode": "none",
+                        "horizontal_spacing": "8px",
+                        "columns": [
+                          {
+                            "tag": "column",
+                            "width": "weighted",
+                            "weight": 1,
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_spacing": "4px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "markdown",
+                                "text_size": "normal",
+                                "text_align": "left",
+                                "content": "**<font color='cus-4'>练习结果</font>**"
+                              },
+                              {
+                                "tag": "markdown",
+                                "text_size": "notation",
+                                "text_align": "left",
+                                "content": "<font color='cus-3'>20 题答对 16 题</font>"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "column",
+                            "width": "54px",
+                            "padding": "0px 0px 0px 0px",
+                            "vertical_align": "center",
+                            "elements": [
+                              {
+                                "tag": "img",
+                                "img_key": "ICON_night-bento_quiz",
+                                "alt": {
+                                  "tag": "plain_text",
+                                  "content": "抽象纹样配图",
+                                  "text_align": "left"
+                                },
+                                "preview": false,
+                                "transparent": false,
+                                "scale_type": "crop_center",
+                                "size": "54px 54px",
+                                "corner_radius": "10px"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "markdown",
+            "text_size": "notation",
+            "text_align": "left",
+            "content": "<font color='cus-14'>数字均由本次提供的数据计算</font>"
+          }
+        ]
+      }
+    ]
+  }
+}
