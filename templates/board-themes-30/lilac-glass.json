@@ -531,7 +531,7 @@
             "tag": "markdown",
             "text_size": "notation",
             "text_align": "left",
-            "content": "| Subject | This week | Mistakes |\n| :--- | :--- | :--- |\n| <font color='cus-4'>Statistics</font> | <font color='cus-4'>94 min</font> | <font color='cus-4'>3</font> |\n| <font color='cus-4'>Marketing</font> | <font color='cus-4'>73 min</font> | <font color='cus-4'>1</font> |"
+            "content": "| Subject | This week | Mistakes |\n| :--- | :--- | :--- |\n| Statistics | 94 min | 3 |\n| Marketing | 73 min | 1 |"
            }
           ]
          }
