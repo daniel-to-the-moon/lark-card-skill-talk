@@ -1,0 +1,6 @@
+{"title":"本周学习小结","accent":"butter","blocks":[
+ {"type":"notice","text":"本周累计学习 209 分钟，周六最多 46 分钟；课程已完成 17/25 节，还剩 8 节。"},
+ {"type":"metrics","items":[["本周学习","209 分钟"],["已完成","17 节"],["待学","8 节"]]},
+ {"type":"trend","values":[18,24,21,34,28,46,38],"kind":"line"},
+ {"type":"progress","done":17,"total":25},
+ {"type":"details","title":"下周安排","lines":["周二复习第 3 章错题","周四完成统计学小测"],"open":false}]}

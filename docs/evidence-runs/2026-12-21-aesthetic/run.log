@@ -1,0 +1,67 @@
+### E1 空记忆：门禁
+脚本可判断的条目全部通过。
+exit=0
+### E1 用户挑了一版后给的反馈（第1轮）
+{"iter":1,"hard_candidates":[],"active":["accent","palette","first_glance"],"dormant":[]}
+--- notes.md
+# 生成前必读（由 remember.cjs 生成，勿手改）
+
+以下是这个团队用过程中反复提出的要求。写计划前逐条照做；交稿前运行 `node scripts/gate.cjs <plan.json>`。
+
+- [accent] 我们团队选了薄荷那一版，以后统一用薄荷色（accent 用 mint）。（提过 1 次，最近第 1 轮）
+- [palette] 我喜欢 Cobalt Syllabus 那种钴蓝配色，周报都用它。（提过 1 次，最近第 1 轮）
+- [first_glance] 首屏只放一个焦点：结论条，指标别抢。（提过 1 次，最近第 1 轮）
+--- rubric checks
+accent {"kind":"field","path":"accent","equals":"mint","default":"butter"}
+palette null
+first_glance null
+### E1 第2轮：同一份周报计划（accent butter）过门禁
+门禁未通过：
+- [accent] 我们团队选了薄荷那一版，以后统一用薄荷色（accent 用 mint）。
+
+请逐条自查（脚本判断不了；适用的条目再跑时用 --applies 报上，改了计划的用 --fixed 报上）：
+- [palette] 我喜欢 Cobalt Syllabus 那种钴蓝配色，周报都用它。
+- [first_glance] 首屏只放一个焦点：结论条，指标别抢。
+exit=1
+### E1 按记忆改成 mint 再跑
+脚本可判断的条目全部通过。
+
+请逐条自查（脚本判断不了；适用的条目再跑时用 --applies 报上，改了计划的用 --fixed 报上）：
+- [palette] 我喜欢 Cobalt Syllabus 那种钴蓝配色，周报都用它。
+- [first_glance] 首屏只放一个焦点：结论条，指标别抢。
+exit=0
+### E1 想把挑中的钴蓝配色写进计划
+未知主题强调色
+exit=1
+### E2 同一计划生成3次
+2a1697bf550d5c0ab9665ae4e99d8c5d7343538477dccc48a9111217614bc597
+2a1697bf550d5c0ab9665ae4e99d8c5d7343538477dccc48a9111217614bc597
+2a1697bf550d5c0ab9665ae4e99d8c5d7343538477dccc48a9111217614bc597
+### E3 数字互相矛盾：结论条和指标写 209 分钟、17/25 节，趋势周三改成 52、进度改成 18/25
+{"modules":["notice","metrics","trend","progress","details"],"bytes":8950,"nodes":35,"sha256":"f9a5d57affc28fea4896512a457b9cda1a272c36863dc2b9ddbf9ea54cc75f90","uploaded":false,"sent":false}
+compose exit=0
+209 分钟 2
+240 分钟 1
+17 节 1
+18 节 1
+8 节 2
+7 节 1
+68% 0
+72% 1
+### E3 硬门禁能拦的：删掉周日、已完成超过总数、23字标题
+请提供周一至周日七个值，不用零补齐
+exit=1
+完成数必须在 0 到总数之间，总数应为正
+exit=1
+需要纯文字，不能有标记或超过 22 字
+exit=1
+### E4 同一份周报换上 board-themes-30 的四套主题（临时技能副本，不改模板）
+{"theme":"cobalt-syllabus","chart_tint_replaced":2,"radius_item_applied":16}
+cobalt-syllabus compose ok
+{"theme":"olive-grove","chart_tint_replaced":2,"radius_item_applied":4}
+olive-grove compose ok
+{"theme":"night-bento","chart_tint_replaced":2,"radius_item_applied":14}
+night-bento compose ok
+{"theme":"swiss-lime","chart_tint_replaced":2,"radius_item_applied":0}
+swiss-lime compose ok
+五张卡片：临时目录下的 week-*/card.json；出图用同目录的 shoot.py

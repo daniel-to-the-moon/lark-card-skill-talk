@@ -8,6 +8,8 @@
 
 *[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。上面是自动循环的无声预览，点击下载 1080p 有声版（26 MB，超过 GitHub 在线播放的大小）。离线预览，不是飞书截图，数据是模拟的。*
 
+**[⬇ 下载 1080p 有声成片（MP4，26 MB）](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)**
+
 **从这里开始**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
 
 **马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
