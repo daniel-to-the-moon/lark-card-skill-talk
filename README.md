@@ -350,7 +350,7 @@ Claude、GPT、Grok、Muse 用同一段提示词、同一个 Skill 包，各做 
 
 **好看没有标准答案，但你可以把自己的那一份教给它。**
 
-<sub>外部研究的数字来自论文摘要，没有复现。更多：[还没解决的问题](docs/details.md#q6) · [全部参考资料](docs/sharing.md#参考资料)</sub>
+<sub>外部研究的数字来自论文摘要，没有复现。更多：[趋势的展开说明](docs/details.md#q6) · [全部参考资料](docs/sharing.md#参考资料)</sub>
 
 ---
 
