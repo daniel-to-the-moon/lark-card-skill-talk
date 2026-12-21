@@ -13,7 +13,7 @@
 
 *离线预览拼图，不是飞书截图。*
 
-**宣传片**　58.5 秒，1080p：[成片](promo-video/board-themes-30-promo.mp4) · [说明和重新渲染的方法](promo-video/README.md)
+**宣传片**　58.5 秒，1080p：[下载成片（MP4，26 MB）](promo-video/board-themes-30-promo.mp4?raw=true) · [说明和重新渲染的方法](promo-video/README.md)
 
 ## 文件
 
