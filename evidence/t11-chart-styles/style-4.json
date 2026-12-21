@@ -1,0 +1,735 @@
+{
+ "schema": "2.0",
+ "config": {
+  "summary": {
+   "content": "图表实测卡 5：边界测试（可能异常，手机端尤其注意）"
+  }
+ },
+ "body": {
+  "elements": [
+   {
+    "tag": "markdown",
+    "content": "**图表实测卡 5：边界测试（可能异常，手机端尤其注意）**\n每个编号只改一类样式，数据是示例"
+   },
+   {
+    "tag": "markdown",
+    "content": "**S16 纹理（文档称手机端不支持）**"
+   },
+   {
+    "tag": "chart",
+    "height": "191px",
+    "preview": true,
+    "chart_spec": {
+     "background": "#F7F9FC",
+     "animation": false,
+     "media": [],
+     "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+     },
+     "legends": {
+      "visible": false
+     },
+     "color": [
+      "#7E952F",
+      "#F9DC66",
+      "#F5DAD5"
+     ],
+     "type": "bar",
+     "data": {
+      "values": [
+       {
+        "day": "一",
+        "v": 18,
+        "total": 18,
+        "goal": 30
+       },
+       {
+        "day": "二",
+        "v": 24,
+        "total": 42,
+        "goal": 30
+       },
+       {
+        "day": "三",
+        "v": 21,
+        "total": 63,
+        "goal": 30
+       },
+       {
+        "day": "四",
+        "v": 34,
+        "total": 97,
+        "goal": 30
+       },
+       {
+        "day": "五",
+        "v": 28,
+        "total": 125,
+        "goal": 30
+       },
+       {
+        "day": "六",
+        "v": 46,
+        "total": 171,
+        "goal": 30
+       },
+       {
+        "day": "日",
+        "v": 38,
+        "total": 209,
+        "goal": 30
+       }
+      ]
+     },
+     "xField": "day",
+     "yField": "v",
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": false
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       }
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": true,
+        "style": {
+         "stroke": "rgba(128,120,116,0.32)",
+         "lineDash": [
+          3,
+          3
+         ]
+        }
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       },
+       "min": 0,
+       "max": 55
+      }
+     ],
+     "bar": {
+      "style": {
+       "fill": "#BACEFD",
+       "cornerRadius": [
+        5,
+        5,
+        0,
+        0
+       ],
+       "texture": "bias-lr",
+       "textureColor": "#1456F0",
+       "textureSize": 8,
+       "texturePadding": 2
+      }
+     },
+     "barMaxWidth": 36,
+     "label": {
+      "visible": true,
+      "style": {
+       "fontSize": 11,
+       "fontWeight": 600
+      },
+      "position": "outside",
+      "offset": 3
+     }
+    }
+   },
+   {
+    "tag": "markdown",
+    "content": "**S17 锥形渐变（文档称手机端不支持）**"
+   },
+   {
+    "tag": "chart",
+    "height": "191px",
+    "preview": true,
+    "chart_spec": {
+     "background": "#F7F9FC",
+     "animation": false,
+     "media": [],
+     "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+     },
+     "legends": {
+      "visible": false
+     },
+     "color": [
+      "#7E952F",
+      "rgba(128,120,116,0.28)"
+     ],
+     "type": "pie",
+     "categoryField": "item",
+     "valueField": "n",
+     "outerRadius": 0.92,
+     "innerRadius": 0.75,
+     "data": {
+      "values": [
+       {
+        "item": "已学",
+        "n": 17
+       },
+       {
+        "item": "待学",
+        "n": 8
+       }
+      ]
+     },
+     "padAngle": 2,
+     "cornerRadius": 5,
+     "pie": {
+      "style": {
+       "lineWidth": 0,
+       "fill": {
+        "gradient": "conical",
+        "startAngle": 0,
+        "endAngle": 6.283,
+        "stops": [
+         {
+          "offset": 0,
+          "color": "#7A5AF8"
+         },
+         {
+          "offset": 1,
+          "color": "#FF5CA8"
+         }
+        ]
+       }
+      }
+     },
+     "indicator": {
+      "visible": true,
+      "title": {
+       "visible": true,
+       "style": {
+        "text": "68%",
+        "fontSize": 28,
+        "fontWeight": 600
+       }
+      },
+      "content": [
+       {
+        "visible": true,
+        "style": {
+         "text": "已完成",
+         "fontSize": 11
+        }
+       }
+      ]
+     },
+     "label": {
+      "visible": false
+     }
+    }
+   },
+   {
+    "tag": "markdown",
+    "content": "**S18 入场动画：逐根弹出**"
+   },
+   {
+    "tag": "chart",
+    "height": "191px",
+    "preview": true,
+    "chart_spec": {
+     "background": "#F7F9FC",
+     "animation": true,
+     "media": [],
+     "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+     },
+     "legends": {
+      "visible": false
+     },
+     "color": [
+      "#7E952F",
+      "#F9DC66",
+      "#F5DAD5"
+     ],
+     "type": "bar",
+     "data": {
+      "values": [
+       {
+        "day": "一",
+        "v": 18,
+        "total": 18,
+        "goal": 30
+       },
+       {
+        "day": "二",
+        "v": 24,
+        "total": 42,
+        "goal": 30
+       },
+       {
+        "day": "三",
+        "v": 21,
+        "total": 63,
+        "goal": 30
+       },
+       {
+        "day": "四",
+        "v": 34,
+        "total": 97,
+        "goal": 30
+       },
+       {
+        "day": "五",
+        "v": 28,
+        "total": 125,
+        "goal": 30
+       },
+       {
+        "day": "六",
+        "v": 46,
+        "total": 171,
+        "goal": 30
+       },
+       {
+        "day": "日",
+        "v": 38,
+        "total": 209,
+        "goal": 30
+       }
+      ]
+     },
+     "xField": "day",
+     "yField": "v",
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": false
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       }
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": true,
+        "style": {
+         "stroke": "rgba(128,120,116,0.32)",
+         "lineDash": [
+          3,
+          3
+         ]
+        }
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       },
+       "min": 0,
+       "max": 55
+      }
+     ],
+     "bar": {
+      "style": {
+       "fill": "#7E952F",
+       "cornerRadius": [
+        5,
+        5,
+        0,
+        0
+       ]
+      }
+     },
+     "barMaxWidth": 36,
+     "label": {
+      "visible": true,
+      "style": {
+       "fontSize": 11,
+       "fontWeight": 600
+      },
+      "position": "outside",
+      "offset": 3
+     },
+     "animationAppear": {
+      "duration": 1500,
+      "easing": "bounceOut",
+      "oneByOne": true
+     }
+    }
+   },
+   {
+    "tag": "markdown",
+    "content": "**S19 不写背景和颜色，只用 color_theme=rainbow（切换明暗看）**"
+   },
+   {
+    "tag": "chart",
+    "height": "230px",
+    "preview": true,
+    "chart_spec": {
+     "animation": false,
+     "media": [],
+     "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+     },
+     "legends": {
+      "visible": true,
+      "orient": "bottom"
+     },
+     "type": "bar",
+     "data": {
+      "values": [
+       {
+        "day": "一",
+        "v": 18,
+        "t": "本周"
+       },
+       {
+        "day": "二",
+        "v": 24,
+        "t": "本周"
+       },
+       {
+        "day": "三",
+        "v": 21,
+        "t": "本周"
+       },
+       {
+        "day": "四",
+        "v": 34,
+        "t": "本周"
+       },
+       {
+        "day": "五",
+        "v": 28,
+        "t": "本周"
+       },
+       {
+        "day": "六",
+        "v": 46,
+        "t": "本周"
+       },
+       {
+        "day": "日",
+        "v": 38,
+        "t": "本周"
+       },
+       {
+        "day": "一",
+        "v": 25,
+        "t": "上周"
+       },
+       {
+        "day": "二",
+        "v": 20,
+        "t": "上周"
+       },
+       {
+        "day": "三",
+        "v": 30,
+        "t": "上周"
+       },
+       {
+        "day": "四",
+        "v": 22,
+        "t": "上周"
+       },
+       {
+        "day": "五",
+        "v": 35,
+        "t": "上周"
+       },
+       {
+        "day": "六",
+        "v": 30,
+        "t": "上周"
+       },
+       {
+        "day": "日",
+        "v": 26,
+        "t": "上周"
+       }
+      ]
+     },
+     "xField": [
+      "day",
+      "t"
+     ],
+     "yField": "v",
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": false
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       }
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": true,
+        "style": {
+         "stroke": "rgba(128,120,116,0.32)",
+         "lineDash": [
+          3,
+          3
+         ]
+        }
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       },
+       "min": 0,
+       "max": 55
+      }
+     ],
+     "barMaxWidth": 36,
+     "label": {
+      "visible": false,
+      "style": {
+       "fontSize": 11,
+       "fontWeight": 600
+      },
+      "position": "outside",
+      "offset": 3
+     },
+     "seriesField": "t"
+    },
+    "color_theme": "rainbow"
+   },
+   {
+    "tag": "markdown",
+    "content": "**S20 宽高比 3:1（官方文档没有这个值）**"
+   },
+   {
+    "tag": "chart",
+    "preview": true,
+    "chart_spec": {
+     "background": "#F7F9FC",
+     "animation": false,
+     "media": [],
+     "padding": {
+      "left": 8,
+      "right": 12,
+      "top": 16,
+      "bottom": 7
+     },
+     "legends": {
+      "visible": false
+     },
+     "color": [
+      "#7E952F",
+      "#F9DC66",
+      "#F5DAD5"
+     ],
+     "type": "bar",
+     "data": {
+      "values": [
+       {
+        "day": "一",
+        "v": 18,
+        "total": 18,
+        "goal": 30
+       },
+       {
+        "day": "二",
+        "v": 24,
+        "total": 42,
+        "goal": 30
+       },
+       {
+        "day": "三",
+        "v": 21,
+        "total": 63,
+        "goal": 30
+       },
+       {
+        "day": "四",
+        "v": 34,
+        "total": 97,
+        "goal": 30
+       },
+       {
+        "day": "五",
+        "v": 28,
+        "total": 125,
+        "goal": 30
+       },
+       {
+        "day": "六",
+        "v": 46,
+        "total": 171,
+        "goal": 30
+       },
+       {
+        "day": "日",
+        "v": 38,
+        "total": 209,
+        "goal": 30
+       }
+      ]
+     },
+     "xField": "day",
+     "yField": "v",
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": false
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       }
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "tick": {
+        "visible": false
+       },
+       "domainLine": {
+        "visible": false
+       },
+       "grid": {
+        "visible": true,
+        "style": {
+         "stroke": "rgba(128,120,116,0.32)",
+         "lineDash": [
+          3,
+          3
+         ]
+        }
+       },
+       "label": {
+        "visible": true,
+        "autoRotate": false,
+        "space": 6,
+        "style": {
+         "fontSize": 11
+        }
+       },
+       "min": 0,
+       "max": 55
+      }
+     ],
+     "bar": {
+      "style": {
+       "fill": "#7E952F",
+       "cornerRadius": [
+        5,
+        5,
+        0,
+        0
+       ]
+      }
+     },
+     "barMaxWidth": 36,
+     "label": {
+      "visible": true,
+      "style": {
+       "fontSize": 11,
+       "fontWeight": 600
+      },
+      "position": "outside",
+      "offset": 3
+     }
+    },
+    "aspect_ratio": "3:1"
+   }
+  ]
+ }
+}
