@@ -1,0 +1,175 @@
+{
+  "schema": "2.0",
+  "config": {
+    "compact_width": false,
+    "summary": { "content": "学习周报：本周学习 240 分钟，比上周多 20%" },
+    "style": {
+      "color": {
+        "section_muted": {
+          "light_mode": "rgba(143, 149, 158, 1)",
+          "dark_mode": "rgba(168, 173, 181, 1)"
+        }
+      }
+    }
+  },
+  "body": {
+    "direction": "vertical",
+    "vertical_spacing": "0px",
+    "padding": "0px 0px 0px 0px",
+    "elements": [
+      {
+        "tag": "div",
+        "icon": { "tag": "standard_icon", "token": "education_outlined", "color": "blue" },
+        "text": { "tag": "lark_md", "content": "**学习周报**", "text_align": "left" },
+        "text_size": "heading",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "height": "auto",
+        "background_style": "grey-50",
+        "corner_radius": "8px",
+        "padding": "12px 16px 12px 16px",
+        "margin": "12px 20px 0px 20px",
+        "direction": "vertical",
+        "vertical_spacing": "4px",
+        "elements": [
+          {
+            "tag": "markdown",
+            "content": "**本周学习 240 分钟，比上周<font color='green'>多 20%</font>**",
+            "text_align": "left",
+            "text_size": "heading"
+          },
+          {
+            "tag": "markdown",
+            "content": "上周 200 分钟，本周多 40 分钟。周五学得最多，周六没有学习。",
+            "text_align": "left",
+            "text_size": "normal"
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>每日学习时长（分钟）</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "chart",
+        "height": "180px",
+        "margin": "8px 20px 0px 20px",
+        "chart_spec": {
+          "type": "bar",
+          "background": "transparent",
+          "data": {
+            "values": [
+              { "day": "周一", "minutes": 42 },
+              { "day": "周二", "minutes": 35 },
+              { "day": "周三", "minutes": 50 },
+              { "day": "周四", "minutes": 28 },
+              { "day": "周五", "minutes": 61 },
+              { "day": "周六", "minutes": 0 },
+              { "day": "周日", "minutes": 24 }
+            ]
+          },
+          "xField": "day",
+          "yField": "minutes",
+          "color": ["#3370FF"],
+          "barMaxWidth": 28,
+          "label": { "visible": true, "position": "top" },
+          "legends": { "visible": false },
+          "axes": [
+            { "orient": "bottom", "type": "band" },
+            { "orient": "left", "type": "linear", "visible": false, "min": 0 }
+          ]
+        }
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>课程与练习</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "12px",
+        "margin": "8px 20px 0px 20px",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "height": "auto",
+                "background_style": "grey-50",
+                "corner_radius": "8px",
+                "padding": "12px 16px 12px 16px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  { "tag": "markdown", "content": "课程完成率", "text_align": "left", "text_size": "notation" },
+                  { "tag": "markdown", "content": "**72%**", "text_align": "left", "text_size": "heading" },
+                  { "tag": "markdown", "content": "<font color='grey'>共 25 节，已完成 18 节</font>", "text_align": "left", "text_size": "notation" }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "elements": [
+              {
+                "tag": "interactive_container",
+                "behaviors": [],
+                "width": "fill",
+                "height": "auto",
+                "background_style": "grey-50",
+                "corner_radius": "8px",
+                "padding": "12px 16px 12px 16px",
+                "direction": "vertical",
+                "vertical_spacing": "4px",
+                "elements": [
+                  { "tag": "markdown", "content": "练习正确率", "text_align": "left", "text_size": "notation" },
+                  { "tag": "markdown", "content": "**80%**", "text_align": "left", "text_size": "heading" },
+                  { "tag": "markdown", "content": "<font color='grey'>共 20 题，答对 16 题</font>", "text_align": "left", "text_size": "notation" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "markdown",
+        "content": "<font color='section_muted'>下周要做</font>",
+        "text_align": "left",
+        "text_size": "normal",
+        "margin": "20px 20px 0px 20px"
+      },
+      {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "height": "auto",
+        "background_style": "grey-50",
+        "corner_radius": "8px",
+        "padding": "12px 16px 12px 16px",
+        "margin": "8px 20px 20px 20px",
+        "direction": "vertical",
+        "vertical_spacing": "8px",
+        "elements": [
+          { "tag": "markdown", "content": "1. 复习错题 4 道\n2. 完成第 19～21 节", "text_align": "left", "text_size": "normal" }
+        ]
+      }
+    ]
+  }
+}
