@@ -1,0 +1,13 @@
+错误：path=$.config.style.color.section_muted.light_mode property=light_mode keyword=houseRule/sectionMutedToken message=正文小节标题必须使用独立的 section_muted 明暗色 token；暗色模式单独适配且两种模式均使用不透明字面量
+错误：path=$.config.style.color.section_muted.dark_mode property=dark_mode keyword=houseRule/sectionMutedToken message=正文小节标题必须使用独立的 section_muted 明暗色 token；暗色模式单独适配且两种模式均使用不透明字面量
+错误：path=$.body.elements[0].icon.token property=token keyword=houseRule/standardIconRegistry message=standard_icon token 必须来自冻结的飞书官方图标枚举；未知 token 会在客户端显示为空白或缺图
+通过：有效的 card 互动卡片 JSON
+
+--- 外层复核：占位符源、绑定后源、额外编译后检查 ---
+通过：有效的 card 互动卡片 JSON
+通过：有效的 card 互动卡片 JSON
+
+编译后额外对照校验：1
+错误：path=$.body.elements[3] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
+错误：path=$.body.elements[5] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
+错误：path=$.body.elements[7] property=- keyword=houseRule/plainSectionHeadingStyle message=正文小节标题统一使用独立 markdown、section_muted 且不加粗；保留既有小节字号，新建小节默认 text_size=normal。Header 主标题不受此规则影响
