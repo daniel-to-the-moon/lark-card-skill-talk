@@ -7,7 +7,7 @@
 | 项目 | 值 |
 | :--- | :--- |
 | 输入 | `create-theme-card-templates-20261221.zip`（`a0f2f594da18…`） |
-| 候选包 | [`create-theme-card-iterated-20261221.zip`](../../candidates/2026-12-21-create-theme-card/create-theme-card-iterated-20261221.zip)，4098181 字节 |
+| 候选包 | [`create-theme-card-iterated-20261221.zip`](../../candidates/2026-12-21-create-theme-card/create-theme-card-iterated-20261221.zip)，4771243 字节 |
 | SHA-256 | `67edadabcabc0090f715ff7dcf2fb1cc7f06de81382c7196a571740ff30f71d8` |
 
 ## 改了什么

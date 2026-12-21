@@ -137,11 +137,11 @@
 
 ### 事实
 
-| 关卡 | 谁来看 | 看什么 | 真实例子 |
+| 关卡 | 谁来看 | 查什么 | 拦下的例子 |
 | :--- | :--- | :--- | :--- |
-| 1. 脚本（`validate_card.ts`） | 程序 | 79 条硬规则，如间距、圆角、图标、图表底色 | 圆角写在不支持的容器上 |
-| 2. 自评（`beauty-review.md`） | AI | 7 个维度：首屏、图标、层级、组件、图表、文字密度、整体协调 | 第一眼看不到结论 |
-| 3. 五问（`SKILL.md`） | AI | 结论在前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
+| 1. [格式脚本](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts) | 程序 | 79 条硬规则，如间距、圆角、图标 | 圆角写在不支持的容器上 |
+| 2. [审美自评](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md) | AI | 7 个维度，如首屏、层级、图表 | 第一眼看不到结论 |
+| 3. [内容五问](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415) | AI | 结论在最前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
 | 4. 飞书截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
 第一关不通过，卡片不能交付。第二、三关靠 AI 逐条自查，没有程序强制。第四关必须有人看。前三关的规则都在[候选 Skill 包](../candidates/2026-12-21-create-theme-card/README.md)里。
@@ -188,9 +188,9 @@
 
 检查由三样东西组成：
 
-- **校验脚本（`validate_card.ts`）**：判断对错分明的事，比如内边距在不在规定的几档里。不通过就不能交付。
-- **审美自检（`beauty-review.md`）**：7 个维度的评分标准，文件里叫「维度 Rubric」，比如第一眼能不能看到结论。由 AI 读懂内容后自查，没有程序强制。
-- **内容五问（`SKILL.md`）**：校验通过后再问一遍，写在「卡片校验」一节里。
+- **校验脚本（[`validate_card.ts`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts)）**：判断对错分明的事，比如内边距在不在规定的几档里。不通过就不能交付。
+- **审美自检（[`beauty-review.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md)）**：7 个维度的评分标准，文件里叫「维度 Rubric」，比如第一眼能不能看到结论。由 AI 读懂内容后自查，没有程序强制。
+- **内容五问（[`SKILL.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415)）**：校验通过后再问一遍：结论在最前吗？数字重复吗？标题和图对得上吗？有没有用户没给的内容？明暗都看得清吗？
 
 学习手记模板里的 `rubric.json` 名字相近，存的却是你的个人偏好，和 `beauty-review.md` 不是一回事。只有主动提醒类卡片另带一个实验脚本 `proactive_card_checklist.mjs`，其他卡片用不到。
 
@@ -198,10 +198,10 @@
 
 | 管什么 | 主要文件 | 在卡片上看到的变化 |
 | :--- | :--- | :--- |
-| 写什么 | `content.md`、`SKILL.md` 里的模块取舍 | 结论提前，没数据的模块消失 |
-| 怎么排 | `SKILL.md`；多图时用 `plan_image_layout.mjs` | 标准宽度，借用看板模板时最多两栏，多张图对齐等高 |
+| 写什么 | [`content.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/content.md)、[`SKILL.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md) 里的模块取舍 | 结论提前，没数据的模块消失 |
+| 怎么排 | `SKILL.md`；多图时用 [`plan_image_layout.mjs`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/plan_image_layout.mjs) | 标准宽度，借用看板模板时最多两栏，多张图对齐等高 |
 | 穿什么 | [`themes.json`](../templates/board-themes-30/themes.json) 和 30 套模板；另有 3 种内置风格 | 颜色、圆角、整体气质 |
-| 怎么画 | `chart.md`；`card-schema.json` 规定有哪些字段可用 | 图表类型、柱顶数字、底色 |
+| 怎么画 | [`chart.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/schema/chart.md)；`card-schema.json` 规定有哪些字段可用 | 图表类型、柱顶数字、底色 |
 | 配什么图 | [封面工具](../templates/board-themes-30/make-cover.mjs)；201 个图标 | 封面图形、图标风格 |
 | 你的偏好 | 学习手记模板的 [`notes.md` 和 `rubric.json`](../templates/study-notes-card/memory/README.md) | 强调色、标题长度、模块顺序 |
 | 查一遍 | `validate_card.ts`、`beauty-review.md`、`SKILL.md` 里的五问 | 不直接改画面，不合格就退回去改 |

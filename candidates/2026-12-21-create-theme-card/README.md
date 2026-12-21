@@ -78,3 +78,5 @@ issue #46 曾把主题模板固定在提交 `6555602`。本包里的 `templates/
 | 大小（字节） | `4771243` |
 | SHA-256 | `67edadabcabc0090f715ff7dcf2fb1cc7f06de81382c7196a571740ff30f71d8` |
 | 改动说明 | [docs/iterations/2026-12-21-create-theme-card.md](../../docs/iterations/2026-12-21-create-theme-card.md) |
+
+`files/` 里是这份包中几个规则文件的原文，方便直接阅读和链接。完整内容以 zip 为准。
