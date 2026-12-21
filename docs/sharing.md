@@ -77,7 +77,7 @@
 | 3. 五问 | AI | 结论在前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
 | 4. 截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
-想看四个 AI 实际做同一张卡的过程，见首页的[行动轨迹延伸](../README.md#traces)。
+想看四个 AI 实际做同一张卡的过程，见首页的[行动轨迹延伸](../README.md#traces)。想知道哪些文件决定卡片外观，见[规则文件延伸](../README.md#rule-files)。
 
 *动图把几轮返工里的问题拼在了一张示意卡上。第 3 关是这次迭代新加的，目前在[候选包](../candidates/2026-12-21-create-theme-card/README.md)里。*
 
@@ -172,6 +172,6 @@
 - **四道关**：规则数统计自候选包的 `validate_card.ts`。新会话验收目前只有 3 张，全部由 Claude 生成，见[迭代记录](iterations/2026-12-21-create-theme-card.md)。
 - **记忆**：用户意见是按规则模拟的，结果偏乐观，见 [Skill 越用越好](skill-memory.md)。
 - **外部研究**：数字和结论来自论文摘要，我们没有复现。它们研究的是网页、广告或文字，不是飞书卡片，只能作旁证。两篇得到 0.25 的论文人数和题量相同，可能用了同一批数据，不算两次独立验证。
-- **动图**：本文 5 张，首页另有 1 张行动轨迹。第 1、5 张按真实卡片 JSON 绘制，不是飞书截图；第 2 张是飞书截图；第 3、4 张是示意卡。重新生成见 [`images/four-questions/src/build.py`](images/four-questions/src/build.py)。
+- **动图**：本文 5 张，首页另有 2 张（规则文件、行动轨迹）。第 1、5 张按真实卡片 JSON 绘制，不是飞书截图；第 2 张是飞书截图；第 3、4 张是示意卡。重新生成见 [`images/four-questions/src/build.py`](images/four-questions/src/build.py)。
 
 想看更细的讲稿：[20 分钟审美分享稿](talk-aesthetic-20min.md) · [功能宣讲稿](feature-talk.md) · [提示词手册](prompt-guide.md)
