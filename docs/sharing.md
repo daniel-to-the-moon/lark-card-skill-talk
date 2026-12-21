@@ -72,11 +72,11 @@
 
 ![动图：一张有四处毛病的卡片依次过四关，每关圈出一处问题并改掉](images/four-questions/q3-aesthetic-review.gif)
 
-| 关卡 | 谁来看 | 看什么 | 真实拦下的例子 |
+| 关卡 | 谁来看 | 查什么 | 拦下的例子 |
 | :--- | :--- | :--- | :--- |
-| 1. 脚本（`validate_card.ts`） | 程序 | 79 条硬规则：间距、圆角、图标、图表底色等 | 圆角写在不支持的容器上，客户端不会显示 |
-| 2. 自评（`beauty-review.md`） | AI | 7 个维度：首屏、图标、层级、组件、图表、文字密度、整体协调 | 第一眼看不到结论 |
-| 3. 五问（`SKILL.md`） | AI | 结论在前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
+| 1. [格式脚本](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts) | 程序 | 79 条硬规则，如间距、圆角、图标 | 圆角写在不支持的容器上 |
+| 2. [审美自评](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md) | AI | 7 个维度，如首屏、层级、图表 | 第一眼看不到结论 |
+| 3. [内容五问](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415) | AI | 结论在最前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
 | 4. 飞书截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
 想看四个 AI 实际做同一张卡的过程，见首页的[行动轨迹延伸](../README.md#traces)。想知道哪些文件决定卡片外观，见[规则文件延伸](../README.md#rule-files)。
@@ -95,7 +95,7 @@
 
 **前三关过了，也不代表好看。** 它们只能保证没有明显的错。最后那一关没有自动化，封面问题就是在那里被发现的。
 
-发现之后，我们改的不只是那张图，还给 Skill 加了规则和一个画封面的小工具：封面不写主题名，也不重复正文里已有的图表。人只需要指出一次，下次就有机会在前面拦住。这也是 Anthropic [Skill 编写指南](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)的建议：先找到真实的失败，再写规则，并让 AI「校验、修改、再校验」。
+发现之后，我们改的不只是那张图，还给 Skill 加了规则和一个画封面的小工具：保留主题海报，只把主题名换成卡片自己的标题。人只需要指出一次，下次就有机会在前面拦住。这也是 Anthropic [Skill 编写指南](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)的建议：先找到真实的失败，再写规则，并让 AI「校验、修改、再校验」。
 
 ## 四、个人怎样用好这个 Skill？
 
@@ -110,7 +110,7 @@
 给谁看：我自己，每周一早上看。
 第一眼要看到：这周比上周多学了 40 分钟。
 数据：每天学习分钟数……；课程 25 节，完成 18 节。没给的不要补。
-风格：Swiss Lime 的配色和圆角；封面同风格，不写主题名，不重复图表。
+风格：Swiss Lime 的配色和圆角；保留主题海报，标题换成「学习周报」。
 ```
 
 生成之后，这几个习惯最有用：

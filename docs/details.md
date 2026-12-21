@@ -54,14 +54,14 @@
 2. 改开头的 16 个颜色。先定画布、卡面和主要文字，再定按钮和高亮，最后才是点缀色。顺序反过来，很容易选出一组好看却读不清的颜色。
 3. 在图表配置里搜索「#」，把写死的颜色一起换掉。
 4. 按主题的性格定圆角。直角显得利落，大圆角显得柔和，但同一张卡里要统一。
-5. 用[封面工具](../templates/board-themes-30/make-cover.mjs)画一张同风格的封面，不写主题名，也不重复正文里的图表。
+5. 用[封面工具](../templates/board-themes-30/make-cover.mjs)保留主题海报，把主题名换成卡片自己的短标题。
 6. 跑一遍校验，再发给自己，在浅色和深色下各看一眼。颜色固定的面板里，文字颜色也要固定，不然切换明暗后会看不见。
 
 阴影、任意叠放和换字体，卡片目前做不到，见[功能宣讲稿](feature-talk.md)里的能力边界。
 
 ![6 套主题在飞书电脑端的真实截图](images/board-themes/feishu-pc-6-themes.jpg)
 
-*飞书电脑端实拍。图中封面是写着主题名的旧版，新版已经去掉文字。*
+*飞书电脑端实拍。图中封面是写着主题名的旧版，新版会换成卡片自己的标题。*
 
 ---
 
@@ -137,11 +137,11 @@
 
 ### 事实
 
-| 关卡 | 谁来看 | 看什么 | 真实例子 |
+| 关卡 | 谁来看 | 查什么 | 拦下的例子 |
 | :--- | :--- | :--- | :--- |
-| 1. 脚本（`validate_card.ts`） | 程序 | 79 条硬规则，如间距、圆角、图标、图表底色 | 圆角写在不支持的容器上 |
-| 2. 自评（`beauty-review.md`） | AI | 7 个维度：首屏、图标、层级、组件、图表、文字密度、整体协调 | 第一眼看不到结论 |
-| 3. 五问（`SKILL.md`） | AI | 结论在前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
+| 1. [格式脚本](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts) | 程序 | 79 条硬规则，如间距、圆角、图标 | 圆角写在不支持的容器上 |
+| 2. [审美自评](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md) | AI | 7 个维度，如首屏、层级、图表 | 第一眼看不到结论 |
+| 3. [内容五问](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415) | AI | 结论在最前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
 | 4. 飞书截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
 第一关不通过，卡片不能交付。第二、三关靠 AI 逐条自查，没有程序强制。第四关必须有人看。前三关的规则都在[候选 Skill 包](../candidates/2026-12-21-create-theme-card/README.md)里。
@@ -156,7 +156,7 @@
 
 **顺序为什么不能反？** 先让人看，人的注意力会耗在间距和错字上。先把便宜的检查做完，人就只需要回答一个问题：这是我要的吗？
 
-**人看出问题之后呢？** 要往前挪。封面问题第一次由人发现，我们随后加了规则和[画封面的小工具](../templates/board-themes-30/make-cover.mjs)，不写主题名，也不重复正文里已有的图表。下次就有机会在前面拦住。每一轮都让第四关少看一类问题，这才是「审判」真正进步的方式。
+**人看出问题之后呢？** 要往前挪。封面问题第一次由人发现，我们随后加了规则和[画封面的小工具](../templates/board-themes-30/make-cover.mjs)：保留主题海报，只把主题名换成卡片自己的标题。下次就有机会在前面拦住。每一轮都让第四关少看一类问题，这才是「审判」真正进步的方式。
 
 ### 用一张真实的卡走一遍
 
@@ -188,9 +188,9 @@
 
 检查由三样东西组成：
 
-- **校验脚本（`validate_card.ts`）**：判断对错分明的事，比如内边距在不在规定的几档里。不通过就不能交付。
-- **审美自检（`beauty-review.md`）**：7 个维度的评分标准，文件里叫「维度 Rubric」，比如第一眼能不能看到结论。由 AI 读懂内容后自查，没有程序强制。
-- **内容五问（`SKILL.md`）**：校验通过后再问一遍，写在「卡片校验」一节里。
+- **校验脚本（[`validate_card.ts`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts)）**：判断对错分明的事，比如内边距在不在规定的几档里。不通过就不能交付。
+- **审美自检（[`beauty-review.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md)）**：7 个维度的评分标准，文件里叫「维度 Rubric」，比如第一眼能不能看到结论。由 AI 读懂内容后自查，没有程序强制。
+- **内容五问（[`SKILL.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415)）**：校验通过后再问一遍：结论在最前吗？数字重复吗？标题和图对得上吗？有没有用户没给的内容？明暗都看得清吗？
 
 学习手记模板里的 `rubric.json` 名字相近，存的却是你的个人偏好，和 `beauty-review.md` 不是一回事。只有主动提醒类卡片另带一个实验脚本 `proactive_card_checklist.mjs`，其他卡片用不到。
 
@@ -198,10 +198,10 @@
 
 | 管什么 | 主要文件 | 在卡片上看到的变化 |
 | :--- | :--- | :--- |
-| 写什么 | `content.md`、`SKILL.md` 里的模块取舍 | 结论提前，没数据的模块消失 |
-| 怎么排 | `SKILL.md`；多图时用 `plan_image_layout.mjs` | 标准宽度，借用看板模板时最多两栏，多张图对齐等高 |
+| 写什么 | [`content.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/content.md)、[`SKILL.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md) 里的模块取舍 | 结论提前，没数据的模块消失 |
+| 怎么排 | `SKILL.md`；多图时用 [`plan_image_layout.mjs`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/plan_image_layout.mjs) | 标准宽度，借用看板模板时最多两栏，多张图对齐等高 |
 | 穿什么 | [`themes.json`](../templates/board-themes-30/themes.json) 和 30 套模板；另有 3 种内置风格 | 颜色、圆角、整体气质 |
-| 怎么画 | `chart.md`；`card-schema.json` 规定有哪些字段可用 | 图表类型、柱顶数字、底色 |
+| 怎么画 | [`chart.md`](../candidates/2026-12-21-create-theme-card/files/create-theme-card/references/schema/chart.md)；`card-schema.json` 规定有哪些字段可用 | 图表类型、柱顶数字、底色 |
 | 配什么图 | [封面工具](../templates/board-themes-30/make-cover.mjs)；201 个图标 | 封面图形、图标风格 |
 | 你的偏好 | 学习手记模板的 [`notes.md` 和 `rubric.json`](../templates/study-notes-card/memory/README.md) | 强调色、标题长度、模块顺序 |
 | 查一遍 | `validate_card.ts`、`beauty-review.md`、`SKILL.md` 里的五问 | 不直接改画面，不合格就退回去改 |
@@ -214,7 +214,7 @@
 
 **它们影响外观的方式一样吗？** 不一样，可以分成三种，可靠程度依次不同：
 
-1. **直接决定结果。** 主题表里写着什么颜色，卡片就是什么颜色；封面工具收到七个数字，就画七根柱子。只要用了，结果就是确定的。
+1. **直接决定结果。** 主题表里写着什么颜色，卡片就是什么颜色；封面工具收到“学习周报”，就把这四个字写在海报的固定位置。只要用了，结果就是确定的。
 2. **靠 AI 照着做。** 「结论放最前」「最多两栏」写在说明文字里。AI 读到了、理解了、没忘记，才会生效。
 3. **做错了会被拦。** 校验脚本不会让卡片变好看，但能挡住一部分难看的写法。
 
@@ -307,7 +307,7 @@
 给谁看：我自己，每周一早上看。
 第一眼要看到：这周比上周多学了 40 分钟。
 数据：每天学习分钟数……；课程 25 节，完成 18 节。没给的不要补。
-风格：Swiss Lime 的配色和圆角；封面同风格，不写主题名，不重复图表。
+风格：Swiss Lime 的配色和圆角；保留主题海报，标题换成「学习周报」。
 ```
 
 ### 事实

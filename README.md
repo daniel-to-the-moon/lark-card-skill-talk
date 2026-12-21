@@ -88,12 +88,12 @@ AI 顺着底层图表库的属性清单往下查，再逐项发到飞书验证�
 
 ![动图：一张有四处毛病的卡片依次过四关，每关圈出一处问题并改掉](docs/images/four-questions/q3-aesthetic-review.gif)
 
-| 关卡 | 谁来看 | 拦下的例子 |
-| :--- | :--- | :--- |
-| 1. 脚本（`validate_card.ts`） | 程序 | 圆角写在不支持的容器上 |
-| 2. 自评（`beauty-review.md`） | AI | 第一眼看不到结论 |
-| 3. 五问（`SKILL.md`） | AI | 进度条写着 240/240，可是没人给过目标 |
-| 4. 飞书截图 | 人 | 封面写着模板名 |
+| 关卡 | 谁来看 | 查什么 | 拦下的例子 |
+| :--- | :--- | :--- | :--- |
+| 1. [格式脚本](candidates/2026-12-21-create-theme-card/files/create-theme-card/scripts/validate_card.ts) | 程序 | 79 条硬规则，如间距、圆角、图标 | 圆角写在不支持的容器上 |
+| 2. [审美自评](candidates/2026-12-21-create-theme-card/files/create-theme-card/references/beauty-review.md) | AI | 7 个维度，如首屏、层级、图表 | 第一眼看不到结论 |
+| 3. [内容五问](candidates/2026-12-21-create-theme-card/files/create-theme-card/SKILL.md?plain=1#L410-L415) | AI | 结论在最前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
+| 4. 飞书截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
 我们把合格的卡每次改坏一处，15 处里脚本只拦住 7 处。文字改成浅灰、编造目标、顺序颠倒，它都放行。全部通过，只说明没犯格式错误。
 
