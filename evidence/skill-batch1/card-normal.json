@@ -1,0 +1,284 @@
+{
+ "schema": "2.0",
+ "config": {
+  "compact_width": false,
+  "summary": {
+   "content": "学习周报：本周 240 分钟，比上周多 20%"
+  },
+  "style": {
+   "color": {
+    "section_muted": {
+     "light_mode": "rgba(143, 149, 158, 1)",
+     "dark_mode": "rgba(168, 173, 181, 1)"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "vertical_spacing": "0px",
+  "padding": "0px 0px 0px 0px",
+  "elements": [
+   {
+    "tag": "div",
+    "icon": {
+     "tag": "standard_icon",
+     "token": "file-bitable_outlined",
+     "color": "blue"
+    },
+    "text": {
+     "tag": "lark_md",
+     "content": "**本周比上周多学 20%**",
+     "text_align": "left"
+    },
+    "text_size": "heading",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='grey'>学习周报。练习答对 16 / 20 题，课程还剩 7 节。</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "4px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>每天学习时长（分钟），数字由客户端自动配色</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "chart",
+    "chart_spec": {
+     "type": "bar",
+     "background": "transparent",
+     "data": {
+      "values": [
+       {
+        "x": "周一",
+        "y": 42
+       },
+       {
+        "x": "周二",
+        "y": 35
+       },
+       {
+        "x": "周三",
+        "y": 50
+       },
+       {
+        "x": "周四",
+        "y": 28
+       },
+       {
+        "x": "周五",
+        "y": 61
+       },
+       {
+        "x": "周六",
+        "y": 0
+       },
+       {
+        "x": "周日",
+        "y": 24
+       }
+      ]
+     },
+     "xField": "x",
+     "yField": "y",
+     "color": [
+      "#3370FF"
+     ],
+     "barMaxWidth": 36,
+     "bar": {
+      "style": {
+       "cornerRadius": [
+        4,
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     "label": {
+      "visible": true,
+      "position": "top"
+     },
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band"
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "visible": false
+      }
+     ]
+    },
+    "height": "200px",
+    "margin": "8px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>本周和上周对比（分钟），高度 160px</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "chart",
+    "chart_spec": {
+     "type": "bar",
+     "background": "transparent",
+     "data": {
+      "values": [
+       {
+        "x": "上周",
+        "y": 200
+       },
+       {
+        "x": "本周",
+        "y": 240
+       }
+      ]
+     },
+     "xField": "x",
+     "yField": "y",
+     "color": [
+      "#3370FF"
+     ],
+     "barMaxWidth": 36,
+     "bar": {
+      "style": {
+       "cornerRadius": [
+        4,
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     "label": {
+      "visible": true,
+      "position": "top",
+      "smartInvert": false,
+      "style": {
+       "fill": "#000000",
+       "stroke": "#FFFFFF",
+       "lineWidth": 2,
+       "fontSize": 12
+      }
+     },
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band"
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "visible": false
+      }
+     ]
+    },
+    "height": "160px",
+    "margin": "8px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>柱内数字，关闭自动反色</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "chart",
+    "chart_spec": {
+     "type": "bar",
+     "background": "transparent",
+     "data": {
+      "values": [
+       {
+        "x": "周一",
+        "y": 42
+       },
+       {
+        "x": "周二",
+        "y": 35
+       },
+       {
+        "x": "周三",
+        "y": 50
+       },
+       {
+        "x": "周四",
+        "y": 28
+       },
+       {
+        "x": "周五",
+        "y": 61
+       }
+      ]
+     },
+     "xField": "x",
+     "yField": "y",
+     "color": [
+      "#3370FF"
+     ],
+     "barMaxWidth": 36,
+     "bar": {
+      "style": {
+       "cornerRadius": [
+        4,
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     "label": {
+      "visible": true,
+      "position": "inside-top",
+      "formatter": "{y}分",
+      "smartInvert": false,
+      "style": {
+       "fill": "#000000",
+       "stroke": "#FFFFFF",
+       "lineWidth": 2,
+       "fontSize": 12
+      }
+     },
+     "axes": [
+      {
+       "orient": "bottom",
+       "type": "band"
+      },
+      {
+       "orient": "left",
+       "type": "linear",
+       "visible": false
+      }
+     ]
+    },
+    "height": "200px",
+    "margin": "8px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "<font color='section_muted'>下周要做</font>",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "20px 20px 0px 20px"
+   },
+   {
+    "tag": "markdown",
+    "content": "1. 复习错题 4 道\n2. 完成第 19～21 节",
+    "text_align": "left",
+    "text_size": "normal",
+    "margin": "8px 20px 20px 20px"
+   }
+  ]
+ }
+}

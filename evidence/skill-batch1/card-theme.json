@@ -1,0 +1,771 @@
+{
+ "schema": "2.0",
+ "config": {
+  "width_mode": "fill",
+  "compact_width": false,
+  "update_multi": true,
+  "summary": {
+   "content": "学习周报：本周学习 240 分钟，比上周多 20%；课程完成 72%，练习正确率 80%"
+  },
+  "style": {
+   "color": {
+    "cus-0": {
+     "light_mode": "#2A53DD",
+     "dark_mode": "#2A53DD"
+    },
+    "cus-1": {
+     "light_mode": "#FFFFFF",
+     "dark_mode": "#FFFFFF"
+    },
+    "cus-2": {
+     "light_mode": "#EEF2FD",
+     "dark_mode": "#EEF2FD"
+    },
+    "cus-3": {
+     "light_mode": "#5B6785",
+     "dark_mode": "#5B6785"
+    },
+    "cus-4": {
+     "light_mode": "#101A3D",
+     "dark_mode": "#101A3D"
+    },
+    "cus-5": {
+     "light_mode": "#DCE4FF",
+     "dark_mode": "#DCE4FF"
+    },
+    "cus-6": {
+     "light_mode": "#FFF3C4",
+     "dark_mode": "#FFF3C4"
+    },
+    "cus-7": {
+     "light_mode": "#DCE4FF",
+     "dark_mode": "#DCE4FF"
+    },
+    "cus-8": {
+     "light_mode": "#2A53DD",
+     "dark_mode": "#2A53DD"
+    },
+    "cus-9": {
+     "light_mode": "#FFFFFF",
+     "dark_mode": "#FFFFFF"
+    },
+    "cus-10": {
+     "light_mode": "#1E8A5A",
+     "dark_mode": "#1E8A5A"
+    },
+    "cus-11": {
+     "light_mode": "#D9473A",
+     "dark_mode": "#D9473A"
+    },
+    "cus-12": {
+     "light_mode": "#D5DDF6",
+     "dark_mode": "#D5DDF6"
+    },
+    "cus-13": {
+     "light_mode": "#FFFFFF",
+     "dark_mode": "#FFFFFF"
+    },
+    "cus-14": {
+     "light_mode": "#D3DEFF",
+     "dark_mode": "#D3DEFF"
+    },
+    "cus-15": {
+     "light_mode": "#2A53DD",
+     "dark_mode": "#2A53DD"
+    }
+   },
+   "text_size": {
+    "cus-12": {
+     "default": "heading-2",
+     "pc": "heading-2",
+     "mobile": "heading-1"
+    },
+    "cus-11": {
+     "default": "heading-1",
+     "pc": "heading-1",
+     "mobile": "heading-1"
+    },
+    "cus-13": {
+     "default": "heading-3",
+     "pc": "heading-3",
+     "mobile": "heading-3"
+    }
+   }
+  }
+ },
+ "body": {
+  "direction": "vertical",
+  "padding": "0px 0px 0px 0px",
+  "vertical_spacing": "0px",
+  "elements": [
+   {
+    "tag": "interactive_container",
+    "behaviors": [],
+    "width": "fill",
+    "direction": "vertical",
+    "padding": "12px 12px 12px 12px",
+    "vertical_spacing": "12px",
+    "background_style": "cus-0",
+    "corner_radius": "0px",
+    "elements": [
+     {
+      "tag": "interactive_container",
+      "behaviors": [],
+      "width": "fill",
+      "direction": "vertical",
+      "padding": "16px 16px 16px 16px",
+      "vertical_spacing": "8px",
+      "background_style": "cus-1",
+      "corner_radius": "24px",
+      "elements": [
+       {
+        "tag": "column_set",
+        "flex_mode": "stretch",
+        "horizontal_spacing": "16px",
+        "columns": [
+         {
+          "tag": "column",
+          "width": "weighted",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "8px",
+          "vertical_align": "center",
+          "elements": [
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "notation",
+            "content": "<font color='cus-3'>学习周报 · 本周结论</font>"
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "cus-12",
+            "content": "**<font color='cus-4'>学习时间比上周多了 20%</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "normal",
+            "content": "<font color='cus-3'>7 天里有 6 天在学，周五最多，周六为 0 分钟。练习答错 4 题，下周要复习。</font>"
+           }
+          ],
+          "weight": 1
+         },
+         {
+          "tag": "column",
+          "width": "weighted",
+          "padding": "0px 0px 0px 0px",
+          "vertical_spacing": "4px",
+          "vertical_align": "center",
+          "elements": [
+           {
+            "tag": "img",
+            "img_key": "POSTER_cobalt-syllabus",
+            "alt": {
+             "tag": "plain_text",
+             "content": "学习周报封面：波峰高度表示周一到周日的学习时长，周五最高，周六为 0",
+             "text_align": "left"
+            },
+            "preview": true,
+            "transparent": false,
+            "scale_type": "crop_top",
+            "size": "77:29",
+            "corner_radius": "16px",
+            "element_id": "cover"
+           }
+          ],
+          "weight": 1
+         }
+        ]
+       }
+      ],
+      "element_id": "conclusion"
+     },
+     {
+      "tag": "column_set",
+      "flex_mode": "stretch",
+      "horizontal_spacing": "12px",
+      "columns": [
+       {
+        "tag": "column",
+        "width": "weighted",
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "vertical_align": "top",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-4",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "normal",
+            "content": "<font color='cus-1'>本周学习时长</font>"
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "heading-0",
+            "content": "**<font color='cus-1'>240 分钟</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "notation",
+            "content": "<font color='cus-14'>上周 200 分钟，多了 40 分钟</font>"
+           }
+          ],
+          "element_id": "study_time"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-4",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "notation",
+            "content": "<font color='cus-14'>每天学习时长（分钟）</font>"
+           },
+           {
+            "tag": "chart",
+            "height": "128px",
+            "preview": true,
+            "element_id": "daily_chart",
+            "chart_spec": {
+             "background": "#101A3D",
+             "animation": false,
+             "media": [],
+             "padding": 0,
+             "type": "bar",
+             "data": {
+              "values": [
+               {
+                "day": "周一",
+                "minutes": 42,
+                "level": "其他"
+               },
+               {
+                "day": "周二",
+                "minutes": 35,
+                "level": "其他"
+               },
+               {
+                "day": "周三",
+                "minutes": 50,
+                "level": "其他"
+               },
+               {
+                "day": "周四",
+                "minutes": 28,
+                "level": "其他"
+               },
+               {
+                "day": "周五",
+                "minutes": 61,
+                "level": "最多"
+               },
+               {
+                "day": "周六",
+                "minutes": 0,
+                "level": "其他"
+               },
+               {
+                "day": "周日",
+                "minutes": 24,
+                "level": "其他"
+               }
+              ]
+             },
+             "xField": "day",
+             "yField": "minutes",
+             "seriesField": "level",
+             "stack": true,
+             "legends": {
+              "visible": false
+             },
+             "label": {
+              "visible": true,
+              "position": "top",
+              "overlap": false,
+              "style": {
+               "fill": "#000000",
+               "stroke": "#FFFFFF",
+               "lineWidth": 2,
+               "fontSize": 12
+              },
+              "smartInvert": false
+             },
+             "axes": [
+              {
+               "orient": "bottom",
+               "type": "band",
+               "visible": true,
+               "bandPaddingInner": 0.3,
+               "bandPaddingOuter": 0.1,
+               "label": {
+                "visible": true,
+                "style": {
+                 "fill": "#D3DEFF",
+                 "fontSize": 12
+                }
+               },
+               "tick": {
+                "visible": false
+               },
+               "domainLine": {
+                "visible": false
+               },
+               "grid": {
+                "visible": false
+               }
+              },
+              {
+               "orient": "left",
+               "type": "linear",
+               "min": 0,
+               "max": 72,
+               "nice": false,
+               "visible": false
+              }
+             ],
+             "color": [
+              "#D5DDF6",
+              "#FFC83D"
+             ],
+             "bar": {
+              "style": {
+               "cornerRadius": [
+                5,
+                5,
+                2,
+                2
+               ]
+              }
+             }
+            }
+           }
+          ],
+          "element_id": "daily_time"
+         }
+        ],
+        "weight": 1
+       },
+       {
+        "tag": "column",
+        "width": "weighted",
+        "padding": "0px 0px 0px 0px",
+        "vertical_spacing": "16px",
+        "vertical_align": "top",
+        "elements": [
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "div",
+            "icon": {
+             "tag": "custom_icon",
+             "img_key": "ICON_cobalt-syllabus_progress"
+            },
+            "text": {
+             "tag": "lark_md",
+             "content": "<font color='cus-4'>课程进度</font>",
+             "text_size": "normal",
+             "text_align": "left"
+            }
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "heading-0",
+            "content": "**<font color='cus-4'>72%</font>**"
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "notation",
+            "content": "<font color='cus-3'>已完成 18 / 25 节，还剩 7 节</font>"
+           },
+           {
+            "tag": "chart",
+            "height": "7px",
+            "preview": false,
+            "chart_spec": {
+             "background": "#FFFFFF",
+             "animation": false,
+             "media": [],
+             "padding": 0,
+             "legends": {
+              "visible": false
+             },
+             "label": {
+              "visible": false
+             },
+             "type": "linearProgress",
+             "direction": "horizontal",
+             "cornerRadius": 3.5,
+             "bandWidth": 7,
+             "min": 0,
+             "max": 25,
+             "data": {
+              "values": [
+               {
+                "name": "课程进度",
+                "value": 18
+               }
+              ]
+             },
+             "xField": "value",
+             "yField": "name",
+             "axes": [
+              {
+               "orient": "left",
+               "type": "band",
+               "visible": false,
+               "bandPaddingInner": 0,
+               "bandPaddingOuter": 0
+              },
+              {
+               "orient": "bottom",
+               "type": "linear",
+               "min": 0,
+               "max": 25,
+               "nice": false,
+               "visible": false
+              }
+             ],
+             "color": [
+              "#2A53DD"
+             ],
+             "track": {
+              "style": {
+               "fill": "#D5DDF6",
+               "cornerRadius": 3.5
+              }
+             },
+             "progress": {
+              "style": {
+               "cornerRadius": 3.5,
+               "fill": "#2A53DD"
+              }
+             }
+            }
+           }
+          ],
+          "element_id": "course"
+         },
+         {
+          "tag": "interactive_container",
+          "behaviors": [],
+          "width": "fill",
+          "direction": "vertical",
+          "padding": "16px 16px 16px 16px",
+          "vertical_spacing": "8px",
+          "background_style": "cus-1",
+          "corner_radius": "24px",
+          "elements": [
+           {
+            "tag": "column_set",
+            "flex_mode": "none",
+            "horizontal_spacing": "8px",
+            "columns": [
+             {
+              "tag": "column",
+              "width": "weighted",
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "8px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "markdown",
+                "text_align": "left",
+                "text_size": "normal",
+                "content": "<font color='cus-4'>练习正确率</font>"
+               },
+               {
+                "tag": "markdown",
+                "text_align": "left",
+                "text_size": "heading-0",
+                "content": "**<font color='cus-4'>80%</font>**"
+               }
+              ],
+              "weight": 1
+             },
+             {
+              "tag": "column",
+              "width": "54px",
+              "padding": "0px 0px 0px 0px",
+              "vertical_spacing": "4px",
+              "vertical_align": "center",
+              "elements": [
+               {
+                "tag": "img",
+                "img_key": "ICON_cobalt-syllabus_quiz",
+                "alt": {
+                 "tag": "plain_text",
+                 "content": "抽象纹样配图",
+                 "text_align": "left"
+                },
+                "preview": false,
+                "transparent": false,
+                "scale_type": "crop_center",
+                "size": "54px 54px",
+                "corner_radius": "12px"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "tag": "markdown",
+            "text_align": "left",
+            "text_size": "notation",
+            "content": "<font color='cus-3'>本周 20 题，答对 16 题</font>"
+           },
+           {
+            "tag": "chart",
+            "height": "7px",
+            "preview": false,
+            "chart_spec": {
+             "background": "#FFFFFF",
+             "animation": false,
+             "media": [],
+             "padding": 0,
+             "legends": {
+              "visible": false
+             },
+             "label": {
+              "visible": false
+             },
+             "type": "linearProgress",
+             "direction": "horizontal",
+             "cornerRadius": 3.5,
+             "bandWidth": 7,
+             "min": 0,
+             "max": 20,
+             "data": {
+              "values": [
+               {
+                "name": "练习正确率",
+                "value": 16
+               }
+              ]
+             },
+             "xField": "value",
+             "yField": "name",
+             "axes": [
+              {
+               "orient": "left",
+               "type": "band",
+               "visible": false,
+               "bandPaddingInner": 0,
+               "bandPaddingOuter": 0
+              },
+              {
+               "orient": "bottom",
+               "type": "linear",
+               "min": 0,
+               "max": 20,
+               "nice": false,
+               "visible": false
+              }
+             ],
+             "color": [
+              "#2A53DD"
+             ],
+             "track": {
+              "style": {
+               "fill": "#D5DDF6",
+               "cornerRadius": 3.5
+              }
+             },
+             "progress": {
+              "style": {
+               "cornerRadius": 3.5,
+               "fill": "#2A53DD"
+              }
+             }
+            }
+           }
+          ],
+          "element_id": "practice"
+         }
+        ],
+        "weight": 1
+       }
+      ]
+     },
+     {
+      "tag": "interactive_container",
+      "behaviors": [],
+      "width": "fill",
+      "direction": "vertical",
+      "padding": "16px 16px 16px 16px",
+      "vertical_spacing": "12px",
+      "background_style": "cus-1",
+      "corner_radius": "24px",
+      "elements": [
+       {
+        "tag": "markdown",
+        "text_align": "left",
+        "text_size": "cus-13",
+        "content": "**<font color='cus-4'>下周要做</font>**"
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-5",
+        "corner_radius": "16px",
+        "elements": [
+         {
+          "tag": "column_set",
+          "flex_mode": "none",
+          "horizontal_spacing": "12px",
+          "columns": [
+           {
+            "tag": "column",
+            "width": "52px",
+            "padding": "0px 0px 0px 0px",
+            "vertical_spacing": "4px",
+            "vertical_align": "center",
+            "elements": [
+             {
+              "tag": "img",
+              "img_key": "ICON_cobalt-syllabus_megaphone",
+              "alt": {
+               "tag": "plain_text",
+               "content": "抽象纹样配图",
+               "text_align": "left"
+              },
+              "preview": false,
+              "transparent": false,
+              "scale_type": "crop_center",
+              "size": "52px 52px",
+              "corner_radius": "12px"
+             }
+            ]
+           },
+           {
+            "tag": "column",
+            "width": "weighted",
+            "padding": "0px 0px 0px 0px",
+            "vertical_spacing": "4px",
+            "vertical_align": "center",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_align": "left",
+              "text_size": "normal",
+              "content": "**<font color='cus-4'>复习错题 4 道</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_align": "left",
+              "text_size": "notation",
+              "content": "<font color='cus-4'>本周练习答错 4 题</font>"
+             }
+            ],
+            "weight": 1
+           }
+          ]
+         }
+        ],
+        "element_id": "todo_review"
+       },
+       {
+        "tag": "interactive_container",
+        "behaviors": [],
+        "width": "fill",
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "vertical_spacing": "8px",
+        "background_style": "cus-6",
+        "corner_radius": "16px",
+        "elements": [
+         {
+          "tag": "column_set",
+          "flex_mode": "none",
+          "horizontal_spacing": "12px",
+          "columns": [
+           {
+            "tag": "column",
+            "width": "52px",
+            "padding": "0px 0px 0px 0px",
+            "vertical_spacing": "4px",
+            "vertical_align": "center",
+            "elements": [
+             {
+              "tag": "img",
+              "img_key": "ICON_cobalt-syllabus_stats",
+              "alt": {
+               "tag": "plain_text",
+               "content": "抽象纹样配图",
+               "text_align": "left"
+              },
+              "preview": false,
+              "transparent": false,
+              "scale_type": "crop_center",
+              "size": "52px 52px",
+              "corner_radius": "12px"
+             }
+            ]
+           },
+           {
+            "tag": "column",
+            "width": "weighted",
+            "padding": "0px 0px 0px 0px",
+            "vertical_spacing": "4px",
+            "vertical_align": "center",
+            "elements": [
+             {
+              "tag": "markdown",
+              "text_align": "left",
+              "text_size": "normal",
+              "content": "**<font color='cus-4'>完成第 19～21 节</font>**"
+             },
+             {
+              "tag": "markdown",
+              "text_align": "left",
+              "text_size": "notation",
+              "content": "<font color='cus-4'>共 3 节，学完到 21 / 25 节</font>"
+             }
+            ],
+            "weight": 1
+           }
+          ]
+         }
+        ],
+        "element_id": "todo_lessons"
+       }
+      ],
+      "element_id": "next_week"
+     }
+    ]
+   }
+  ]
+ }
+}
