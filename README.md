@@ -10,6 +10,12 @@
 
 **[⬇ 下载 1080p 有声成片（MP4，26 MB）](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)**
 
+[![飞书电脑端暗色实拍：组件看板主题卡片滚动浏览，自动播放的无声预览](docs/images/board-themes/feishu-pc-dark-themes-scroll-preview.webp)](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)
+
+*飞书电脑端实拍录屏，55.5 秒，无声。客户端外观是暗色。上面是自动循环的无声预览，点击下载原片（MP4，14 MB）。画面是多套组件看板主题卡片依次滚动出现。数据是组件演示用的模拟数据。这段录屏只拍了飞书电脑端暗色外观。*
+
+**[⬇ 下载飞书电脑端暗色录屏（MP4，14 MB）](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)**
+
 ## 目录
 
 - [一、为什么卡片 Skill 能自定义主题？](#q1)

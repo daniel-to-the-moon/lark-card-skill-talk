@@ -15,6 +15,8 @@
 
 **宣传片**　58.5 秒，1080p：[下载成片（MP4，26 MB）](promo-video/board-themes-30-promo.mp4?raw=true) · [说明和重新渲染的方法](promo-video/README.md)
 
+**飞书实拍**　飞书电脑端暗色外观下的滚动浏览录屏，55.5 秒，无声：[下载录屏（MP4，14 MB）](../../docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)。数据是组件演示用的模拟数据。这段录屏只拍了飞书电脑端暗色外观。根目录 [README](../../README.md) 有自动循环预览。
+
 ## 文件
 
 | 文件 | 内容 |
