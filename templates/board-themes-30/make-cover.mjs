@@ -2,6 +2,8 @@
 // 封面生成器：只用 Node 自带模块，不需要字体、浏览器或联网。封面里永远不写字，标题写在卡片正文里。
 // 按内容画：node make-cover.mjs bars --values 42,35,50,28,61,0,24 --theme swiss-lime --out cover.png
 //           node make-cover.mjs arcs --done 18 --total 25 --theme night-bento --out cover.png
+// 正文已经有同一组数据的图表时，画同风格的主题海报（clock:小时数、book，可以只写一个）：
+//           node make-cover.mjs poster --items clock:4,book --theme swiss-lime --out cover.png
 // 没有合适数据时画纯纹样：node make-cover.mjs motif --theme cobalt-syllabus --out cover.png
 // 重画 30 套无字封面：node make-cover.mjs all --out art
 // 不用主题时，用 --fill "#F6EB94" --line "#7CCDF5" [--mute "#DCCB6E"] 代替 --theme。
@@ -48,6 +50,27 @@ const MOTIF = {
 };
 const motif = n => { const [k, r] = n.split(':'); if (!MOTIF[k]) die('没有这种纹样：' + n); return k === 'corner' ? MOTIF.corner(+r) : MOTIF[k]; };
 
+// 主题海报：线宽和纹样一致，只用主题的底色和线条色
+const seg = (x, y, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], t = Math.max(0, Math.min(1, ((x - a[0]) * dx + (y - a[1]) * dy) / (dx * dx + dy * dy))); return Math.hypot(x - a[0] - dx * t, y - a[1] - dy * t); };
+const ITEM = {
+  clock: (cx, v, line, fill) => {
+    const h = v === undefined ? NaN : +v; if (!(h >= 0 && h <= 12)) die('clock 后面写 0 到 12 的小时数，例如 clock:4');
+    const cy = H / 2, R = 196, end = (deg, l) => [cx + Math.sin(deg * Math.PI / 180) * l, cy - Math.cos(deg * Math.PI / 180) * l], c = [cx, cy], m = end(h % 1 * 360, 142), s = end(h * 30, 94);
+    return (x, y) => { const d = Math.hypot(x - cx, y - cy); if (d > R + 1) return [0, line]; const k = Math.min(1, Math.max(cov(seg(x, y, c, m), 18), cov(seg(x, y, c, s), 26))); return k > 0 ? [Math.min(1, R - d + .5), mix(line, fill, k)] : [Math.min(1, R - d + .5), line]; };
+  },
+  book: (cx, v, line) => {
+    const sy = H - 85, L = [];
+    for (const sd of [-1, 1]) for (let i = 0; i < 7; i++) { const a = [cx, sy], q = [cx + sd * 174, sy - 98 - i * 64], b = [cx + sd * (378 - i * 19), sy - 53 - i * 49], P = []; for (let n = 0; n <= 20; n++) { const t = n / 20, u = 1 - t; P.push([0, 1].map(j => u * u * a[j] + 2 * u * t * q[j] + t * t * b[j])); } L.push(P); }
+    return (x, y) => { if (Math.abs(x - cx) > 392) return [0, line]; let k = 0; for (const P of L) for (let n = 0; n < 20 && k < 1; n++) { if (Math.abs(x - P[n][0]) < 40) k = Math.max(k, cov(seg(x, y, P[n], P[n + 1]), 9)); } return [k, line]; };
+  },
+};
+function poster(items, line, fill) {
+  const l = (items || '').split(',').filter(Boolean).map(s => s.trim().split(':'));
+  if (!l.length || l.length > 2 || l.some(([n]) => !ITEM[n])) die('--items 写 1 到 2 个，可选：' + Object.keys(ITEM).join('、'));
+  const f = l.map(([n, v], i) => ITEM[n](W * (l.length === 1 ? .5 : [.24, .7][i]), v, line, fill));
+  return (x, y) => { for (const g of f) { const r = g(x, y); if (r[0] > 0) return r; } return [0, line]; };
+}
+
 const themes = () => JSON.parse(fs.readFileSync(opt.themes || path.join(here, 'themes.json'), 'utf8')).themes;
 const colours = t => ({ fill: rgb(t.cover.fillHex), line: rgb(t.cover.lineHex) });
 if (!opt.out) die('缺少 --out');
@@ -55,7 +78,7 @@ if (mode === 'all') { fs.mkdirSync(opt.out, { recursive: true }); for (const t o
 else {
   const t = opt.theme && (themes().find(v => v.id === opt.theme) || die('没有这个主题：' + opt.theme));
   const c = t ? colours(t) : { fill: rgb(opt.fill), line: rgb(opt.line) }, mute = opt.mute ? rgb(opt.mute) : mix(c.fill, c.line, mode === 'arcs' ? .5 : .32);
-  const f = mode === 'bars' ? bars((opt.values || '').split(',').map(v => v.trim() === '' ? NaN : +v), c.line, mute) : mode === 'arcs' ? arcs(+opt.done, +opt.total, c.line, mute)
-    : mode === 'motif' ? (m => (x, y) => [m(x, y), c.line])(motif(opt.motif || (t && t.cover.motif) || 'waves')) : die('用法见文件开头：bars | arcs | motif | all');
+  const f = mode === 'bars' ? bars((opt.values || '').split(',').map(v => v.trim() === '' ? NaN : +v), c.line, mute) : mode === 'poster' ? poster(opt.items, c.line, c.fill): mode === 'arcs' ? arcs(+opt.done, +opt.total, c.line, mute)
+    : mode === 'motif' ? (m => (x, y) => [m(x, y), c.line])(motif(opt.motif || (t && t.cover.motif) || 'waves')) : die('用法见文件开头：bars | arcs | poster | motif | all');
   png(c.fill, f, opt.out); console.log('已生成', opt.out);
 }
