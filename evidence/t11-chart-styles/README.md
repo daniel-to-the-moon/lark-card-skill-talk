@@ -11,4 +11,4 @@
 | `style-3.json` | S11～S15 参考线、标记区域、自定义图形、环图 | 通过 | 接受 |
 | `style-4.json` | S16～S20 边界测试 | **不通过**：S19 故意不写背景，触发 `chartOpaqueCanvas` | 接受 |
 
-截图还没有。结果汇总在 [docs/chart-customization.md](../../docs/chart-customization.md)。
+截图由维护者在飞书电脑端拍摄，来自 #54：[暗色](screenshots/feishu-pc-dark.png)、[浅色](screenshots/feishu-pc-light.png)（浅色缺 S1～S5）。手机没测。结果汇总在 [docs/chart-customization.md](../../docs/chart-customization.md)。
