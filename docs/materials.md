@@ -31,7 +31,7 @@
 | 12 | 锁模板 3 次 vs 脚本 5 次 | [取证 §3](evidence-runs/2026-12-15.md#3-模板一致性锁模板让模型改-vs-脚本生成) | ✅ | 可复核 |
 | 13 | 模板现场练习两组命令 | [templates/study-notes-card/references/practice.md](../templates/study-notes-card/references/practice.md) | ✅ 只需 Node 18 以上 | 可复核 |
 | 14 | 维护清单、能保证 / 不能保证 | [功能宣讲稿 §3.3–3.4](feature-talk.md#33-维护模板的日常) | ✅ | 按文档 |
-| 14 | 30 套主题总览图（第 4 轮）：一套结构、30 套配色、抽象封面、各自圆角 | [images/board-themes/overview-30-v4.jpg](images/board-themes/overview-30-v4.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 离线预览 | 可复核 |
+| 14 | 30 套主题总览图（第 4 轮）：一套结构、30 套配色、抽象封面、各自圆角 | [images/board-themes/overview-30-v5.jpg](images/board-themes/overview-30-v5.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 离线预览 | 可复核 |
 | 14 | 飞书电脑端浅色截图：6 套主题合成一张，按圆角从小到大 | [feishu-pc-6-themes.jpg](images/board-themes/feishu-pc-6-themes.jpg)；讲法见[功能宣讲稿 §3.7](feature-talk.md#37-主题模板怎么迭代怎么调用) | ✅ 人员已遮；其余 24 套只看了离线预览；手机修正后没测，暗色模式没测 | 维护者报告（真机截图） |
 | 14 | 组件优化案例：参考图拆成元素 → 对应飞书组件 → 截图找问题 → 修正前后对照（6 处组件 + 整卡对齐） | [case-components-before-after.png](images/board-themes/case-components-before-after.png)、[case-layout-before-after.jpg](images/board-themes/case-layout-before-after.jpg)；讲法见[功能宣讲稿 §3.8](feature-talk.md#38-案例积累素材优化组件) | ✅ 电脑端截图，人员已遮；参考图和用户手机照片不进仓库 | 维护者报告（真机截图） |
 | 14 | 截图里的新发现：深色主题的人员姓名看不清 | [功能宣讲稿 §3.8](feature-talk.md#38-案例积累素材优化组件) | ⚠️ Velvet Night 截图确认，另 3 套按颜色算；模板没改 | 维护者报告 |

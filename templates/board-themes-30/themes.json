@@ -62,10 +62,7 @@
     "small": 10,
     "tiny": 6
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#F6EB94", "lineHex": "#7CCDF5", "motif": "arcs"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#0C0C0F",
@@ -98,10 +95,7 @@
     "small": 12,
     "tiny": 8
    },
-   "cover": {
-    "fill": "c0",
-    "line": "p"
-   },
+   "cover": {"fill": "c0", "line": "p", "fillHex": "#829AEB", "lineHex": "#FFC83D", "motif": "waves"},
    "pattern": "round",
    "tokens": {
     "c0": "#2A53DD",
@@ -134,10 +128,7 @@
     "small": 10,
     "tiny": 8
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#978EE2", "lineHex": "#F29B65", "motif": "reeds"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#1D274A",
@@ -170,10 +161,7 @@
     "small": 18,
     "tiny": 12
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#9B8BE9", "lineHex": "#F2A7C3", "motif": "rays"},
    "pattern": "round",
    "tokens": {
     "c0": "#EDE8FE",
@@ -206,10 +194,7 @@
     "small": 14,
     "tiny": 10
    },
-   "cover": {
-    "fill": "s",
-    "line": "c11"
-   },
+   "cover": {"fill": "s", "line": "c11", "fillHex": "#F09A3E", "lineHex": "#CC5520", "motif": "corner:180"},
    "pattern": "round",
    "tokens": {
     "c0": "#FBF7F1",
@@ -242,10 +227,7 @@
     "small": 2,
     "tiny": 2
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#C9CB6A", "lineHex": "#939467", "motif": "diag"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#F6F3E8",
@@ -278,10 +260,7 @@
     "small": 4,
     "tiny": 4
    },
-   "cover": {
-    "fill": "p",
-    "line": null
-   },
+   "cover": {"fill": "p", "line": null, "fillHex": "#E77957", "lineHex": "#F1B19E", "motif": "diag"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#F3F1E7",
@@ -314,10 +293,7 @@
     "small": 16,
     "tiny": 10
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#4DAE73", "lineHex": "#C6E06A", "motif": "dome"},
    "pattern": "round",
    "tokens": {
     "c0": "#0B3B24",
@@ -350,10 +326,7 @@
     "small": 20,
     "tiny": 12
    },
-   "cover": {
-    "fill": "p",
-    "line": "c11"
-   },
+   "cover": {"fill": "p", "line": "c11", "fillHex": "#ECB18D", "lineHex": "#B8462F", "motif": "rays"},
    "pattern": "round",
    "tokens": {
     "c0": "#FBE5DD",
@@ -386,10 +359,7 @@
     "small": 14,
     "tiny": 10
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#6C9DE8", "lineHex": "#AAC6F2", "motif": "corner:180"},
    "pattern": "round",
    "tokens": {
     "c0": "#0A1233",
@@ -422,10 +392,7 @@
     "small": 8,
     "tiny": 6
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#FA723D", "lineHex": "#B06AD1", "motif": "reeds"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#F3F3F3",
@@ -458,10 +425,7 @@
     "small": 16,
     "tiny": 10
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#5ACCC9", "lineHex": "#F4BE30", "motif": "waves"},
    "pattern": "round",
    "tokens": {
     "c0": "#F6F6F6",
@@ -494,10 +458,7 @@
     "small": 0,
     "tiny": 0
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#CBE417", "lineHex": "#0E0E0E", "motif": "reeds"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#F4F4F2",
@@ -530,10 +491,7 @@
     "small": 10,
     "tiny": 6
    },
-   "cover": {
-    "fill": "c0",
-    "line": "p"
-   },
+   "cover": {"fill": "c0", "line": "p", "fillHex": "#B2BCAE", "lineHex": "#E0F768", "motif": "grid"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#B2BCAE",
@@ -566,10 +524,7 @@
     "small": 16,
     "tiny": 12
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#A4DCB7", "lineHex": "#60B468", "motif": "corner:220"},
    "pattern": "round",
    "tokens": {
     "c0": "#EEF5F0",
@@ -602,10 +557,7 @@
     "small": 18,
     "tiny": 12
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#62B3E3", "lineHex": "#508FB5", "motif": "arcs"},
    "pattern": "round",
    "tokens": {
     "c0": "#EEF4FB",
@@ -638,10 +590,7 @@
     "small": 6,
     "tiny": 4
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#EB7D6C", "lineHex": "#9BB7F0", "motif": "arcs"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#F4F2EE",
@@ -674,10 +623,7 @@
     "small": 16,
     "tiny": 12
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#F46B91", "lineHex": "#73A1EF", "motif": "dome"},
    "pattern": "round",
    "tokens": {
     "c0": "#FDF3EE",
@@ -710,10 +656,7 @@
     "small": 6,
     "tiny": 4
    },
-   "cover": {
-    "fill": "c6",
-    "line": "p"
-   },
+   "cover": {"fill": "c6", "line": "p", "fillHex": "#EEEDFC", "lineHex": "#6A5EF0", "motif": "reeds"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#F1F1F2",
@@ -746,10 +689,7 @@
     "small": 2,
     "tiny": 2
    },
-   "cover": {
-    "fill": "p",
-    "line": null
-   },
+   "cover": {"fill": "p", "line": null, "fillHex": "#B9A37A", "lineHex": "#948363", "motif": "corner:0"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#CBC4B2",
@@ -782,10 +722,7 @@
     "small": 4,
     "tiny": 2
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#E48165", "lineHex": "#2B5C61", "motif": "reeds"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#E9E4E0",
@@ -818,10 +755,7 @@
     "small": 4,
     "tiny": 2
    },
-   "cover": {
-    "fill": "p",
-    "line": null
-   },
+   "cover": {"fill": "p", "line": null, "fillHex": "#C2A37A", "lineHex": "#9B8363", "motif": "diag"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#EFEAE3",
@@ -854,10 +788,7 @@
     "small": 4,
     "tiny": 4
    },
-   "cover": {
-    "fill": "c7",
-    "line": "s"
-   },
+   "cover": {"fill": "c7", "line": "s", "fillHex": "#F9D5E6", "lineHex": "#226C94", "motif": "grid"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#FDF3F8",
@@ -890,10 +821,7 @@
     "small": 8,
     "tiny": 6
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#65A78D", "lineHex": "#A6CCBD", "motif": "corner:40"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#090A0C",
@@ -926,10 +854,7 @@
     "small": 12,
     "tiny": 8
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#E2B5FF", "lineHex": "#9B6BDD", "motif": "arcs"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#140F1A",
@@ -962,10 +887,7 @@
     "small": 6,
     "tiny": 4
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#36C46F", "lineHex": "#7A72E6", "motif": "waves"},
    "pattern": "mixed",
    "tokens": {
     "c0": "#EDF0F5",
@@ -998,10 +920,7 @@
     "small": 20,
     "tiny": 12
    },
-   "cover": {
-    "fill": "s",
-    "line": "p"
-   },
+   "cover": {"fill": "s", "line": "p", "fillHex": "#F2B91B", "lineHex": "#3D7BF2", "motif": "waves"},
    "pattern": "round",
    "tokens": {
     "c0": "#FFF6DA",
@@ -1034,10 +953,7 @@
     "small": 0,
     "tiny": 0
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#E6D25A", "lineHex": "#799DCC", "motif": "corner:0"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#E9ECF2",
@@ -1070,10 +986,7 @@
     "small": 20,
     "tiny": 12
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#98C7FD", "lineHex": "#7A9FC9", "motif": "rays"},
    "pattern": "round",
    "tokens": {
     "c0": "#F1F0F5",
@@ -1106,10 +1019,7 @@
     "small": 0,
     "tiny": 0
    },
-   "cover": {
-    "fill": "p",
-    "line": "s"
-   },
+   "cover": {"fill": "p", "line": "s", "fillHex": "#D6896E", "lineHex": "#4640DB", "motif": "diag"},
    "pattern": "sharp",
    "tokens": {
     "c0": "#1A1A1A",
