@@ -1,18 +1,18 @@
-# 怎样让 AI 做出好看的东西：飞书卡片 Skill 分享
+# 怎样让 AI 做出好看的东西：飞书卡片 Skill
 
 我们让 AI 按「Night Bento」主题做一张学习周报卡片。校验全过，数字全对，封面上却写着两个大字：**Night Bento**。那是模板的名字，和内容毫无关系。
 
-机器能查对错，那好不好看、合不合适，该怎么办？这里用四个问题讲我们的做法和证据。
+机器能查对错，那好不好看、合不合适，该怎么办？
 
 [![30 套主题宣传片：自动播放的无声预览，点击下载 1080p 有声版](templates/board-themes-30/promo-video/preview.webp)](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)
 
-*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。上面是自动循环的无声预览，点击下载 1080p 有声版（26 MB，超过 GitHub 在线播放的大小）。离线预览，不是飞书截图，数据是模拟的。*
+*[组件看板 30 套主题](templates/board-themes-30/)宣传片，58.5 秒。离线渲染，不是飞书截图，数据是模拟的。*
 
 **[⬇ 下载 1080p 有声成片（MP4，26 MB）](templates/board-themes-30/promo-video/board-themes-30-promo.mp4?raw=true)**
 
 [![飞书电脑端暗色实拍：组件看板主题卡片滚动浏览，自动播放的无声预览](docs/images/board-themes/feishu-pc-dark-themes-scroll-preview.webp)](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)
 
-*飞书电脑端实拍录屏，55.5 秒，无声。客户端外观是暗色。上面是自动循环的无声预览，点击下载原片（MP4，14 MB）。画面是多套组件看板主题卡片依次滚动出现。数据是组件演示用的模拟数据。这段录屏只拍了飞书电脑端暗色外观。*
+*飞书电脑端暗色实拍，55.5 秒，无声，数据是模拟的。*
 
 **[⬇ 下载飞书电脑端暗色录屏（MP4，14 MB）](docs/images/board-themes/feishu-pc-dark-themes-scroll.mp4?raw=true)**
 
@@ -26,8 +26,6 @@
 - [四、个人怎样用好这个 Skill？](#q4)
 - [五、给同样在做「AI 生成好看产物」的人](#q5)
 - [六、接下来会怎样？](#q6)
-
-要上台讲，用 [20 分钟版文章](docs/sharing.md)。本页是展开版，补上了事实、依据和推演过程。
 
 ---
 
@@ -160,7 +158,7 @@
 | 3. 五问（`SKILL.md`） | AI | 结论在前吗？数字重复吗？标题和图对得上吗？有没有编的内容？明暗都看得清吗？ | 进度条写着 240/240，可是没人给过目标 |
 | 4. 飞书截图 | 人 | 飞书里的最终样子 | 封面写着模板名 |
 
-第一关不通过，卡片不能交付。第二、三关靠 AI 逐条自查，没有程序强制。第四关必须有人看。前三关的规则都在[候选 Skill 包](candidates/2026-12-21-create-theme-card/README.md)里，其中「五问」是这次迭代新加的。
+第一关不通过，卡片不能交付。第二、三关靠 AI 逐条自查，没有程序强制。第四关必须有人看。前三关的规则都在[候选 Skill 包](candidates/2026-12-21-create-theme-card/README.md)里。
 
 *动图把几轮返工里的问题拼在了一张示意卡上，不是同一张卡的真实记录。*
 
@@ -202,15 +200,13 @@
 
 ![动图：同一份学习数据，从一堆纯文字开始，依次经过内容、排版、主题、图表、封面、偏好六类文件变成完整卡片，最后一类文件只扫描检查](docs/images/four-questions/q7-rule-files.gif)
 
-先对齐检查这一步的叫法，都用包里的实际文件名：
+检查由三样东西组成：
 
 - **校验脚本（`validate_card.ts`）**：判断对错分明的事，比如内边距在不在规定的几档里。不通过就不能交付。
 - **审美自检（`beauty-review.md`）**：7 个维度的评分标准，文件里叫「维度 Rubric」，比如第一眼能不能看到结论。由 AI 读懂内容后自查，没有程序强制。
 - **内容五问（`SKILL.md`）**：校验通过后再问一遍，写在「卡片校验」一节里。
 
-最新的 Skill 主流程里没有叫 checklist 的步骤。学习手记模板里的 `rubric.json` 名字相近，存的却是你的个人偏好，和 `beauty-review.md` 不是一回事。只有主动提醒类卡片另带一个实验脚本 `proactive_card_checklist.mjs`，其他卡片用不到。
-
-上面这三项检查都在最后一步。在它们之前，还有这些文件：
+学习手记模板里的 `rubric.json` 名字相近，存的却是你的个人偏好，和 `beauty-review.md` 不是一回事。只有主动提醒类卡片另带一个实验脚本 `proactive_card_checklist.mjs`，其他卡片用不到。
 
 ### 事实
 
@@ -266,7 +262,7 @@
 
 ## 延伸二：四个 AI 做同一道题的行动轨迹
 
-**一句话：轨迹放在第三节后面最合适，因为它能回答一个只看成品看不出的问题：审美判断到底发生在哪一步？**
+**一句话：四个 AI 都通过了校验，真正让卡片变好的修改，大多发生在通过之后。**
 
 ![动图：Claude、GPT、Grok、Muse 四条路线先后通过校验，三家在通过之后又改了内容，但都没有换掉封面上的模板名](docs/images/four-questions/q6-agent-traces.gif)
 
@@ -304,9 +300,9 @@
 
 看轨迹时先找一个位置：**校验第一次通过之后，AI 还做了什么。** 什么都没做，说明流程缺一步自检；改了很多，就看看哪些修改值得写进规则。
 
-### 怎么读这组数据
+### 数据边界
 
-每家每套主题只跑了一次，**不能用来给模型排名**。记录的详细程度也不同，GPT 的来自事件日志，Grok 的是事后整理。Claude 既是出题方，也是分析方，结论需要别人复核。更完整的分析在[讨论记录](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/56#issuecomment-7916889932)里，写于 GPT 提交之前，本节补上了 GPT 的数据。
+每家每套主题只跑了一次，**不能用来给模型排名**。记录的详细程度也不同，GPT 的来自事件日志，Grok 的是事后整理。Claude 既是出题方，也是分析方，结论需要别人复核。更完整的分析见[讨论记录](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/56#issuecomment-7916889932)，其中不含 GPT 的数据。
 
 ---
 
@@ -340,11 +336,11 @@
 
 **为什么是这四件事？** 倒过来想，AI 做错时错在哪。不知道给谁看，就会写成公告腔。不知道第一眼看什么，就把所有数字排得一样大。没说数据边界，就会补一个你没给过的目标。没说风格，就退回默认样子。四件事正好堵住四种常见的错。
 
-**说不清风格怎么办？** 让它一次出三版，你来挑。挑比描述容易，第六节有研究依据。
+**说不清风格怎么办？** 让它一次出三版，你来挑。挑比描述容易，[有研究](https://arxiv.org/abs/2604.09876)发现，从选择里学到的偏好比用户自己写下来的更管用。
 
 **为什么一次只改一处？** 一次改三处，变好了不知道是哪处起了作用，变坏了也不知道该退回哪处。说清位置和现象就够了，比如「封面和内容没关系」。
 
-**为什么要写回去？** 上一节的轨迹说明，AI 不会自己记住上次的教训。你满意的那次修改，只有存进规则或记忆，才会变成下次的起点。仓库里的「学习手记」模板已经带了这套[记忆功能](docs/real-device.md)。
+**为什么要写回去？** 四个 AI 的轨迹说明，AI 不会自己记住上次的教训。你满意的那次修改，只有存进规则或记忆，才会变成下次的起点。仓库里的「学习手记」模板已经带了这套[记忆功能](docs/real-device.md)。
 
 ### 同一个需求，两种说法
 
@@ -372,11 +368,11 @@
 
 **一句话：把「好看」拆成三份：机器能查的、AI 能自查的、只有人能定的。然后每次把第三份里能说清的部分，往前挪一点。**
 
-网页、幻灯片、海报和报表，遇到的问题和卡片很像。下面按角色说，每条都对应前面的一次真实经历。
+网页、幻灯片、海报和报表，遇到的问题和卡片很像。
 
 ### 设计师：交付规则，不只交付效果图
 
-只给一张效果图，AI 能模仿它，却不知道换了内容该怎么办。第一节的 30 套主题能换，是因为每个颜色都写了分工。可以试着在设计稿之外多交三样东西：变量表、每个变量的用途、一句「不能怎么用」。最后一样最容易被省掉，也最能防止翻车。
+只给一张效果图，AI 能模仿它，却不知道换了内容该怎么办。这 30 套主题能换，是因为每个颜色都写了分工。可以试着在设计稿之外多交三样东西：变量表、每个变量的用途、一句「不能怎么用」。最后一样最容易被省掉，也最能防止翻车。
 
 ### 写 Skill 或提示词的人：规则要来自真实的翻车
 
@@ -430,14 +426,12 @@
 
 **由此推想**，「训练出一个最懂审美的 AI」可能不是终点。连专业设计师都很难达成一致，平均出来的审美只会让人觉得还行。更有价值的是让 AI 学会你的偏好，而最省力的教法就是多挑几次，再把理由留下来。
 
-### 我们自己接下来做什么
+### 还没解决的问题
 
-展望之外，手上还有几件具体的事没做完：
-
-- **补上手机端。** 目前的截图几乎都来自电脑，而很多人是在手机上看消息的。
-- **清理互相矛盾的规则。** 新会话读 Skill 时指出了七处说法不一致，比如预览图到底是不是必须交。规则打架时，AI 只能随便选一边。
-- **验证封面规则。** 规则写进去了，还没有用全新的会话试过，不能说已经解决。
-- **请更多人来挑。** 现在拍板的只有一位用户，换一个人，答案很可能不同。
+- **手机端还不清楚。** 目前的截图几乎都来自电脑，而很多人是在手机上看消息的。
+- **有些规则互相矛盾。** 新会话读 Skill 时指出了七处说法不一致，比如预览图到底是不是必须交。规则打架时，AI 只能随便选一边。
+- **封面规则还没经过检验。** 规则已经写进 Skill，但没有用全新的会话试过，不能说已经解决。
+- **审美样本太少。** 现在拍板的只有一位用户，换一个人，答案很可能不同。
 
 ### 最后
 
@@ -445,68 +439,8 @@
 
 **好看没有标准答案，但你可以把自己的那一份教给它。**
 
-*以上推想是我们的判断，不是研究结论。外部研究的数字来自论文摘要，我们没有复现。完整的来源清单和动图制作说明，见[文章末尾](docs/sharing.md#参考资料)。*
+*「推想」是我们的判断，不是研究结论。外部研究的数字来自论文摘要，没有复现。[全部参考资料](docs/sharing.md#参考资料)*
 
 ---
 
-## 更多材料
-
-<details>
-<summary>更多讲稿和全部文件</summary>
-
-**名字**　Skill 统一叫 `create-lark-card`。分发包文件名、哈希和 2026-12-16 以前的取证记录里写的是 `create-theme-card`，指的是同一个 Skill 的分发包，记录保持原样不改。
-
-**40 分钟功能宣讲**　[40 分钟大纲](docs/outline.md) · [16 页讲稿](docs/rehearsal.md) · [素材清单](docs/materials.md) · [功能宣讲稿](docs/feature-talk.md) · [取证记录](docs/evidence-runs/2026-12-15.md) · [Skill 越用越好](docs/skill-memory.md) · [录屏分镜](docs/recording.md)
-
-**马上试试**　想看折叠面板、图表明暗切换、多图选择和勾选器，可以按[离线演示说明](docs/components-demo.md)生成一份可双击打开的 HTML。音频、视频和封面图的可复用模板见 [学习手记媒体组件](docs/media-components.md) 与 [Skill 模板](templates/study-notes-card/)；真实素材键按目标机器人绑定，不写入仓库。
-
-参与讨论请先按[实践指南](docs/practice.md)申请非公开分发的基线包，带实践记录评论。仓库公开的两份[候选迭代包](docs/iterations/2026-12-14-create-theme-card.md)另行验收，保留原基线。
-
-| 文件 | 内容 |
-| :--- | :--- |
-| [docs/sharing.md](docs/sharing.md) | **20 分钟分享文章（最新）**：四个问题、给同类岗位的启发、展望和参考资料；动图和生成脚本在 [docs/images/four-questions/](docs/images/four-questions/) |
-| [docs/feature-talk.md](docs/feature-talk.md) | **功能宣讲稿**：为什么需要卡片 Skill、能生成哪些组件和布局、哪些能对话修改、怎么用模板稳定输出；附 40 分钟安排、常见问题和素材状态 |
-| [docs/audience-review.md](docs/audience-review.md) | **听众视角复盘**：听众最关心的 8 件事，讲稿答了没有、补了什么、还要维护者确认什么 |
-| [docs/outline.md](docs/outline.md) | 40 分钟功能宣讲大纲：三个问题、每页安排、结论与证据 |
-| [docs/rehearsal.md](docs/rehearsal.md) | 16 页逐页讲稿 |
-| [docs/materials.md](docs/materials.md) | **素材清单**：每页素材、位置、状态、依据类型，以及还缺什么 |
-| [docs/evidence-runs/2026-12-15.md](docs/evidence-runs/2026-12-15.md) | **取证记录**：官方文档核对、不用 Skill 与用 Skill 对照、模板一致性实验 |
-| [docs/skill-memory.md](docs/skill-memory.md) | **Skill 怎样越用越好**：三层记忆、rubric 门禁、硬门禁怎样迭代、迭代标准、官方 Skill 与用户记忆分开 |
-| [docs/evidence-runs/2026-12-16-memory.md](docs/evidence-runs/2026-12-16-memory.md) | **记忆迭代取证**：20 轮模拟使用、空记忆对照、局限；原始文件在 [evidence/2026-12-16-memory/](evidence/2026-12-16-memory/)，用 [tools/check-memory-run.py](tools/check-memory-run.py) 复跑 |
-| [docs/evidence-runs/2026-12-16-real-device.md](docs/evidence-runs/2026-12-16-real-device.md) | **真机验证**：记忆实验的卡片在飞书电脑端逐项核对、第 21 轮真机记忆闭环、和离线预览的差异；截图在 [docs/images/real-device/](docs/images/real-device/) |
-| [docs/real-device.md](docs/real-device.md) | **怎么用、怎么真机验证**：带记忆的模板日常用法、记反馈，以及把卡片发到飞书逐项核对的清单 |
-| [evidence/2026-12-15/](evidence/2026-12-15/) | 实验生成的全部卡片和日志；用 [tools/check-experiment-2026-12-15.py](tools/check-experiment-2026-12-15.py) 复跑 |
-| [docs/evidence.md](docs/evidence.md) | 论据清单：Anthropic 官方 Skill 设计方法、开源美化类 Skill、飞书开放平台卡片语法 |
-| [docs/topics.md](docs/topics.md) | 九个议题的实践依据、分歧与备讲建议 |
-| [docs/inspiration.md](docs/inspiration.md) | **灵感图**：dashboard、modern-minimal、custom-visual 三套主题的公开设计参考，每条写借鉴点、飞书能做到几成和对应提示词；只放链接不放原图 |
-| [docs/prompt-guide.md](docs/prompt-guide.md) | **提示词手册**：分栏、折叠、主题配色、图表等效果怎么描述 |
-| [docs/ui-catalog.md](docs/ui-catalog.md) | **UI 表现形式手册**：全部组件怎么唤起、属性枚举与局限、自然语言修改实测 |
-| [docs/chart-customization.md](docs/chart-customization.md) | **图表样式总表**：图表每个部分能改什么、用哪个字段、有什么限制；20 项已在飞书电脑端明暗实拍，手机没测 |
-| [docs/handbook.md](docs/handbook.md) | **卡片 Skill 使用宣讲手册**：「学习手记」模板拆解、能生成的卡片类型、组件与可自定义属性、24 种布局、稳定输出的方法与检查清单 |
-| [docs/markdown-theme-limits.md](docs/markdown-theme-limits.md) | **Markdown 与主题配色的跨端局限**：电脑 / 手机 × 浅色 / 暗色；手机浅色已补验收卡截图，原生 table 等项仍未验证 |
-| [docs/restoration-report.md](docs/restoration-report.md) | **还原度实验报告**：50 个 Pinterest 卡片 UI 的两轮还原分数、能做到与做不到的视觉、有效提示词写法 |
-| [docs/practice.md](docs/practice.md) | **取包与实践指南**：怎么申请完整包、核对哈希、跑实践 |
-| [docs/baseline.md](docs/baseline.md) | 维护者本机的实践基线结果 |
-| [GPT 协作](docs/gpt-collaboration.md) | 自动审查 PR，维护者用 `/gpt` 在议题中提问，合并由维护者决定 |
-| [docs/comment-template.md](docs/comment-template.md) | 议题评论模板 |
-| [tools/practice.sh](tools/practice.sh) | 离线实践脚本，生成实践记录 |
-| [samples/](samples/) | 样例卡片 JSON，供校验对比 |
-| [templates/study-notes-card/](templates/study-notes-card/) | 最新「学习手记」Skill 模板：图文、折叠、指标、图表及音视频计划 |
-| [docs/media-components.md](docs/media-components.md) | 音视频、封面图片的真实素材绑定与生成方式 |
-| [docs/icon-library.md](docs/icon-library.md) | **怎样维护一个手绘图标库**：从参考图采集图标、按形状查重、按意思稳定召回、放进卡片能过校验，以及版权规则和实测记录 |
-| [docs/study-notes-themes.md](docs/study-notes-themes.md) | **「学习手记」六种主题**：海报和图标同一画风、颜色 token 对照、12 张卡的飞书电脑端截图；看板（「组件看板」）带人员头像和圆形数字角标；卡片 JSON 和画图脚本在 [samples/study-notes-themes/](samples/study-notes-themes/) |
-| [docs/talk-aesthetic-20min.md](docs/talk-aesthetic-20min.md) · [docs/qa-aesthetic-evaluation.md](docs/qa-aesthetic-evaluation.md) | **20 分钟审美分享稿与问答**：按 issue #40 三个维度写的独立新稿，以及仓库分享材料问题和美观度评测挑战问题的逐条回答；电脑端浅色截图在 [docs/images/aesthetic-2026-12-20/](docs/images/aesthetic-2026-12-20/) |
-
-</details>
-
-<details>
-<summary>参与讨论的规则</summary>
-
-1. **先申请包**：在[「申请完整 Skill 包」](https://github.com/daniel-to-the-moon/lark-card-skill-talk/issues/9)Issue 下留言，维护者通过非公开渠道发送。
-2. **先核对再实践**：按 [docs/practice.md](docs/practice.md) 核对包哈希，跑 `tools/practice.sh`，用 Skill 完成固定生成任务。
-3. **带记录评论**：按 [docs/comment-template.md](docs/comment-template.md) 评论，必须附实践记录，且至少一条理由来自自己的实践结果。
-4. **没有实践记录的评论不计入结论**，维护者会标注“未计入”。
-5. 不要贴 Skill 源码大段内容、凭证、应用 ID、表格 ID、个人路径或消息 ID。
-6. 大纲修改通过 Pull Request 提交，描述里注明议题编号和支持修改的实践记录。
-
-</details>
+[全部文档](docs/README.md)
