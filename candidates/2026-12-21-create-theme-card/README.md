@@ -42,12 +42,14 @@ issue #46 曾把主题模板固定在提交 `6555602`。本包里的 `templates/
 
 安装时把 `create-theme-card/` 放到 Agent 的 Skill 目录。生成主题卡时读取同包或同一提交工作树里的 `templates/board-themes-30/<主题 id>.json` 和 `themes.json`。需要 Node 22.18 或以上。
 
-本包用包内校验器检查了 30 套主题 JSON，全部通过。`templates/study-notes-card` 的 `compose.test.cjs` 与 `memory.test.cjs` 也通过。`create-theme-card/SOURCE-MANIFEST.json` 对 Skill 正文 335 个文件核对一致；清单里的 `treeSHA256` 仍是 2026-12-14 迭代时注明未重算的旧值。
+本包用包内校验器检查了 30 套主题 JSON，全部通过。`templates/study-notes-card` 的 `compose.test.cjs` 与 `memory.test.cjs` 也通过。
+
+Skill 正文按 `create-theme-card/SOURCE-MANIFEST.json` 的 `files` 清单逐项对照：335 个文件的 SHA-256 和字节数都相符。这份清单里的聚合字段 `treeSHA256` 仍是 2026-12-14 迭代时注明未重算的旧值，不能当作当前目录树的完整性证明。模板和限制文档则与来源提交 `f4109e5` 的对应文件逐字节比对，没有漏拷。
 
 ## 没有放进去的部分
 
-- `templates/board-themes-30/promo-video/`：宣传片约 33 MB，生成卡片不需要。因此包内 `templates/board-themes-30/README.md` 指向宣传片和 `docs/images/board-themes/` 的链接在仅解压本包时打不开。
-- 讲稿、取证、截图、样例卡片、`tools/` 实践脚本。
+- `templates/board-themes-30/promo-video/`：宣传片约 33 MB，生成卡片不需要。包内模板文件与 `main` 保持一致，所以 `templates/board-themes-30/README.md` 仍保留指向宣传片和 `docs/images/board-themes/` 的链接；只解压本包时这些链接打不开。生成主题卡不依赖这些链接。
+- 讲稿、取证、截图、样例卡片、`tools/` 实践脚本。因此包内 `docs/markdown-theme-limits.md` 指向 `skill-memory.md`、`handbook.md`、`study-notes-themes.md`、`icon-library.md`、`feature-talk.md` 的链接，只解压本包时也打不开。这些是延伸阅读，不是安装或校验步骤。
 - 仓库未公开的基线包 `create-theme-card-latest-local-20261212.zip`。本仓库没有这份文件。
 - 2026-12-14 之后若维护者本机另有未提交进本仓库的 Skill 改动。本仓库能拿到的最新公开 Skill 正文是 v2 候选包。
 
@@ -57,7 +59,7 @@ issue #46 曾把主题模板固定在提交 `6555602`。本包里的 `templates/
 
 - 没有发现应用 ID、真实用户 ID、群 ID、消息 ID、`app_secret` 或访问令牌。
 - 主题模板和「学习手记」模板里的图片、人员都是占位符，例如 `POSTER_<主题>`、`ICON_<主题>_*`、`BIND_REQUIRED_member_*`、`img_BIND_REQUIRED_*`。
-- `create-theme-card/DELIVERY.md` 仍写着 2026-12-14 已删除的旧路径 `/Users/bytedance/.nvm/...`，这是历史说明，不是当前可运行路径。
+- `create-theme-card/DELIVERY.md` 仍写着 2026-12-14 已删除的旧路径 `/Users/bytedance/.nvm/...`。这是交付记录里的历史说明，不是安装步骤。`SKILL.md` 不引用 `DELIVERY.md`，安装后按 `SKILL.md` 使用当前环境的 `node`/`npx`，不要按这条旧路径操作。
 - `create-theme-card/references/themes/modern-minimal/components.md` 有一条文档示例 `img_key`：`img_v3_0238_073f1823-df2b-4377-86c6-e293f183622j`。原文写明这是示例值，实际使用必须换成上传得到的真实 key。这条字符串已经在 2026-12-14 的公开候选包里。无法在本环境确认它是否仍能被某个应用使用。
 - 测试文件里还有明显的假 key，例如 `img_v3_content_news`、`img_v3_abcdefghijklmnop`。
 
